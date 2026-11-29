@@ -32,7 +32,7 @@
   "bb_scroll": -0.0,
   "clicks": 13,
   "kind": "calc",
-  "sec": 20.3,
+  "sec": 17.9,
   "ext_hold": []
  },
  {
@@ -68,7 +68,7 @@
   "bb_scroll": -0.0,
   "clicks": 16,
   "kind": "calc",
-  "sec": 19.8,
+  "sec": 19.0,
   "ext_hold": []
  },
  {
@@ -104,7 +104,7 @@
   "bb_scroll": 0,
   "clicks": 13,
   "kind": "calc",
-  "sec": 19.2,
+  "sec": 17.7,
   "ext_hold": []
  },
  {
@@ -125,7 +125,7 @@
   "c_next": "/calc/ai/infra-forecast/",
   "clicks": 13,
   "kind": "calc",
-  "sec": 13.8,
+  "sec": 13.4,
   "ext_hold": []
  },
  {
@@ -161,7 +161,7 @@
   "bb_scroll": 508,
   "clicks": 12,
   "kind": "calc",
-  "sec": 19.3,
+  "sec": 19.5,
   "ext_hold": []
  },
  {
@@ -197,7 +197,7 @@
   "bb_scroll": -0.0,
   "clicks": 18,
   "kind": "calc",
-  "sec": 18.3,
+  "sec": 17.9,
   "ext_hold": []
  },
  {
@@ -233,7 +233,7 @@
   "bb_scroll": 0,
   "clicks": 15,
   "kind": "calc",
-  "sec": 17.4,
+  "sec": 17.6,
   "ext_hold": []
  },
  {
@@ -269,7 +269,7 @@
   "bb_scroll": 0,
   "clicks": 22,
   "kind": "calc",
-  "sec": 19.3,
+  "sec": 18.0,
   "ext_hold": []
  },
  {
@@ -312,7 +312,7 @@
   "bb_scroll": 0,
   "clicks": 15,
   "kind": "calc",
-  "sec": 19.3,
+  "sec": 18.8,
   "ext_hold": []
  },
  {
@@ -348,7 +348,7 @@
   "bb_scroll": -0.0,
   "clicks": 15,
   "kind": "calc",
-  "sec": 18.0,
+  "sec": 17.5,
   "ext_hold": []
  },
  {
@@ -384,7 +384,7 @@
   "bb_scroll": 0,
   "clicks": 15,
   "kind": "calc",
-  "sec": 18.7,
+  "sec": 17.5,
   "ext_hold": []
  },
  {
@@ -420,7 +420,7 @@
   "bb_scroll": -0.0,
   "clicks": 13,
   "kind": "calc",
-  "sec": 18.3,
+  "sec": 17.0,
   "ext_hold": []
  },
  {
@@ -456,7 +456,7 @@
   "bb_scroll": 470,
   "clicks": 11,
   "kind": "calc",
-  "sec": 17.4,
+  "sec": 16.4,
   "ext_hold": []
  },
  {
@@ -492,7 +492,7 @@
   "bb_scroll": 470,
   "clicks": 11,
   "kind": "calc",
-  "sec": 18.3,
+  "sec": 16.9,
   "ext_hold": []
  },
  {
@@ -528,7 +528,7 @@
   "bb_scroll": 0,
   "clicks": 13,
   "kind": "calc",
-  "sec": 17.0,
+  "sec": 17.4,
   "ext_hold": []
  },
  {
@@ -549,7 +549,7 @@
   "c_next": "/calc/baby/total-support/",
   "clicks": 23,
   "kind": "calc",
-  "sec": 14.2,
+  "sec": 13.7,
   "ext_hold": []
  },
  {
@@ -585,7 +585,7 @@
   "bb_scroll": 0,
   "clicks": 14,
   "kind": "calc",
-  "sec": 16.6,
+  "sec": 16.3,
   "ext_hold": []
  },
  {
@@ -657,7 +657,7 @@
   "bb_scroll": 0,
   "clicks": 13,
   "kind": "calc",
-  "sec": 17.5,
+  "sec": 16.2,
   "ext_hold": []
  },
  {
@@ -693,7 +693,7 @@
   "bb_scroll": -0.0,
   "clicks": 16,
   "kind": "calc",
-  "sec": 17.0,
+  "sec": 16.8,
   "ext_hold": []
  },
  {
@@ -711,6 +711,7 @@
   ],
   "button": false,
   "dl": [
+   "출산 지원금 통합 계산기.png",
    "출산 지원금 통합 계산기.png"
   ],
   "img_ok": true,
@@ -725,7 +726,7 @@
   "c_next": "/calc/baby/first-meeting/",
   "clicks": 22,
   "kind": "calc",
-  "sec": 16.9,
+  "sec": 16.0,
   "ext_hold": []
  },
  {
@@ -761,7 +762,7 @@
   "bb_scroll": -0.0,
   "clicks": 18,
   "kind": "calc",
-  "sec": 20.7,
+  "sec": 21.1,
   "ext_hold": []
  },
  {
@@ -797,7 +798,7 @@
   "bb_scroll": -0.0,
   "clicks": 18,
   "kind": "calc",
-  "sec": 23.1,
+  "sec": 23.0,
   "ext_hold": []
  },
  {
@@ -832,7 +833,7 @@
   "bb_scroll": -0.0,
   "clicks": 24,
   "kind": "calc",
-  "sec": 22.9,
+  "sec": 23.2,
   "ext_hold": []
  },
  {
@@ -868,7 +869,7 @@
   "bb_scroll": -0.0,
   "clicks": 23,
   "kind": "calc",
-  "sec": 18.8,
+  "sec": 19.5,
   "ext_hold": []
  },
  {
@@ -903,7 +904,7 @@
   "bb_scroll": 446,
   "clicks": 23,
   "kind": "calc",
-  "sec": 19.4,
+  "sec": 19.6,
   "ext_hold": []
  },
  {
@@ -939,7 +940,7 @@
   "bb_scroll": -0.0,
   "clicks": 17,
   "kind": "calc",
-  "sec": 17.9,
+  "sec": 17.1,
   "ext_hold": []
  },
  {
@@ -975,7 +976,7 @@
   "bb_scroll": -0.0,
   "clicks": 19,
   "kind": "calc",
-  "sec": 17.7,
+  "sec": 17.8,
   "ext_hold": []
  },
  {
@@ -1011,7 +1012,7 @@
   "bb_scroll": -0.0,
   "clicks": 14,
   "kind": "calc",
-  "sec": 16.8,
+  "sec": 17.6,
   "ext_hold": []
  },
  {
@@ -1047,7 +1048,7 @@
   "bb_scroll": -0.0,
   "clicks": 14,
   "kind": "calc",
-  "sec": 18.6,
+  "sec": 17.2,
   "ext_hold": []
  },
  {
@@ -1083,7 +1084,7 @@
   "bb_scroll": -0.0,
   "clicks": 21,
   "kind": "calc",
-  "sec": 17.5,
+  "sec": 17.7,
   "ext_hold": []
  },
  {
@@ -1155,7 +1156,7 @@
   "bb_scroll": 0,
   "clicks": 16,
   "kind": "calc",
-  "sec": 18.8,
+  "sec": 17.3,
   "ext_hold": []
  },
  {
@@ -1191,7 +1192,7 @@
   "bb_scroll": -0.0,
   "clicks": 14,
   "kind": "calc",
-  "sec": 17.9,
+  "sec": 18.0,
   "ext_hold": []
  },
  {
@@ -1227,7 +1228,7 @@
   "bb_scroll": 0,
   "clicks": 14,
   "kind": "calc",
-  "sec": 16.9,
+  "sec": 18.2,
   "ext_hold": []
  },
  {
@@ -1263,7 +1264,7 @@
   "bb_scroll": -0.0,
   "clicks": 14,
   "kind": "calc",
-  "sec": 17.0,
+  "sec": 17.2,
   "ext_hold": []
  },
  {
@@ -1299,7 +1300,7 @@
   "bb_scroll": -0.0,
   "clicks": 17,
   "kind": "calc",
-  "sec": 18.7,
+  "sec": 18.0,
   "ext_hold": []
  },
  {
@@ -1335,7 +1336,7 @@
   "bb_scroll": -0.0,
   "clicks": 16,
   "kind": "calc",
-  "sec": 17.6,
+  "sec": 17.5,
   "ext_hold": []
  },
  {
@@ -1356,7 +1357,6 @@
   "a_hint": "\"나이\" 칸을 입력해 주세요.",
   "ba_scroll": -0.0,
   "dl": [
-   "칼로리 소모 계산기 - 운동별 칼로리 소모량 (참고).png",
    "칼로리 소모 계산기 - 운동별 칼로리 소모량 (참고).png",
    "칼로리 소모 계산기 - 운동별 칼로리 소모량 (참고).png"
   ],
@@ -1379,7 +1379,7 @@
   "bb_scroll": -0.0,
   "clicks": 23,
   "kind": "calc",
-  "sec": 21.1,
+  "sec": 20.7,
   "ext_hold": []
  },
  {
@@ -1451,7 +1451,7 @@
   "bb_scroll": 0,
   "clicks": 23,
   "kind": "calc",
-  "sec": 19.1,
+  "sec": 18.5,
   "ext_hold": []
  },
  {
@@ -1487,7 +1487,7 @@
   "bb_scroll": 0,
   "clicks": 14,
   "kind": "calc",
-  "sec": 18.0,
+  "sec": 17.8,
   "ext_hold": []
  },
  {
@@ -1505,6 +1505,7 @@
   ],
   "button": false,
   "dl": [
+   "장기요양 본인부담금 계산기.png",
    "장기요양 본인부담금 계산기.png"
   ],
   "img_ok": true,
@@ -1555,7 +1556,7 @@
   "bb_scroll": -0.0,
   "clicks": 29,
   "kind": "calc",
-  "sec": 32.5,
+  "sec": 32.2,
   "ext_hold": []
  },
  {
@@ -1592,7 +1593,7 @@
   "c_next": "/calc/pension-welfare/national-pension/",
   "clicks": 19,
   "kind": "calc",
-  "sec": 27.6,
+  "sec": 29.1,
   "ext_hold": []
  },
  {
@@ -1628,7 +1629,7 @@
   "bb_scroll": 0,
   "clicks": 12,
   "kind": "calc",
-  "sec": 18.3,
+  "sec": 16.9,
   "ext_hold": []
  },
  {
@@ -1664,7 +1665,7 @@
   "bb_scroll": 0,
   "clicks": 22,
   "kind": "calc",
-  "sec": 26.0,
+  "sec": 26.8,
   "ext_hold": []
  },
  {
@@ -1700,7 +1701,7 @@
   "bb_scroll": 442,
   "clicks": 12,
   "kind": "calc",
-  "sec": 16.4,
+  "sec": 16.5,
   "ext_hold": []
  },
  {
@@ -1736,7 +1737,7 @@
   "bb_scroll": -0.0,
   "clicks": 16,
   "kind": "calc",
-  "sec": 17.9,
+  "sec": 16.9,
   "ext_hold": []
  },
  {
@@ -1772,7 +1773,7 @@
   "bb_scroll": -0.0,
   "clicks": 22,
   "kind": "calc",
-  "sec": 18.0,
+  "sec": 17.8,
   "ext_hold": []
  },
  {
@@ -1808,7 +1809,7 @@
   "bb_scroll": -0.0,
   "clicks": 18,
   "kind": "calc",
-  "sec": 17.5,
+  "sec": 17.3,
   "ext_hold": []
  },
  {
@@ -1880,7 +1881,7 @@
   "bb_scroll": -0.0,
   "clicks": 18,
   "kind": "calc",
-  "sec": 18.3,
+  "sec": 17.5,
   "ext_hold": []
  },
  {
@@ -1916,7 +1917,7 @@
   "bb_scroll": -0.0,
   "clicks": 17,
   "kind": "calc",
-  "sec": 18.1,
+  "sec": 17.3,
   "ext_hold": []
  },
  {
@@ -1952,7 +1953,7 @@
   "bb_scroll": -0.0,
   "clicks": 30,
   "kind": "calc",
-  "sec": 42.6,
+  "sec": 42.8,
   "ext_hold": []
  },
  {
@@ -1988,7 +1989,7 @@
   "bb_scroll": -0.0,
   "clicks": 25,
   "kind": "calc",
-  "sec": 26.3,
+  "sec": 26.2,
   "ext_hold": []
  },
  {
@@ -2024,7 +2025,7 @@
   "bb_scroll": -0.0,
   "clicks": 28,
   "kind": "calc",
-  "sec": 40.5,
+  "sec": 41.6,
   "ext_hold": []
  },
  {
@@ -2096,7 +2097,7 @@
   "bb_scroll": -0.0,
   "clicks": 22,
   "kind": "calc",
-  "sec": 17.9,
+  "sec": 18.5,
   "ext_hold": []
  },
  {
@@ -2137,7 +2138,7 @@
   "bb_scroll": -0.0,
   "clicks": 19,
   "kind": "calc",
-  "sec": 17.8
+  "sec": 19.5
  },
  {
   "key": "realestate/gift",
@@ -2172,7 +2173,7 @@
   "bb_scroll": -0.0,
   "clicks": 19,
   "kind": "calc",
-  "sec": 17.5,
+  "sec": 17.4,
   "ext_hold": []
  },
  {
@@ -2208,7 +2209,7 @@
   "bb_scroll": -0.0,
   "clicks": 20,
   "kind": "calc",
-  "sec": 18.1,
+  "sec": 19.1,
   "ext_hold": []
  },
  {
@@ -2244,7 +2245,7 @@
   "bb_scroll": 0,
   "clicks": 22,
   "kind": "calc",
-  "sec": 18.2,
+  "sec": 18.6,
   "ext_hold": []
  },
  {
@@ -2280,7 +2281,7 @@
   "bb_scroll": -0.0,
   "clicks": 17,
   "kind": "calc",
-  "sec": 17.9,
+  "sec": 19.0,
   "ext_hold": []
  },
  {
@@ -2316,7 +2317,7 @@
   "bb_scroll": 0,
   "clicks": 29,
   "kind": "calc",
-  "sec": 41.1,
+  "sec": 41.3,
   "ext_hold": []
  },
  {
@@ -2352,7 +2353,7 @@
   "bb_scroll": -0.0,
   "clicks": 17,
   "kind": "calc",
-  "sec": 17.1,
+  "sec": 18.5,
   "ext_hold": []
  },
  {
@@ -2388,7 +2389,7 @@
   "bb_scroll": -0.0,
   "clicks": 19,
   "kind": "calc",
-  "sec": 17.9,
+  "sec": 18.0,
   "ext_hold": []
  },
  {
@@ -2424,7 +2425,7 @@
   "bb_scroll": 0,
   "clicks": 26,
   "kind": "calc",
-  "sec": 40.6,
+  "sec": 40.7,
   "ext_hold": []
  },
  {
@@ -2460,7 +2461,7 @@
   "bb_scroll": 0,
   "clicks": 19,
   "kind": "calc",
-  "sec": 17.4,
+  "sec": 18.6,
   "ext_hold": []
  },
  {
@@ -2496,7 +2497,7 @@
   "bb_scroll": -0.0,
   "clicks": 19,
   "kind": "calc",
-  "sec": 18.7,
+  "sec": 19.8,
   "ext_hold": []
  },
  {
@@ -2532,7 +2533,7 @@
   "bb_scroll": -0.0,
   "clicks": 14,
   "kind": "calc",
-  "sec": 16.9,
+  "sec": 17.2,
   "ext_hold": []
  },
  {
@@ -2568,7 +2569,7 @@
   "bb_scroll": -0.0,
   "clicks": 13,
   "kind": "calc",
-  "sec": 16.6,
+  "sec": 17.0,
   "ext_hold": []
  },
  {
@@ -2604,7 +2605,7 @@
   "bb_scroll": 0,
   "clicks": 12,
   "kind": "calc",
-  "sec": 16.6,
+  "sec": 16.9,
   "ext_hold": []
  },
  {
@@ -2640,7 +2641,7 @@
   "bb_scroll": 0,
   "clicks": 16,
   "kind": "calc",
-  "sec": 17.2,
+  "sec": 17.1,
   "ext_hold": []
  },
  {
@@ -2676,7 +2677,7 @@
   "bb_scroll": -0.0,
   "clicks": 12,
   "kind": "calc",
-  "sec": 17.0,
+  "sec": 16.8,
   "ext_hold": []
  },
  {
@@ -2712,7 +2713,7 @@
   "bb_scroll": -0.0,
   "clicks": 16,
   "kind": "calc",
-  "sec": 16.9,
+  "sec": 17.1,
   "ext_hold": []
  },
  {
@@ -2748,7 +2749,7 @@
   "bb_scroll": -0.0,
   "clicks": 22,
   "kind": "calc",
-  "sec": 26.8,
+  "sec": 25.9,
   "ext_hold": []
  },
  {
@@ -2784,7 +2785,7 @@
   "bb_scroll": -0.0,
   "clicks": 13,
   "kind": "calc",
-  "sec": 16.6,
+  "sec": 16.7,
   "ext_hold": []
  },
  {
@@ -2820,7 +2821,7 @@
   "bb_scroll": -0.0,
   "clicks": 13,
   "kind": "calc",
-  "sec": 16.5,
+  "sec": 16.8,
   "ext_hold": []
  },
  {
@@ -2856,7 +2857,7 @@
   "bb_scroll": 0,
   "clicks": 16,
   "kind": "calc",
-  "sec": 19.3,
+  "sec": 17.7,
   "ext_hold": []
  },
  {
@@ -2892,7 +2893,7 @@
   "bb_scroll": 0,
   "clicks": 13,
   "kind": "calc",
-  "sec": 16.7,
+  "sec": 17.0,
   "ext_hold": []
  },
  {
@@ -2928,7 +2929,7 @@
   "bb_scroll": -0.0,
   "clicks": 14,
   "kind": "calc",
-  "sec": 16.7,
+  "sec": 16.9,
   "ext_hold": []
  },
  {
@@ -2964,7 +2965,7 @@
   "bb_scroll": -0.0,
   "clicks": 22,
   "kind": "calc",
-  "sec": 17.6,
+  "sec": 19.0,
   "ext_hold": []
  },
  {
@@ -3000,7 +3001,7 @@
   "bb_scroll": -0.0,
   "clicks": 21,
   "kind": "calc",
-  "sec": 18.8,
+  "sec": 18.6,
   "ext_hold": []
  },
  {
@@ -3036,7 +3037,7 @@
   "bb_scroll": 0,
   "clicks": 18,
   "kind": "calc",
-  "sec": 18.0,
+  "sec": 17.3,
   "ext_hold": []
  },
  {
@@ -3072,7 +3073,7 @@
   "bb_scroll": -0.0,
   "clicks": 16,
   "kind": "calc",
-  "sec": 17.3,
+  "sec": 17.5,
   "ext_hold": []
  },
  {
@@ -3108,7 +3109,7 @@
   "bb_scroll": -0.0,
   "clicks": 13,
   "kind": "calc",
-  "sec": 16.4,
+  "sec": 16.6,
   "ext_hold": []
  },
  {
@@ -3144,7 +3145,7 @@
   "bb_scroll": -0.0,
   "clicks": 19,
   "kind": "calc",
-  "sec": 17.2,
+  "sec": 19.0,
   "ext_hold": []
  },
  {
@@ -3180,7 +3181,7 @@
   "bb_scroll": -0.0,
   "clicks": 17,
   "kind": "calc",
-  "sec": 18.6,
+  "sec": 17.5,
   "ext_hold": []
  },
  {
@@ -3216,7 +3217,7 @@
   "bb_scroll": -0.0,
   "clicks": 11,
   "kind": "calc",
-  "sec": 16.6,
+  "sec": 17.2,
   "ext_hold": []
  },
  {
@@ -3252,7 +3253,7 @@
   "bb_scroll": 0,
   "clicks": 14,
   "kind": "calc",
-  "sec": 17.1,
+  "sec": 18.2,
   "ext_hold": []
  },
  {
@@ -3288,7 +3289,7 @@
   "bb_scroll": -0.0,
   "clicks": 12,
   "kind": "calc",
-  "sec": 16.3,
+  "sec": 17.1,
   "ext_hold": []
  },
  {
@@ -3324,7 +3325,7 @@
   "bb_scroll": -0.0,
   "clicks": 31,
   "kind": "calc",
-  "sec": 45.3,
+  "sec": 46.7,
   "ext_hold": []
  },
  {
@@ -3360,7 +3361,7 @@
   "bb_scroll": -0.0,
   "clicks": 20,
   "kind": "calc",
-  "sec": 17.4,
+  "sec": 17.7,
   "ext_hold": []
  },
  {
@@ -3396,7 +3397,7 @@
   "bb_scroll": -0.0,
   "clicks": 13,
   "kind": "calc",
-  "sec": 16.7,
+  "sec": 17.1,
   "ext_hold": []
  },
  {
@@ -3414,6 +3415,7 @@
   ],
   "button": false,
   "dl": [
+   "글자수 세기.png",
    "글자수 세기.png"
   ],
   "img_ok": true,
@@ -3428,7 +3430,7 @@
   "c_next": "/calc/tools/gpa/",
   "clicks": 20,
   "kind": "calc",
-  "sec": 15.7,
+  "sec": 16.3,
   "ext_hold": []
  },
  {
@@ -3464,7 +3466,7 @@
   "bb_scroll": -0.0,
   "clicks": 16,
   "kind": "calc",
-  "sec": 16.7,
+  "sec": 17.0,
   "ext_hold": []
  },
  {
@@ -3536,7 +3538,7 @@
   "bb_scroll": 0,
   "clicks": 23,
   "kind": "calc",
-  "sec": 20.0,
+  "sec": 22.0,
   "ext_hold": []
  },
  {
@@ -3572,7 +3574,7 @@
   "bb_scroll": 0,
   "clicks": 28,
   "kind": "calc",
-  "sec": 19.3,
+  "sec": 19.5,
   "ext_hold": []
  },
  {
@@ -3608,7 +3610,7 @@
   "bb_scroll": -0.0,
   "clicks": 18,
   "kind": "calc",
-  "sec": 16.9,
+  "sec": 17.2,
   "ext_hold": []
  },
  {
@@ -3644,7 +3646,7 @@
   "bb_scroll": 0,
   "clicks": 19,
   "kind": "calc",
-  "sec": 17.1,
+  "sec": 17.5,
   "ext_hold": []
  },
  {
@@ -3662,7 +3664,7 @@
   ],
   "clicks": 7,
   "kind": "page",
-  "sec": 9.8,
+  "sec": 9.9,
   "ext_hold": []
  },
  {
@@ -3677,7 +3679,7 @@
   ],
   "clicks": 5,
   "kind": "page",
-  "sec": 3.2,
+  "sec": 3.4,
   "ext_hold": []
  },
  {
@@ -3692,7 +3694,7 @@
   ],
   "clicks": 5,
   "kind": "page",
-  "sec": 3.3,
+  "sec": 3.4,
   "ext_hold": []
  },
  {
@@ -3701,30 +3703,30 @@
   "errors": [],
   "dialogs": [],
   "notes": [
-   "390 button\"부동산\" → http://127.0.0.1:37673/blog/?cat=%EB%B6%80%EB%8F%99%EC%82%B0",
-   "390 button\"이직/연봉\" → http://127.0.0.1:37673/blog/?cat=%EC%9D%B4%EC%A7%81%2F%EC%97%B0%EB%B4%89",
-   "390 button\"생활·도구\" → http://127.0.0.1:37673/blog/?cat=%EC%83%9D%ED%99%9C%C2%B7%EB%8F%84%EA%B5%AC",
-   "390 button\"프리랜서 세금\" → http://127.0.0.1:37673/blog/?cat=%ED%94%84%EB%A6%AC%EB%9E%9C%EC%84%9C%20%EC%84%B8%EA%B8%88",
-   "390 button\"연금·복지\" → http://127.0.0.1:37673/blog/?cat=%EC%97%B0%EA%B8%88%C2%B7%EB%B3%B5%EC%A7%80",
-   "390 button\"금융·이자\" → http://127.0.0.1:37673/blog/?cat=%EA%B8%88%EC%9C%B5%C2%B7%EC%9D%B4%EC%9E%90",
-   "390 button\"날짜·D-day\" → http://127.0.0.1:37673/blog/?cat=%EB%82%A0%EC%A7%9C%C2%B7D-day",
-   "390 button\"건강\" → http://127.0.0.1:37673/blog/?cat=%EA%B1%B4%EA%B0%95",
-   "390 button\"AI/테크\" → http://127.0.0.1:37673/blog/?cat=AI%2F%ED%85%8C%ED%81%AC",
-   "390 button\"반려동물\" → http://127.0.0.1:37673/blog/?cat=%EB%B0%98%EB%A0%A4%EB%8F%99%EB%AC%BC",
-   "390 button\"자동차\" → http://127.0.0.1:37673/blog/?cat=%EC%9E%90%EB%8F%99%EC%B0%A8",
-   "390 button\"출산·육아\" → http://127.0.0.1:37673/blog/?cat=%EC%B6%9C%EC%82%B0%C2%B7%EC%9C%A1%EC%95%84",
-   "1280 button\"부동산\" → http://127.0.0.1:37673/blog/?cat=%EB%B6%80%EB%8F%99%EC%82%B0",
-   "1280 button\"이직/연봉\" → http://127.0.0.1:37673/blog/?cat=%EC%9D%B4%EC%A7%81%2F%EC%97%B0%EB%B4%89",
-   "1280 button\"생활·도구\" → http://127.0.0.1:37673/blog/?cat=%EC%83%9D%ED%99%9C%C2%B7%EB%8F%84%EA%B5%AC",
-   "1280 button\"프리랜서 세금\" → http://127.0.0.1:37673/blog/?cat=%ED%94%84%EB%A6%AC%EB%9E%9C%EC%84%9C%20%EC%84%B8%EA%B8%88",
-   "1280 button\"연금·복지\" → http://127.0.0.1:37673/blog/?cat=%EC%97%B0%EA%B8%88%C2%B7%EB%B3%B5%EC%A7%80",
-   "1280 button\"금융·이자\" → http://127.0.0.1:37673/blog/?cat=%EA%B8%88%EC%9C%B5%C2%B7%EC%9D%B4%EC%9E%90",
-   "1280 button\"날짜·D-day\" → http://127.0.0.1:37673/blog/?cat=%EB%82%A0%EC%A7%9C%C2%B7D-day",
-   "1280 button\"건강\" → http://127.0.0.1:37673/blog/?cat=%EA%B1%B4%EA%B0%95",
-   "1280 button\"AI/테크\" → http://127.0.0.1:37673/blog/?cat=AI%2F%ED%85%8C%ED%81%AC",
-   "1280 button\"반려동물\" → http://127.0.0.1:37673/blog/?cat=%EB%B0%98%EB%A0%A4%EB%8F%99%EB%AC%BC",
-   "1280 button\"자동차\" → http://127.0.0.1:37673/blog/?cat=%EC%9E%90%EB%8F%99%EC%B0%A8",
-   "1280 button\"출산·육아\" → http://127.0.0.1:37673/blog/?cat=%EC%B6%9C%EC%82%B0%C2%B7%EC%9C%A1%EC%95%84"
+   "390 button\"부동산\" → http://127.0.0.1:56305/blog/?cat=%EB%B6%80%EB%8F%99%EC%82%B0",
+   "390 button\"이직/연봉\" → http://127.0.0.1:56305/blog/?cat=%EC%9D%B4%EC%A7%81%2F%EC%97%B0%EB%B4%89",
+   "390 button\"생활·도구\" → http://127.0.0.1:56305/blog/?cat=%EC%83%9D%ED%99%9C%C2%B7%EB%8F%84%EA%B5%AC",
+   "390 button\"프리랜서 세금\" → http://127.0.0.1:56305/blog/?cat=%ED%94%84%EB%A6%AC%EB%9E%9C%EC%84%9C%20%EC%84%B8%EA%B8%88",
+   "390 button\"연금·복지\" → http://127.0.0.1:56305/blog/?cat=%EC%97%B0%EA%B8%88%C2%B7%EB%B3%B5%EC%A7%80",
+   "390 button\"금융·이자\" → http://127.0.0.1:56305/blog/?cat=%EA%B8%88%EC%9C%B5%C2%B7%EC%9D%B4%EC%9E%90",
+   "390 button\"날짜·D-day\" → http://127.0.0.1:56305/blog/?cat=%EB%82%A0%EC%A7%9C%C2%B7D-day",
+   "390 button\"건강\" → http://127.0.0.1:56305/blog/?cat=%EA%B1%B4%EA%B0%95",
+   "390 button\"AI/테크\" → http://127.0.0.1:56305/blog/?cat=AI%2F%ED%85%8C%ED%81%AC",
+   "390 button\"반려동물\" → http://127.0.0.1:56305/blog/?cat=%EB%B0%98%EB%A0%A4%EB%8F%99%EB%AC%BC",
+   "390 button\"자동차\" → http://127.0.0.1:56305/blog/?cat=%EC%9E%90%EB%8F%99%EC%B0%A8",
+   "390 button\"출산·육아\" → http://127.0.0.1:56305/blog/?cat=%EC%B6%9C%EC%82%B0%C2%B7%EC%9C%A1%EC%95%84",
+   "1280 button\"부동산\" → http://127.0.0.1:56305/blog/?cat=%EB%B6%80%EB%8F%99%EC%82%B0",
+   "1280 button\"이직/연봉\" → http://127.0.0.1:56305/blog/?cat=%EC%9D%B4%EC%A7%81%2F%EC%97%B0%EB%B4%89",
+   "1280 button\"생활·도구\" → http://127.0.0.1:56305/blog/?cat=%EC%83%9D%ED%99%9C%C2%B7%EB%8F%84%EA%B5%AC",
+   "1280 button\"프리랜서 세금\" → http://127.0.0.1:56305/blog/?cat=%ED%94%84%EB%A6%AC%EB%9E%9C%EC%84%9C%20%EC%84%B8%EA%B8%88",
+   "1280 button\"연금·복지\" → http://127.0.0.1:56305/blog/?cat=%EC%97%B0%EA%B8%88%C2%B7%EB%B3%B5%EC%A7%80",
+   "1280 button\"금융·이자\" → http://127.0.0.1:56305/blog/?cat=%EA%B8%88%EC%9C%B5%C2%B7%EC%9D%B4%EC%9E%90",
+   "1280 button\"날짜·D-day\" → http://127.0.0.1:56305/blog/?cat=%EB%82%A0%EC%A7%9C%C2%B7D-day",
+   "1280 button\"건강\" → http://127.0.0.1:56305/blog/?cat=%EA%B1%B4%EA%B0%95",
+   "1280 button\"AI/테크\" → http://127.0.0.1:56305/blog/?cat=AI%2F%ED%85%8C%ED%81%AC",
+   "1280 button\"반려동물\" → http://127.0.0.1:56305/blog/?cat=%EB%B0%98%EB%A0%A4%EB%8F%99%EB%AC%BC",
+   "1280 button\"자동차\" → http://127.0.0.1:56305/blog/?cat=%EC%9E%90%EB%8F%99%EC%B0%A8",
+   "1280 button\"출산·육아\" → http://127.0.0.1:56305/blog/?cat=%EC%B6%9C%EC%82%B0%C2%B7%EC%9C%A1%EC%95%84"
   ],
   "step": "1280 button\"+169개의 글 더 보기\"",
   "ext": [
@@ -3733,7 +3735,7 @@
   ],
   "clicks": 32,
   "kind": "page",
-  "sec": 26.1,
+  "sec": 23.4,
   "ext_hold": []
  },
  {
@@ -3768,7 +3770,7 @@
   ],
   "clicks": 37,
   "kind": "page",
-  "sec": 13.1,
+  "sec": 13.2,
   "ext_hold": []
  },
  {
@@ -3820,7 +3822,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 12.4,
+  "sec": 12.6,
   "ext_hold": []
  },
  {
@@ -3856,7 +3858,7 @@
   ],
   "clicks": 37,
   "kind": "page",
-  "sec": 13.0,
+  "sec": 13.3,
   "ext_hold": []
  },
  {
@@ -3874,7 +3876,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 12.4,
+  "sec": 12.5,
   "ext_hold": []
  },
  {
@@ -3928,7 +3930,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 12.8,
+  "sec": 12.9,
   "ext_hold": []
  },
  {
@@ -3946,7 +3948,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 12.6,
+  "sec": 12.7,
   "ext_hold": []
  },
  {
@@ -3964,7 +3966,7 @@
   ],
   "clicks": 39,
   "kind": "page",
-  "sec": 13.2,
+  "sec": 13.4,
   "ext_hold": []
  },
  {
@@ -4000,7 +4002,7 @@
   ],
   "clicks": 45,
   "kind": "page",
-  "sec": 13.9,
+  "sec": 14.1,
   "ext_hold": []
  },
  {
@@ -4018,7 +4020,7 @@
   ],
   "clicks": 41,
   "kind": "page",
-  "sec": 13.3,
+  "sec": 13.4,
   "ext_hold": []
  },
  {
@@ -4036,7 +4038,7 @@
   ],
   "clicks": 25,
   "kind": "page",
-  "sec": 11.9,
+  "sec": 11.8,
   "ext_hold": []
  },
  {
@@ -4054,7 +4056,7 @@
   ],
   "clicks": 27,
   "kind": "page",
-  "sec": 11.8,
+  "sec": 12.0,
   "ext_hold": []
  },
  {
@@ -4072,7 +4074,7 @@
   ],
   "clicks": 45,
   "kind": "page",
-  "sec": 13.8,
+  "sec": 14.2,
   "ext_hold": []
  },
  {
@@ -4090,7 +4092,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 12.5,
+  "sec": 12.6,
   "ext_hold": []
  },
  {
@@ -4126,7 +4128,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 12.4,
+  "sec": 12.6,
   "ext_hold": []
  },
  {
@@ -4180,7 +4182,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 12.2,
+  "sec": 12.6,
   "ext_hold": []
  },
  {
@@ -4198,7 +4200,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 12.4,
+  "sec": 12.5,
   "ext_hold": []
  },
  {
@@ -4234,7 +4236,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 12.6,
+  "sec": 12.3,
   "ext_hold": []
  },
  {
@@ -4252,7 +4254,7 @@
   ],
   "clicks": 27,
   "kind": "page",
-  "sec": 12.0,
+  "sec": 12.2,
   "ext_hold": []
  },
  {
@@ -4288,7 +4290,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 12.8,
+  "sec": 13.0,
   "ext_hold": []
  },
  {
@@ -4306,7 +4308,7 @@
   ],
   "clicks": 41,
   "kind": "page",
-  "sec": 13.7,
+  "sec": 13.8,
   "ext_hold": []
  },
  {
@@ -4323,7 +4325,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 12.6,
+  "sec": 12.7,
   "ext_hold": []
  },
  {
@@ -4341,7 +4343,7 @@
   ],
   "clicks": 39,
   "kind": "page",
-  "sec": 13.4,
+  "sec": 13.2,
   "ext_hold": []
  },
  {
@@ -4377,7 +4379,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 12.7,
+  "sec": 12.8,
   "ext_hold": []
  },
  {
@@ -4430,7 +4432,7 @@
   ],
   "clicks": 43,
   "kind": "page",
-  "sec": 13.9,
+  "sec": 13.8,
   "ext_hold": []
  },
  {
@@ -4448,7 +4450,7 @@
   ],
   "clicks": 39,
   "kind": "page",
-  "sec": 13.1,
+  "sec": 13.2,
   "ext_hold": []
  },
  {
@@ -4484,7 +4486,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 12.7,
+  "sec": 12.9,
   "ext_hold": []
  },
  {
@@ -4520,7 +4522,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 12.8,
+  "sec": 13.2,
   "ext_hold": []
  },
  {
@@ -4537,7 +4539,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 12.2,
+  "sec": 12.4,
   "ext_hold": []
  },
  {
@@ -4555,7 +4557,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 12.5,
+  "sec": 12.6,
   "ext_hold": []
  },
  {
@@ -4591,7 +4593,7 @@
   ],
   "clicks": 37,
   "kind": "page",
-  "sec": 12.8,
+  "sec": 13.0,
   "ext_hold": []
  },
  {
@@ -4645,7 +4647,7 @@
   ],
   "clicks": 43,
   "kind": "page",
-  "sec": 13.8,
+  "sec": 14.1,
   "ext_hold": []
  },
  {
@@ -4681,7 +4683,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 13.0,
+  "sec": 12.8,
   "ext_hold": []
  },
  {
@@ -4699,7 +4701,7 @@
   ],
   "clicks": 29,
   "kind": "page",
-  "sec": 12.3,
+  "sec": 12.4,
   "ext_hold": []
  },
  {
@@ -4735,7 +4737,7 @@
   ],
   "clicks": 39,
   "kind": "page",
-  "sec": 13.1,
+  "sec": 13.3,
   "ext_hold": []
  },
  {
@@ -4753,7 +4755,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 12.4,
+  "sec": 12.6,
   "ext_hold": []
  },
  {
@@ -4807,7 +4809,7 @@
   ],
   "clicks": 37,
   "kind": "page",
-  "sec": 14.0,
+  "sec": 13.2,
   "ext_hold": []
  },
  {
@@ -4860,7 +4862,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 13.3,
+  "sec": 12.5,
   "ext_hold": []
  },
  {
@@ -4896,7 +4898,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 12.8,
+  "sec": 13.4,
   "ext_hold": []
  },
  {
@@ -4914,7 +4916,7 @@
   ],
   "clicks": 37,
   "kind": "page",
-  "sec": 13.2,
+  "sec": 13.5,
   "ext_hold": []
  },
  {
@@ -4932,7 +4934,7 @@
   ],
   "clicks": 39,
   "kind": "page",
-  "sec": 13.3,
+  "sec": 13.5,
   "ext_hold": []
  },
  {
@@ -4950,7 +4952,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 12.5,
+  "sec": 12.6,
   "ext_hold": []
  },
  {
@@ -4986,7 +4988,7 @@
   ],
   "clicks": 27,
   "kind": "page",
-  "sec": 12.1,
+  "sec": 12.9,
   "ext_hold": []
  },
  {
@@ -5004,7 +5006,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 12.8,
+  "sec": 13.0,
   "ext_hold": []
  },
  {
@@ -5040,7 +5042,7 @@
   ],
   "clicks": 37,
   "kind": "page",
-  "sec": 13.0,
+  "sec": 13.3,
   "ext_hold": []
  },
  {
@@ -5058,7 +5060,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 12.5,
+  "sec": 12.6,
   "ext_hold": []
  },
  {
@@ -5076,7 +5078,7 @@
   ],
   "clicks": 41,
   "kind": "page",
-  "sec": 13.3,
+  "sec": 13.5,
   "ext_hold": []
  },
  {
@@ -5130,7 +5132,7 @@
   ],
   "clicks": 41,
   "kind": "page",
-  "sec": 13.6,
+  "sec": 13.7,
   "ext_hold": []
  },
  {
@@ -5148,7 +5150,7 @@
   ],
   "clicks": 29,
   "kind": "page",
-  "sec": 12.5,
+  "sec": 12.6,
   "ext_hold": []
  },
  {
@@ -5184,7 +5186,7 @@
   ],
   "clicks": 23,
   "kind": "page",
-  "sec": 12.7,
+  "sec": 11.6,
   "ext_hold": []
  },
  {
@@ -5202,7 +5204,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 12.9,
+  "sec": 13.1,
   "ext_hold": []
  },
  {
@@ -5220,7 +5222,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 12.4,
+  "sec": 12.3,
   "ext_hold": []
  },
  {
@@ -5256,7 +5258,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 12.5,
+  "sec": 12.7,
   "ext_hold": []
  },
  {
@@ -5327,7 +5329,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 12.7,
+  "sec": 13.5,
   "ext_hold": []
  },
  {
@@ -5381,7 +5383,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 12.9,
+  "sec": 12.8,
   "ext_hold": []
  },
  {
@@ -5435,7 +5437,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 12.6,
+  "sec": 12.8,
   "ext_hold": []
  },
  {
@@ -5489,7 +5491,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 12.8,
+  "sec": 12.7,
   "ext_hold": []
  },
  {
@@ -5507,7 +5509,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 12.5,
+  "sec": 12.4,
   "ext_hold": []
  },
  {
@@ -5525,7 +5527,7 @@
   ],
   "clicks": 37,
   "kind": "page",
-  "sec": 13.3,
+  "sec": 13.1,
   "ext_hold": []
  },
  {
@@ -5543,7 +5545,7 @@
   ],
   "clicks": 37,
   "kind": "page",
-  "sec": 13.7,
+  "sec": 13.5,
   "ext_hold": []
  },
  {
@@ -5578,7 +5580,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 13.1,
+  "sec": 12.8,
   "ext_hold": []
  },
  {
@@ -5614,7 +5616,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 12.8,
+  "sec": 12.9,
   "ext_hold": []
  },
  {
@@ -5668,7 +5670,7 @@
   ],
   "clicks": 29,
   "kind": "page",
-  "sec": 12.3,
+  "sec": 12.2,
   "ext_hold": []
  },
  {
@@ -5704,7 +5706,7 @@
   ],
   "clicks": 63,
   "kind": "page",
-  "sec": 16.0,
+  "sec": 15.9,
   "ext_hold": []
  },
  {
@@ -5722,7 +5724,7 @@
   ],
   "clicks": 49,
   "kind": "page",
-  "sec": 14.6,
+  "sec": 14.4,
   "ext_hold": []
  },
  {
@@ -5758,7 +5760,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 13.1,
+  "sec": 12.9,
   "ext_hold": []
  },
  {
@@ -5776,7 +5778,7 @@
   ],
   "clicks": 37,
   "kind": "page",
-  "sec": 12.9,
+  "sec": 12.8,
   "ext_hold": []
  },
  {
@@ -5794,7 +5796,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 13.1,
+  "sec": 12.9,
   "ext_hold": []
  },
  {
@@ -5830,7 +5832,7 @@
   ],
   "clicks": 29,
   "kind": "page",
-  "sec": 12.6,
+  "sec": 12.4,
   "ext_hold": []
  },
  {
@@ -5848,7 +5850,7 @@
   ],
   "clicks": 29,
   "kind": "page",
-  "sec": 12.3,
+  "sec": 12.2,
   "ext_hold": []
  },
  {
@@ -5866,7 +5868,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 12.4,
+  "sec": 13.4,
   "ext_hold": []
  },
  {
@@ -5884,7 +5886,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 12.8,
+  "sec": 12.6,
   "ext_hold": []
  },
  {
@@ -5920,7 +5922,7 @@
   ],
   "clicks": 43,
   "kind": "page",
-  "sec": 14.1,
+  "sec": 13.9,
   "ext_hold": []
  },
  {
@@ -5956,7 +5958,7 @@
   ],
   "clicks": 29,
   "kind": "page",
-  "sec": 12.4,
+  "sec": 12.6,
   "ext_hold": []
  },
  {
@@ -5974,7 +5976,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 13.2,
+  "sec": 12.7,
   "ext_hold": []
  },
  {
@@ -6010,7 +6012,7 @@
   ],
   "clicks": 51,
   "kind": "page",
-  "sec": 14.5,
+  "sec": 14.7,
   "ext_hold": []
  },
  {
@@ -6028,7 +6030,7 @@
   ],
   "clicks": 37,
   "kind": "page",
-  "sec": 13.1,
+  "sec": 13.3,
   "ext_hold": []
  },
  {
@@ -6046,7 +6048,7 @@
   ],
   "clicks": 29,
   "kind": "page",
-  "sec": 13.0,
+  "sec": 12.1,
   "ext_hold": []
  },
  {
@@ -6082,7 +6084,7 @@
   ],
   "clicks": 37,
   "kind": "page",
-  "sec": 13.2,
+  "sec": 13.0,
   "ext_hold": []
  },
  {
@@ -6118,7 +6120,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 12.6,
+  "sec": 12.5,
   "ext_hold": []
  },
  {
@@ -6154,7 +6156,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 12.8,
+  "sec": 12.9,
   "ext_hold": []
  },
  {
@@ -6172,7 +6174,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 13.0,
+  "sec": 12.8,
   "ext_hold": []
  },
  {
@@ -6190,7 +6192,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 13.1,
+  "sec": 13.0,
   "ext_hold": []
  },
  {
@@ -6226,7 +6228,7 @@
   ],
   "clicks": 37,
   "kind": "page",
-  "sec": 13.0,
+  "sec": 13.1,
   "ext_hold": []
  },
  {
@@ -6244,7 +6246,7 @@
   ],
   "clicks": 39,
   "kind": "page",
-  "sec": 13.3,
+  "sec": 13.5,
   "ext_hold": []
  },
  {
@@ -6279,7 +6281,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 12.6,
+  "sec": 12.4,
   "ext_hold": []
  },
  {
@@ -6297,7 +6299,7 @@
   ],
   "clicks": 39,
   "kind": "page",
-  "sec": 13.4,
+  "sec": 13.2,
   "ext_hold": []
  },
  {
@@ -6315,7 +6317,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 12.6,
+  "sec": 12.8,
   "ext_hold": []
  },
  {
@@ -6351,7 +6353,7 @@
   ],
   "clicks": 29,
   "kind": "page",
-  "sec": 12.4,
+  "sec": 12.5,
   "ext_hold": []
  },
  {
@@ -6368,7 +6370,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 12.4,
+  "sec": 12.5,
   "ext_hold": []
  },
  {
@@ -6386,7 +6388,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 12.8,
+  "sec": 12.4,
   "ext_hold": []
  },
  {
@@ -6404,7 +6406,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 12.6,
+  "sec": 12.5,
   "ext_hold": []
  },
  {
@@ -6422,7 +6424,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 12.3,
+  "sec": 12.5,
   "ext_hold": []
  },
  {
@@ -6440,7 +6442,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 13.0,
+  "sec": 13.2,
   "ext_hold": []
  },
  {
@@ -6530,7 +6532,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 12.7,
+  "sec": 12.8,
   "ext_hold": []
  },
  {
@@ -6548,7 +6550,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 12.8,
+  "sec": 12.7,
   "ext_hold": []
  },
  {
@@ -6566,7 +6568,7 @@
   ],
   "clicks": 37,
   "kind": "page",
-  "sec": 13.9,
+  "sec": 13.1,
   "ext_hold": []
  },
  {
@@ -6638,7 +6640,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 13.1,
+  "sec": 13.2,
   "ext_hold": []
  },
  {
@@ -6656,7 +6658,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 12.6,
+  "sec": 12.7,
   "ext_hold": []
  },
  {
@@ -6728,7 +6730,7 @@
   ],
   "clicks": 47,
   "kind": "page",
-  "sec": 14.5,
+  "sec": 14.6,
   "ext_hold": []
  },
  {
@@ -6745,7 +6747,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 12.7,
+  "sec": 12.4,
   "ext_hold": []
  },
  {
@@ -6763,7 +6765,7 @@
   ],
   "clicks": 43,
   "kind": "page",
-  "sec": 13.8,
+  "sec": 14.0,
   "ext_hold": []
  },
  {
@@ -6781,7 +6783,7 @@
   ],
   "clicks": 45,
   "kind": "page",
-  "sec": 14.9,
+  "sec": 14.0,
   "ext_hold": []
  },
  {
@@ -6816,7 +6818,7 @@
   ],
   "clicks": 37,
   "kind": "page",
-  "sec": 13.0,
+  "sec": 13.1,
   "ext_hold": []
  },
  {
@@ -6834,7 +6836,7 @@
   ],
   "clicks": 37,
   "kind": "page",
-  "sec": 13.2,
+  "sec": 13.1,
   "ext_hold": []
  },
  {
@@ -6869,7 +6871,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 12.8,
+  "sec": 13.0,
   "ext_hold": []
  },
  {
@@ -6887,7 +6889,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 12.8,
+  "sec": 12.9,
   "ext_hold": []
  },
  {
@@ -6905,7 +6907,7 @@
   ],
   "clicks": 39,
   "kind": "page",
-  "sec": 13.3,
+  "sec": 13.4,
   "ext_hold": []
  },
  {
@@ -6923,7 +6925,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 12.5,
+  "sec": 12.6,
   "ext_hold": []
  },
  {
@@ -6941,7 +6943,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 13.0,
+  "sec": 13.1,
   "ext_hold": []
  },
  {
@@ -6959,7 +6961,7 @@
   ],
   "clicks": 27,
   "kind": "page",
-  "sec": 12.0,
+  "sec": 12.2,
   "ext_hold": []
  },
  {
@@ -6977,7 +6979,7 @@
   ],
   "clicks": 29,
   "kind": "page",
-  "sec": 12.0,
+  "sec": 12.1,
   "ext_hold": []
  },
  {
@@ -7031,7 +7033,7 @@
   ],
   "clicks": 39,
   "kind": "page",
-  "sec": 13.6,
+  "sec": 14.5,
   "ext_hold": []
  },
  {
@@ -7049,7 +7051,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 12.8,
+  "sec": 13.0,
   "ext_hold": []
  },
  {
@@ -7067,7 +7069,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 13.7,
+  "sec": 12.9,
   "ext_hold": []
  },
  {
@@ -7085,7 +7087,7 @@
   ],
   "clicks": 41,
   "kind": "page",
-  "sec": 14.0,
+  "sec": 13.7,
   "ext_hold": []
  },
  {
@@ -7139,7 +7141,7 @@
   ],
   "clicks": 41,
   "kind": "page",
-  "sec": 13.8,
+  "sec": 13.7,
   "ext_hold": []
  },
  {
@@ -7174,7 +7176,7 @@
   ],
   "clicks": 39,
   "kind": "page",
-  "sec": 13.9,
+  "sec": 13.6,
   "ext_hold": []
  },
  {
@@ -7210,7 +7212,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 12.9,
+  "sec": 13.7,
   "ext_hold": []
  },
  {
@@ -7228,7 +7230,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 13.0,
+  "sec": 12.9,
   "ext_hold": []
  },
  {
@@ -7246,7 +7248,7 @@
   ],
   "clicks": 39,
   "kind": "page",
-  "sec": 13.5,
+  "sec": 13.6,
   "ext_hold": []
  },
  {
@@ -7282,7 +7284,7 @@
   ],
   "clicks": 19,
   "kind": "page",
-  "sec": 11.0,
+  "sec": 11.1,
   "ext_hold": []
  },
  {
@@ -7298,7 +7300,7 @@
   ],
   "clicks": 19,
   "kind": "page",
-  "sec": 11.2,
+  "sec": 11.3,
   "ext_hold": []
  },
  {
@@ -7314,7 +7316,7 @@
   ],
   "clicks": 27,
   "kind": "page",
-  "sec": 13.0,
+  "sec": 12.1,
   "ext_hold": []
  },
  {
@@ -7332,7 +7334,7 @@
   ],
   "clicks": 19,
   "kind": "page",
-  "sec": 11.0,
+  "sec": 11.1,
   "ext_hold": []
  },
  {
@@ -7350,7 +7352,7 @@
   ],
   "clicks": 27,
   "kind": "page",
-  "sec": 11.8,
+  "sec": 12.0,
   "ext_hold": []
  },
  {
@@ -7368,7 +7370,7 @@
   ],
   "clicks": 21,
   "kind": "page",
-  "sec": 11.3,
+  "sec": 11.4,
   "ext_hold": []
  },
  {
@@ -7386,7 +7388,7 @@
   ],
   "clicks": 19,
   "kind": "page",
-  "sec": 11.0,
+  "sec": 11.2,
   "ext_hold": []
  },
  {
@@ -7404,7 +7406,7 @@
   ],
   "clicks": 21,
   "kind": "page",
-  "sec": 11.2,
+  "sec": 11.5,
   "ext_hold": []
  },
  {
@@ -7422,7 +7424,7 @@
   ],
   "clicks": 29,
   "kind": "page",
-  "sec": 12.2,
+  "sec": 12.3,
   "ext_hold": []
  },
  {
@@ -7440,7 +7442,7 @@
   ],
   "clicks": 29,
   "kind": "page",
-  "sec": 12.2,
+  "sec": 12.1,
   "ext_hold": []
  },
  {
@@ -7458,7 +7460,7 @@
   ],
   "clicks": 27,
   "kind": "page",
-  "sec": 12.0,
+  "sec": 12.1,
   "ext_hold": []
  },
  {
@@ -7476,7 +7478,7 @@
   ],
   "clicks": 25,
   "kind": "page",
-  "sec": 12.0,
+  "sec": 11.9,
   "ext_hold": []
  },
  {
@@ -7506,7 +7508,7 @@
   ],
   "clicks": 5,
   "kind": "page",
-  "sec": 3.3,
+  "sec": 3.4,
   "ext_hold": []
  },
  {
@@ -7536,7 +7538,7 @@
   ],
   "clicks": 7,
   "kind": "page",
-  "sec": 9.5,
+  "sec": 9.6,
   "ext_hold": []
  },
  {

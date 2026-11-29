@@ -545,6 +545,11 @@ window.CALC_REGISTRY = {
         "name": "글자수 세기"
       },
       {
+        "slug": "neis-byte",
+        "icon": "🏫",
+        "name": "나이스 생기부 글자수 계산기"
+      },
+      {
         "slug": "lunar-calendar",
         "icon": "🌙",
         "name": "음력 양력 변환기"

@@ -94,6 +94,7 @@
  "tools/naesin-grade": "내신 등급 계산기",
  "tools/achievement-grade": "성취도 계산기",
  "tools/char-count": "글자수 세기",
+ "tools/neis-byte": "나이스 생기부 글자수 계산기",
  "tools/lunar-calendar": "음력 양력 변환기",
  "auto/auto-loan": "자동차 할부",
  "auto/auto-tax": "자동차세",

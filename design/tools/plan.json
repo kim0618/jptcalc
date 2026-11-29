@@ -1102,7 +1102,8 @@
      "gpa",
      "naesin-grade",
      "achievement-grade",
-     "char-count"
+     "char-count",
+     "neis-byte"
     ]
    ]
   ],
@@ -1218,6 +1219,16 @@
      },
      {
       "to": "unit-converter"
+     }
+    ]
+   },
+   "neis-byte": {
+    "next": [
+     {
+      "to": "char-count"
+     },
+     {
+      "to": "naesin-grade"
      }
     ]
    }
