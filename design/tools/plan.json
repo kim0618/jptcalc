@@ -474,7 +474,8 @@
      "investment",
      "stock-average",
      "loan-repayment",
-     "prepayment-fee"
+     "prepayment-fee",
+     "lotto-tax"
     ]
    ]
   ],
@@ -622,6 +623,16 @@
      },
      {
       "to": "investment"
+     }
+    ]
+   },
+   "lotto-tax": {
+    "next": [
+     {
+      "to": "deposit"
+     },
+     {
+      "to": "savings"
      }
     ]
    }

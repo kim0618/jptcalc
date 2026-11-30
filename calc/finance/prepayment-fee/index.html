@@ -217,6 +217,7 @@
       <a href="/calc/finance/savings/" class="sibling-link">적금 만기</a>
       <a href="/calc/finance/compound/" class="sibling-link">복리 계산</a>
       <a href="/calc/finance/loan-repayment/" class="sibling-link">대출 상환</a>
+      <a href="/calc/finance/lotto-tax/" class="sibling-link">로또 세금</a>
       <a href="/calc/finance/investment/" class="sibling-link">투자 수익률</a>
       <a href="/calc/finance/stock-average/" class="sibling-link">주식 평단가</a>
       <a href="/calc/finance/jangbyeong-savings/" class="sibling-link">장병내일준비적금</a>
@@ -292,8 +293,8 @@ function submitPf(){
 <script>document.querySelectorAll('input[type=date]').forEach(function(el){flatpickr(el,{locale:'ko',dateFormat:'Y-m-d',altInput:true,altFormat:'Y.m.d',onReady:function(d,s,fp){if(fp.altInput){fp.altInput.setAttribute('inputmode','decimal');fp.altInput.placeholder='2026.01.15'}},parseDate:function(s){var m=String(s).match(/(\d{4})\D+(\d{1,2})\D+(\d{1,2})/);return m?new Date(+m[1],m[2]-1,+m[3]):undefined},disableMobile:true,monthSelectorType:'dropdown',allowInput:true})});</script>
 <script src="/assets/calc-validate.js?v=80f1784e"></script>
 <script src="/assets/calc-result-tools.js?v=25a4281d"></script>
-<script src="/assets/calc-registry.js?v=45808768"></script>
-<script src="/assets/ds/site-shell.js?v=d6c74cc8"></script>
+<script src="/assets/calc-registry.js?v=db420a41"></script>
+<script src="/assets/ds/site-shell.js?v=9ad3da56"></script>
 <script>
 window.ARTICLE_INFO_CONFIG = {
   author: '제이퍼 계산기 편집팀',

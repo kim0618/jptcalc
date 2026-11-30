@@ -49,6 +49,7 @@
  "finance/compound": "복리 계산",
  "finance/loan-repayment": "대출 상환",
  "finance/prepayment-fee": "중도상환수수료",
+ "finance/lotto-tax": "로또 세금",
  "finance/investment": "투자 수익률",
  "finance/stock-average": "주식 평단가",
  "finance/jangbyeong-savings": "장병내일준비적금",

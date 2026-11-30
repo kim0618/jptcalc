@@ -278,6 +278,11 @@ window.CALC_REGISTRY = {
         "name": "중도상환수수료"
       },
       {
+        "slug": "lotto-tax",
+        "icon": "🎟️",
+        "name": "로또 세금"
+      },
+      {
         "slug": "investment",
         "icon": "📉",
         "name": "투자 수익률"
