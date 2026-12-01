@@ -205,7 +205,8 @@ def convert(cat, slug):
     aff = ''
     m = re.search(r'\s*<a class="affiliate-banner".*?</a>\s*(<p class="affiliate-disclosure">.*?</p>)?', rest, re.S)
     if m:
-        aff = m.group(0).strip().replace('rel="noopener noreferrer sponsored">', 'rel="noopener noreferrer sponsored">\n      <span class="ds-icon-badge">' + I('shield-check') + '</span>', 1)
+        _ic = re.search(r'<a class="affiliate-banner"[^>]*\sdata-icon="([a-z-]+)"', m.group(0))   # 원본에서 아이콘 지정(2026-12-01, 없으면 방패)
+        aff = m.group(0).strip().replace('rel="noopener noreferrer sponsored">', 'rel="noopener noreferrer sponsored">\n      <span class="ds-icon-badge">' + I(_ic.group(1) if _ic else 'shield-check') + '</span>', 1)
         rest = rest.replace(m.group(0), '\n', 1)
     toc = []
     em = re.search(r'<div class="explain-section">\s*<button class="explain-toggle[^"]*"[^>]*>(.*?)</button>\s*<div class="explain-body[^"]*">', rest, re.S)
@@ -467,6 +468,8 @@ def convert(cat, slug):
     _fx = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'page_fixes.json'), encoding='utf-8')).get(key, [])
     for _o, _n in _fx:   # 페이지별 보정(design/tools/page_fixes.json)
         assert out.count(_o) == 1, (key, _o); out = out.replace(_o, _n)
+    from move_aff import move as _move_aff   # 제휴 배너는 결과 옆 '이어서 계산' 안으로(2026-12-01 CPA 화면 조정)
+    out = _move_aff(out)[0]
     from asset_version import stamp_html, stamp_sources; stamp_sources()   # 공용 CSS·JS 주소에 ?v=내용 해시(캐시 버전)
     open(p, 'w', encoding='utf-8').write(stamp_html(out))
     print(f'{key}: money={money} calc={calc_fn} card={card_id} parse패치={patched} style유지={len(kept)} extra={"결과열" if extra_in_result else ("있음" if extra else "-")} toc={[t[1] for t in toc]} chips={chips}')

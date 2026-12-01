@@ -581,6 +581,12 @@
     var bottom = (vv ? vv.height + vv.offsetTop : innerHeight) - rbar.offsetHeight - (kb ? 0 : tabbar.offsetHeight);
     return r.top >= (header ? header.offsetHeight : 0) && r.bottom <= bottom;
   }
+  function affVisible() {
+    var a = document.querySelector('.ds-calc-next > .ds-aff');
+    if (!a) return false;
+    var r = a.getBoundingClientRect(), vv = window.visualViewport;
+    return r.bottom > (header ? header.offsetHeight : 0) && r.top < (vv ? vv.height + vv.offsetTop : innerHeight);
+  }
   function renderBar() {
     var done = RB.remaining === 0 && RB.value != null;
     rbar.classList.toggle('is-wait', !done);
@@ -595,7 +601,8 @@
     if (main !== RB._main) { rbar.querySelector('.ds-rbar-main').innerHTML = main; RB._main = main; }
     if (act !== RB._act) { rbar.querySelector('.ds-rbar-act').innerHTML = act; RB._act = act; }
     // 미완성 상태는 결과가 아직 없으므로 결과 카드 위치와 상관없이 보인다
-    var show = RB.started && (kb || !done || !targetVisible());
+    // 결과 바로 아래 제휴 카드(.ds-aff)가 화면에 보이는 동안도 숨긴다: 막대가 카드 버튼을 덮지 않게(2026-12-01)
+    var show = RB.started && (kb || !done || (!targetVisible() && !affVisible()));
     rbar.hidden = !show;
     document.body.classList.toggle('ds-rbar-on', show && !kb);
   }

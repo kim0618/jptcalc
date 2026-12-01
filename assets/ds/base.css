@@ -1382,3 +1382,28 @@ html body .ds-trust-unified .trust-block__disclaimer b { color: var(--text); fon
   .h-cat-tiles a { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-1); }
   .h-cat-tiles .ds-cat-ico { grid-row: auto; width: 32px; height: 32px; }
 }
+
+/* ── 제휴 카드(2026-12-01 CPA, 사용자 GPT 시안의 카드 모양 반영): 결과 옆 '이어서 계산' 영역 안 .ds-aff ──
+   위치: 모바일·태블릿은 결과 바로 아래(이어서 계산 위), PC는 오른쪽 칸 이어서 계산 카드 아래·'집 살 때' 위. 블로그는 본문 중간·끝.
+   모양: 소제목 '함께 보면 좋은 서비스' + 흰→연파랑 카드, 파란 아이콘 타일, 오른쪽 위 회색 '광고' 알약(누르는 곳이 아니라 표시, 링크 바로 옆이어야 함), 오른쪽 세로 가운데 회색 ›('이어서 계산' 카드와 같은 모양, 12/1 사용자: 동그라미 ↗ 불필요), 아래 한 줄 고지. 버튼(cta)은 숨김 */
+.ds-aff { display: flex; flex-direction: column; gap: var(--space-2); }
+.ds-aff::before { content: '함께 보면 좋은 서비스'; display: flex; align-items: center; gap: 6px; padding-left: 22px; min-height: 18px; font-size: var(--fs-label); font-weight: var(--fw-label); color: var(--text-sub);
+  background: no-repeat left center / 16px 16px url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236B7280' stroke-width='2' stroke-linejoin='round'%3E%3Crect x='3' y='3' width='7' height='7' rx='1.5'/%3E%3Crect x='14' y='3' width='7' height='7' rx='1.5'/%3E%3Crect x='3' y='14' width='7' height='7' rx='1.5'/%3E%3Crect x='14' y='14' width='7' height='7' rx='1.5'/%3E%3C/svg%3E"); }
+.ds-calc-next > .ds-aff { order: -1; margin: 0 0 var(--space-field); }
+html body .ds-post-body .ds-aff { margin: var(--space-section) 0; }
+html body .ds-aff .affiliate-banner { position: relative; display: flex !important; flex-direction: row !important; flex-wrap: nowrap !important; align-items: center !important; gap: var(--space-4) !important; min-height: 104px; margin: 0 !important; padding: var(--space-4) var(--space-4) var(--space-4) var(--space-4) !important; border: 0 !important; border-radius: var(--radius-lg) !important;
+  background: linear-gradient(120deg, var(--surface) 45%, var(--primary-tint) 100%) !important; box-shadow: var(--shadow-card), 0 0 0 1px color-mix(in srgb, var(--primary) 22%, transparent) !important; color: var(--text) !important; text-decoration: none !important; }
+@media (hover: hover) { html body .ds-aff .affiliate-banner:hover { box-shadow: var(--shadow-card), 0 0 0 1.5px var(--primary) !important; } }
+html body .ds-aff .ds-icon-badge { width: 48px; height: 48px; border-radius: var(--radius-md); background: linear-gradient(145deg, var(--primary-tint), color-mix(in srgb, var(--primary) 18%, var(--surface))); color: var(--primary); }
+html body .ds-aff .ds-icon-badge .ds-i { width: 24px; height: 24px; }
+html body .ds-aff .affiliate-banner__text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; padding-right: 40px; }
+html body .ds-aff .affiliate-banner__title { font-size: var(--fs-body) !important; font-weight: var(--fw-title) !important; color: var(--navy) !important; line-height: 1.35; word-break: keep-all; }
+html body .ds-aff .affiliate-banner__desc { margin: 0 !important; font-size: var(--fs-meta) !important; font-weight: var(--fw-meta) !important; color: var(--text-sub) !important; line-height: 1.5; }
+html body .ds-aff .affiliate-banner__cta { display: none !important; }
+html body .ds-aff .affiliate-banner::before { content: '광고'; position: absolute; top: 10px; right: 12px; padding: 1px 8px; border-radius: 999px; box-shadow: inset 0 0 0 1px var(--line); background: var(--surface); color: var(--text-sub); font-size: 12px; font-weight: var(--fw-label); line-height: 18px; }
+html body .ds-aff .affiliate-banner::after { content: ''; position: absolute; right: 18px; top: 50%; width: 8px; height: 8px; margin-top: -4px; border-top: 2px solid var(--text-muted); border-right: 2px solid var(--text-muted); transform: rotate(45deg); }
+html body .ds-aff .affiliate-disclosure { margin: 0 !important; padding: 0 var(--space-1); font-size: var(--fs-meta) !important; color: var(--text-muted) !important; line-height: 1.45; }
+@media (min-width: 1024px) {
+  .ds-calc-next > .ds-aff { order: 2; margin: var(--space-4) 0 0; }
+  .ds-calc-next > .ds-sit-strip { order: 3; }
+}
