@@ -768,6 +768,8 @@ html body #jpt-cookie-bar[style*="display: none"], html body #jpt-cookie-bar[sty
 .ds-hub-group-sub { margin: 0 0 var(--space-3); font-size: var(--fs-meta); color: var(--text-sub); }
 /* 인라인 display:none으로 숨기는 원본 결과 상자(연봉 비교 등)도 대기 카드가 보이게 */
 .ds-wrap[style*="display:none"] ~ .ds-result-empty, .ds-wrap[style*="display: none"] ~ .ds-result-empty { display: block; }
+/* 반대로 .show 없이 인라인 display:block 등으로 띄우는 결과 카드(4대보험·연봉 비교): 결과가 나오면 대기 카드 숨김 */
+.result-card:is([style*="display:block"], [style*="display: block"], [style*="display:flex"], [style*="display: flex"], [style*="display:grid"], [style*="display: grid"]) ~ .ds-result-empty { display: none; }
 /* 원본에 주 결과 상자(.result-highlight)가 있는 카드(연봉 실수령액 등): 그 상자를 틴트 결과 박스로, 총계 줄은 보조 합계로 제자리 */
 :is(.ds-wrap, .result-card) .result-highlight { display: flex; flex-direction: column; gap: var(--space-1); margin: 0 0 var(--space-2); padding: var(--space-4); border: 0; border-radius: var(--radius-md); background: var(--primary-tint); text-align: left; }
 :is(.ds-wrap, .result-card) .rh-label { font-size: var(--fs-meta); font-weight: var(--fw-meta); color: var(--text-sub); }
