@@ -2,7 +2,7 @@
 """2026-12-03 애드팟 적용(사전심사 통과·휴대폰 인증 후). 링크는 cpa\\adpot_links_jptcalc.md(크롬 발급, 페이지마다 이름 붙인 홍보 URL).
 1) 텐핑 이사방 14곳 → 애드팟 모두이사(f7S5, 18,600원·승인 95%)
 2) 텐핑 넥센 5곳 → 애드팟 넥센타이어(o5g4, 18,000원·승인 97%, 30~65세)
-3) 새 자리: 내신 등급 계산기+내신 글 2편 → 아이비에듀 무료수업체험(SsG5, 중1~고2 학생, 지역 한정)
+3) (12/3 검수에서 제외) 아이비에듀 무료수업체험 - 애드팟 '학생 대상이라 사이트와 맞지 않음'
 4) 새 자리: 상속세 계산기+상속세 글 → 유품정리(Bn5i, 서울·경기·인천만)
 5) 새 자리: 실업급여·이직 계산기+실업급여 글 → 자격증 50여종 무료수강(KnD4, 24세 이상)
 광고주 규칙(캠페인 상세 원문, cpa\\adpot_approved.md): 모두이사 가격 명시·경쟁사 비교 금지, 원룸/용달 불가 / 넥센 '넥센타이어' 명시 필수,
@@ -34,15 +34,13 @@ NEX_CALC = {'used-car-tax': 'jc-used-car-tax', 'fuel-cost': 'jc-fuel-cost', 'aut
 NEX_BLOG = {'car-depreciation-guide': 'jb-car-depreciation', 'fuel-cost-guide': 'jb-fuel-cost'}
 # 새 자리: 계산기 (원본 경로 또는 None, 공개본 경로, 스펙, 링크 이름)
 NEW_CALC = [
-    ('design/tools/orig/tools/naesin-grade.html', 'calc/tools/naesin-grade/index.html', IBEDU, 'jc-naesin-grade'),
+    # 아이비에듀(내신 3곳)는 12/3 애드팟 검수에서 '학생 대상 캠페인이라 사이트와 맞지 않음'으로 제외 → 원래대로 제휴 없음
     (None, 'calc/realestate/inheritance/index.html', YUPUM, 'jc-inheritance'),   # 부동산 계산기는 생성기 없는 직접 수정 대상
     ('design/tools/orig/salary/unemployment.html', 'calc/salary/unemployment/index.html', CERT, 'jc-unemployment'),
     ('design/tools/orig/salary/job-change.html', 'calc/salary/job-change/index.html', CERT, 'jc-job-change'),
 ]
 # 새 자리: 글 (slug, 스펙, 링크 이름, 끝 배너를 넣을 소제목 앞부분)
 NEW_BLOG = [
-    ('naesin-grade-guide', IBEDU, 'jb-naesin-grade', '자주 묻는 질문'),
-    ('naesin-achievement-grade-guide', IBEDU, 'jb-naesin-achievement', '자주 나오는 질문'),
     ('inheritance-tax-guide', YUPUM, 'jb-inheritance-tax', '이것만 헷갈리지 마세요'),
     ('unemployment-benefit-guide', CERT, 'jb-unemployment-benefit', '자주 묻는 질문'),
 ]
