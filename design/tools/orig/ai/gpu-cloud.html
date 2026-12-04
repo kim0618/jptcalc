@@ -214,7 +214,7 @@
 const GPU={a100:{name:'A100',aws:2.74,gcp:3.67,azure:3.67},h100:{name:'H100 80GB',aws:5.12,gcp:4.58,azure:4.28},l4:{name:'L4 24GB',aws:0.81,gcp:0.70,azure:0.65}};
 let gpuType='a100';
 function fmtUsd(v){return '$'+v.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
-function fmtKrw(v){v=Math.round(v);if(v>=100000000)return Math.floor(v/100000000).toLocaleString()+'억 '+Math.floor((v%100000000)/10000).toLocaleString()+'만원';if(v>=10000)return Math.floor(v/10000).toLocaleString()+'만 '+(v%10000).toLocaleString()+'원';return v.toLocaleString()+'원';}
+function fmtKrw(v){v=Math.round(v);if(v>=100000000){var m=Math.floor((v%100000000)/10000);return Math.floor(v/100000000).toLocaleString()+'억'+(m?' '+m.toLocaleString()+'만':'')+'원';}if(v>=10000){var r=v%10000;return Math.floor(v/10000).toLocaleString()+'만'+(r?' '+r.toLocaleString():'')+'원';}return v.toLocaleString()+'원';}
 function setGpu(t,btn){gpuType=t;btn.parentElement.querySelectorAll('.seg-btn').forEach(b=>b.classList.remove('active'));btn.classList.add('active');calc();}
 function calc(){
   const h=parseFloat(document.getElementById('gpu-hours').value)||0;

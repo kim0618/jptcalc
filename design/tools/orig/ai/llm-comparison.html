@@ -4,19 +4,19 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>LLM 모델 성능·가격 비교표 - GPT vs Claude vs Gemini | 제이퍼 계산기</title>
-  <meta name="description" content="2026년 6월 기준 GPT-5.4, Claude Opus 4.8·Sonnet 4.6, Gemini 2.5 Pro 등 주요 LLM 모델의 가격, 컨텍스트 윈도우, 벤치마크 점수 비교." />
+  <meta name="description" content="2026년 12월 기준 GPT-6.2, Claude Opus 5.5·Sonnet 5.5, Gemini 4 등 주요 LLM 모델의 입력·출력 토큰 가격과 컨텍스트 윈도우 비교." />
   <link rel="icon" href="/assets/logo.svg" type="image/svg+xml" />
   <link rel="canonical" href="https://www.jptcalc.kr/calc/ai/llm-comparison/" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="LLM 모델 성능·가격 비교표 | 제이퍼 계산기" />
-  <meta property="og:description" content="2026년 6월 기준 GPT-5.4, Claude Opus 4.8·Sonnet 4.6, Gemini 2.5 Pro 등 주요 LLM 모델의 가격, 컨텍스트 윈도우, 벤치마크 점수 비교." />
+  <meta property="og:description" content="2026년 12월 기준 GPT-6.2, Claude Opus 5.5·Sonnet 5.5, Gemini 4 등 주요 LLM 모델의 입력·출력 토큰 가격과 컨텍스트 윈도우 비교." />
   <meta property="og:url" content="https://www.jptcalc.kr/calc/ai/llm-comparison/" />
   <meta property="og:site_name" content="제이퍼 계산기" />
   <meta property="og:locale" content="ko_KR" />
   <meta property="og:image" content="https://www.jptcalc.kr/android-chrome-512x512.png" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="LLM 모델 성능·가격 비교표 | 제이퍼 계산기" />
-  <meta name="twitter:description" content="2026년 6월 기준 GPT-5.4, Claude Opus 4.8·Sonnet 4.6, Gemini 2.5 Pro 등 주요 LLM 모델의 가격, 컨텍스트 윈도우, 벤치마크 점수 비교." />
+  <meta name="twitter:description" content="2026년 12월 기준 GPT-6.2, Claude Opus 5.5·Sonnet 5.5, Gemini 4 등 주요 LLM 모델의 입력·출력 토큰 가격과 컨텍스트 윈도우 비교." />
   <meta name="twitter:image" content="https://www.jptcalc.kr/android-chrome-512x512.png" />
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-BRSX3F10MZ"></script>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6112766558731601" crossorigin="anonymous"></script>
@@ -35,7 +35,7 @@
     {"@type":"ListItem","position":3,"name":"LLM 모델 성능·가격 비교표","item":"https://www.jptcalc.kr/calc/ai/llm-comparison/"}
   ]}
   </script>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"벤치마크 점수는 절대적인가요?","acceptedAnswer":{"@type":"Answer","text":"아닙니다. HumanEval, MMLU 등 공개 벤치마크 기반 상대 비교용 점수이며, 실제 서비스 적용 시 프롬프트 설계에 따라 결과가 달라질 수 있습니다."}},{"@type":"Question","name":"가격이 자주 바뀌나요?","acceptedAnswer":{"@type":"Answer","text":"네. AI 모델 가격은 경쟁과 기술 발전에 따라 빠르게 변동됩니다. 실제 적용 전 벤더 공식 사이트에서 최신 가격을 확인하세요."}},{"@type":"Question","name":"컨텍스트 윈도우가 크면 항상 좋은가요?","acceptedAnswer":{"@type":"Answer","text":"긴 문서 처리에는 유리하지만, 토큰 사용량이 늘어 비용도 증가합니다. 실제 사용 패턴에 맞는 모델을 선택하는 것이 중요합니다."}},{"@type":"Question","name":"API 가격이 표시된 것보다 높게 청구될 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"네. 프롬프트 캐싱, 배치 처리, 기업 요금제 여부에 따라 실제 청구금액이 달라집니다. 또한 시스템 프롬프트가 긴 경우 입력 토큰이 크게 늘어 비용이 올라갑니다. 실제 적용 전 작은 규모로 테스트해 월 토큰 사용량을 먼저 추정하는 것이 좋습니다."}},{"@type":"Question","name":"무료 티어나 크레딧이 제공되는 모델도 있나요?","acceptedAnswer":{"@type":"Answer","text":"2026년 6월 기준으로 Google Gemini API는 무료 티어를 제공하며, 일정 요청 수 이내에서는 무료로 사용할 수 있습니다. OpenAI와 Anthropic도 신규 가입 시 크레딧을 제공하는 경우가 있습니다. 단, 무료 티어에서는 처리 속도 제한이나 기능 제한이 있을 수 있으니 각 벤더 공식 가격 페이지에서 최신 조건을 확인하세요."}}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"벤치마크 점수는 절대적인가요?","acceptedAnswer":{"@type":"Answer","text":"아닙니다. HumanEval, MMLU 등 공개 벤치마크 기반 상대 비교용 점수이며, 실제 서비스 적용 시 프롬프트 설계에 따라 결과가 달라질 수 있습니다."}},{"@type":"Question","name":"가격이 자주 바뀌나요?","acceptedAnswer":{"@type":"Answer","text":"네. AI 모델 가격은 경쟁과 기술 발전에 따라 빠르게 변동됩니다. 실제 적용 전 벤더 공식 사이트에서 최신 가격을 확인하세요."}},{"@type":"Question","name":"컨텍스트 윈도우가 크면 항상 좋은가요?","acceptedAnswer":{"@type":"Answer","text":"긴 문서 처리에는 유리하지만, 토큰 사용량이 늘어 비용도 증가합니다. 실제 사용 패턴에 맞는 모델을 선택하는 것이 중요합니다."}},{"@type":"Question","name":"API 가격이 표시된 것보다 높게 청구될 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"네. 프롬프트 캐싱, 배치 처리, 기업 요금제 여부에 따라 실제 청구금액이 달라집니다. 또한 시스템 프롬프트가 긴 경우 입력 토큰이 크게 늘어 비용이 올라갑니다. 실제 적용 전 작은 규모로 테스트해 월 토큰 사용량을 먼저 추정하는 것이 좋습니다."}},{"@type":"Question","name":"무료 티어나 크레딧이 제공되는 모델도 있나요?","acceptedAnswer":{"@type":"Answer","text":"2026년 12월 기준으로 Google Gemini API는 Gemini 4 Hydrogen, Gemini 3.5 Flash-Lite 등 일부 모델에 무료 티어를 제공하며, 일정 요청 수 이내에서는 무료로 사용할 수 있습니다. Gemini 4 Carbon·Neon은 유료로만 쓸 수 있습니다. OpenAI와 Anthropic도 신규 가입 시 크레딧을 제공하는 경우가 있습니다. 단, 무료 티어에서는 처리 속도 제한이나 기능 제한이 있을 수 있으니 각 벤더 공식 가격 페이지에서 최신 조건을 확인하세요."}}]}</script>
   <style>
     /* llm-comparison 고유 스타일 */
     .input-wrap{position:relative}
@@ -81,13 +81,13 @@
 <main class="page-wrap">
   <div class="page-header">
     <div class="breadcrumb"><a href="/">홈</a><span class="breadcrumb-sep">›</span><a href="/calc/ai/">AI / 테크 비용 계산기</a><span class="breadcrumb-sep">›</span><span>LLM 모델 성능·가격 비교표</span></div>
-    <div class="page-header-badge">📊 2026년 6월 확인 기준</div>
+    <div class="page-header-badge">📊 2026년 12월 확인 기준</div>
     <h1>LLM 모델 성능·가격 비교표</h1>
     <p>GPT, Claude, Gemini 등 주요 LLM의 가격과 성능을 한눈에 비교하세요</p>
   </div>
     <div class="card guide-card">
       <div class="card-title">LLM 모델별 성능 / 가격 비교표</div>
-      <div class="info-box"><span class="info-icon">💡</span><p>2026년 6월 기준 주요 LLM 모델의 가격, 컨텍스트 윈도우, 벤치마크 점수를 한눈에 비교합니다.</p></div>
+      <div class="info-box"><span class="info-icon">💡</span><p>2026년 12월 기준 주요 LLM 모델의 가격과 컨텍스트 윈도우를 한눈에 비교합니다.</p></div>
       <div class="guide-table-wrap">
       <table id="llm-table">
         <thead><tr>
@@ -105,8 +105,9 @@
       <div style="font-size:11px;color:var(--gray-500);margin-top:12px;line-height:1.7">
         * <strong style="color:var(--primary)">보라색</strong> = 해당 항목의 최저가 또는 최고 점수<br>
         * 블렌드 단가 = (입력 × 1 + 출력 × 3) / 4 - 출력 토큰 비중이 더 큰 일반적 사용 패턴 가정<br>
-        * 코딩/추론 점수는 HumanEval, MMLU 등 공개 벤치마크 기반 <strong>상대 비교용 점수</strong>로, 절대값이 아닌 모델 간 비교에 참고하세요<br>
-        * 가격·스펙 데이터 기준일: <span id="llm-updated">2026-06</span>
+        * 가격은 표준 처리 기준입니다. GPT-6 계열은 입력 272K 토큰 초과 요청에 입력 2배·출력 1.5배, Claude Haiku 5.5는 프롬프트 10만 토큰 초과 요청에 입력 $0.50·출력 $2.50이 적용됩니다<br>
+        * 코딩/추론 점수는 새 라인업을 같은 기준으로 비교한 공개 점수를 확인하지 못해 이번 갱신에서 표시하지 않습니다<br>
+        * 가격·스펙 데이터 기준일: <span id="llm-updated">2026-12</span>
       </div>
     </div>
   <div class="adfit-slot" style="text-align:center;margin:28px 0">
@@ -120,12 +121,12 @@
       <p>서비스에 적합한 LLM 모델을 선택할 때 가격, 컨텍스트 윈도우, 코딩·추론 성능을 한눈에 비교하면 의사결정 시간을 줄일 수 있습니다.</p>
       <div class="guide-grid">
         <div class="guide-box"><strong>가격 비교</strong><span>입력·출력 토큰 단가를 모델별로 직접 비교</span></div>
-        <div class="guide-box"><strong>성능 비교</strong><span>코딩·추론 벤치마크 기준 상대 점수 확인</span></div>
+        <div class="guide-box"><strong>등급 비교</strong><span>벤더별 최상위·중간·경량 모델 단가 차이 확인</span></div>
         <div class="guide-box"><strong>모델 선택</strong><span>비용 대비 성능 효율이 높은 모델 판단</span></div>
       </div>
     </div>
     <div class="guide-card">
-      <h2>LLM 모델 선택 기준표 (2026년 6월 기준)</h2>
+      <h2>LLM 모델 선택 기준표 (2026년 12월 기준)</h2>
       <p>서비스 용도에 따라 최적 모델이 달라집니다. 아래 기준표를 참고해 목적에 맞는 모델 유형을 먼저 결정한 뒤 비교표에서 구체적 모델을 선택하세요. 가격·스펙은 각 벤더 공식 페이지에서 최신 값을 반드시 확인하세요.</p>
       <div class="guide-table-wrap">
         <table>
@@ -145,22 +146,24 @@
       <h3>예시 1 - 정다운(35세, 스타트업 CTO) 고객 응대 챗봇 도입</h3>
       <p>정다운 씨는 월 1억(100M) 토큰 처리 기준 월 API 비용 $100 이하 조건으로 적합한 모델을 탐색했습니다.</p>
       <ul>
-        <li>GPT-5.4 블렌드 단가(1:3 기준) $2.50/1M → 월 예상 비용 $250 (예산 초과)</li>
-        <li>Claude Sonnet 4.6 블렌드 단가 $3.00/1M → 월 예상 비용 $300 (예산 초과)</li>
-        <li>Claude Haiku 4.5 또는 Gemini 2.5 Flash 계열 → 월 비용 $10~50 수준 (적합)</li>
-        <li><strong>품질과 비용 균형을 위해 Haiku 또는 Flash 계열 테스트 후 결정을 권장합니다</strong></li>
+        <li>GPT-6.2 Sol 블렌드 단가(1:3 기준) $8.00/1M → 월 예상 비용 $800 (예산 초과)</li>
+        <li>Claude Sonnet 5.5 블렌드 단가 $8.00/1M → 월 예상 비용 $800 (예산 초과)</li>
+        <li>Gemini 3.5 Flash-Lite 블렌드 단가 $1.95/1M → 월 예상 비용 $195 (예산 초과)</li>
+        <li>Claude Haiku 5.5(프롬프트 10만 토큰 이하) 또는 GPT-6 Luna 블렌드 단가 $0.40/1M → 월 예상 비용 $40 (적합)</li>
+        <li><strong>품질과 비용 균형을 위해 Haiku 5.5와 Luna를 같은 질문으로 테스트한 뒤 결정을 권장합니다</strong></li>
       </ul>
       <h3>예시 2 - 한승민(28세, 개인 개발자) 코드 리뷰 자동화</h3>
       <p>한승민 씨는 코딩 성능을 최우선으로 하되 월 비용 $50 이하를 목표로 모델을 비교했습니다.</p>
       <ul>
-        <li>요구 조건: 코딩 벤치마크 상위권 + 월 50만 토큰 × 단가 ≤ $50</li>
-        <li>Claude Sonnet 4.6 블렌드 $3.00 × 0.5M = $1.50 (예산 내, 코딩 성능 상위권)</li>
+        <li>요구 조건: 벤더별 최상위 모델 + 월 50만 토큰 × 블렌드 단가 ≤ $50</li>
+        <li>Claude Fable 5.2 또는 GPT-6.2 Astra 블렌드 $32.00 × 0.5M = $16.00 (예산 내)</li>
+        <li>Claude Opus 5.5 또는 Gemini 4 Carbon 블렌드 $16.00 × 0.5M = $8.00 (예산 내)</li>
         <li><strong>월 50만 토큰 기준으로는 최상위 모델도 예산 내에서 사용 가능합니다</strong></li>
       </ul>
     </div>
     <div class="guide-card">
       <h2>LLM 선택 시 주의사항</h2>
-      <p>2026년 6월 기준 각 공식 가격 페이지에서 확인한 데이터입니다. AI 모델 가격과 스펙은 수시로 변동되므로 계약·예산 산정 전 반드시 최신 값을 확인하세요.</p>
+      <p>2026년 12월 4일 각 공식 가격 페이지에서 확인한 데이터입니다. AI 모델 가격과 스펙은 수시로 변동되므로 계약·예산 산정 전 반드시 최신 값을 확인하세요.</p>
       <div class="guide-grid">
         <div class="guide-box"><strong>가격 변동 잦음</strong><span>주요 LLM 가격은 경쟁 심화로 인해 수개월 간격으로 인하되는 경우가 많습니다. 이 표의 가격은 업데이트 시점 기준이므로 각 벤더 공식 가격 페이지에서 최신 값을 확인하세요.</span></div>
         <div class="guide-box"><strong>벤치마크 한계</strong><span>HumanEval, MMLU 등 공개 벤치마크는 상대 비교용입니다. 실제 서비스에 도입하기 전 본인의 프롬프트와 태스크로 직접 테스트하는 것이 가장 신뢰할 수 있는 방법입니다.</span></div>
@@ -173,23 +176,24 @@
       <div class="faq-item"><h3>가격이 자주 바뀌나요?</h3><p>네. AI 모델 가격은 경쟁과 기술 발전에 따라 빠르게 변동됩니다. 실제 적용 전 벤더 공식 사이트에서 최신 가격을 확인하세요.</p></div>
       <div class="faq-item"><h3>컨텍스트 윈도우가 크면 항상 좋은가요?</h3><p>긴 문서 처리에는 유리하지만, 토큰 사용량이 늘어 비용도 증가합니다. 실제 사용 패턴에 맞는 모델을 선택하는 것이 중요합니다.</p></div>
       <div class="faq-item"><h3>API 가격이 표시된 것보다 높게 청구될 수 있나요?</h3><p>네. 프롬프트 캐싱, 배치 처리, 기업 요금제 여부에 따라 실제 청구금액이 달라집니다. 또한 시스템 프롬프트가 긴 경우 입력 토큰이 크게 늘어 비용이 올라갑니다. 실제 적용 전 작은 규모로 테스트해 월 토큰 사용량을 먼저 추정하는 것이 좋습니다.</p></div>
-      <div class="faq-item"><h3>무료 티어나 크레딧이 제공되는 모델도 있나요?</h3><p>2026년 6월 기준으로 Google Gemini API는 무료 티어를 제공하며, 일정 요청 수 이내에서는 무료로 사용할 수 있습니다. OpenAI와 Anthropic도 신규 가입 시 크레딧을 제공하는 경우가 있습니다. 단, 무료 티어에서는 처리 속도 제한이나 기능 제한이 있을 수 있으니 각 벤더 공식 가격 페이지에서 최신 조건을 확인하세요.</p></div>
-      <div class="update-note">최종 검토: 2026.06.09 · 가격과 성능은 변동될 수 있습니다.</div>
+      <div class="faq-item"><h3>무료 티어나 크레딧이 제공되는 모델도 있나요?</h3><p>2026년 12월 기준으로 Google Gemini API는 Gemini 4 Hydrogen, Gemini 3.5 Flash-Lite 등 일부 모델에 무료 티어를 제공하며, 일정 요청 수 이내에서는 무료로 사용할 수 있습니다. Gemini 4 Carbon·Neon은 유료로만 쓸 수 있습니다. OpenAI와 Anthropic도 신규 가입 시 크레딧을 제공하는 경우가 있습니다. 단, 무료 티어에서는 처리 속도 제한이나 기능 제한이 있을 수 있으니 각 벤더 공식 가격 페이지에서 최신 조건을 확인하세요.</p></div>
+      <div class="update-note">최종 검토: 2026.12.04 · 가격과 성능은 변동될 수 있습니다.</div>
     </div>
   </div>
   <script>
   window.TRUST_BLOCK_CONFIG = {
-    standard: '2026년 6월 기준 각 AI 서비스 공식 스펙·가격표',
-    appliedFrom: '2026년 6월',
+    standard: '2026년 12월 기준 각 AI 서비스 공식 스펙·가격표',
+    appliedFrom: '2026년 12월',
     exceptions: [
       'AI 모델 성능·가격은 수시로 업데이트될 수 있습니다',
       '벤치마크 점수는 태스크 유형에 따라 다를 수 있습니다',
     ],
     references: [
-      { name: 'Anthropic(anthropic.com)', url: 'https://www.anthropic.com' },
-      { name: 'OpenAI(openai.com)', url: 'https://openai.com' },
+      { name: 'Anthropic 가격(platform.claude.com)', url: 'https://platform.claude.com/docs/en/about-claude/pricing' },
+      { name: 'OpenAI 가격(developers.openai.com)', url: 'https://developers.openai.com/api/docs/pricing' },
+      { name: 'Google Gemini 가격(ai.google.dev)', url: 'https://ai.google.dev/gemini-api/docs/pricing' },
     ],
-    lastReviewed: '2026.06',
+    lastReviewed: '2026.12',
   };
   </script>
   <script src="/assets/trust-block.js"></script>
@@ -241,8 +245,19 @@
   var minOut=Math.min.apply(null,order.map(function(id){return d[id].output;}));
   var minBlend=Math.min.apply(null,blendedVals);
   var maxCtx=Math.max.apply(null,ctxVals);
-  var maxCode=Math.max.apply(null,order.map(function(id){return d[id].coding;}));
-  var maxReas=Math.max.apply(null,order.map(function(id){return d[id].reasoning;}));
+  function nums(f){return order.map(function(id){return d[id][f];}).filter(function(v){return typeof v==='number';});}
+  var codeVals=nums('coding'),reasVals=nums('reasoning');
+  var showScore=codeVals.length>0||reasVals.length>0;
+  var maxCode=codeVals.length?Math.max.apply(null,codeVals):null;
+  var maxReas=reasVals.length?Math.max.apply(null,reasVals):null;
+  if(!showScore){
+    var ths=document.querySelectorAll('#llm-table thead th');
+    if(ths.length>=7){ths[5].style.display='none';ths[6].style.display='none';}
+  }
+  function scoreCell(v,isMax){
+    if(!showScore)return '';
+    return '<td style="'+(isMax?sBest:s)+'">'+(typeof v==='number'?v:'-')+'</td>';
+  }
   var s='text-align:center';
   var sBest=s+';color:var(--primary);font-weight:700';
   var tbody=document.getElementById('llm-tbody');
@@ -251,7 +266,7 @@
     var b=blended(m);
     var isMinIn=m.input===minIn, isMinOut=m.output===minOut, isMinBlend=b===minBlend;
     var isMaxCtx=ctxToNum(m.ctx)===maxCtx;
-    var isMaxCode=m.coding===maxCode, isMaxReas=m.reasoning===maxReas;
+    var isMaxCode=maxCode!==null&&m.coding===maxCode, isMaxReas=maxReas!==null&&m.reasoning===maxReas;
     var v=vendorOf(m.name);
     return '<tr>'+
       '<td>'+m.name+(v?'<div style="font-size:10px;color:var(--gray-500);font-weight:500;margin-top:2px">'+v+'</div>':'')+'</td>'+
@@ -259,8 +274,8 @@
       '<td style="'+(isMinOut?sBest:s)+'">$'+m.output.toFixed(2)+'</td>'+
       '<td style="'+(isMinBlend?sBest:s)+'">$'+b.toFixed(2)+'</td>'+
       '<td style="'+(isMaxCtx?sBest:s)+'">'+m.ctx+'</td>'+
-      '<td style="'+(isMaxCode?sBest:s)+'">'+m.coding+'</td>'+
-      '<td style="'+(isMaxReas?sBest:s)+'">'+m.reasoning+'</td>'+
+      scoreCell(m.coding,isMaxCode)+
+      scoreCell(m.reasoning,isMaxReas)+
     '</tr>';
   }).join('');
   if(window.AI_MODELS_UPDATED){
@@ -278,10 +293,10 @@
 <script>
 window.ARTICLE_INFO_CONFIG = {
   author: '제이퍼 계산기 편집팀',
-  reviewBasis: '2026년 6월 기준 공식 가격·스펙',
-  basisDate: '2026년 6월',
+  reviewBasis: '2026년 12월 기준 공식 가격·스펙',
+  basisDate: '2026년 12월',
   referenceOrg: '각 서비스 공식 페이지',
-  lastReviewed: '2026.06.09',
+  lastReviewed: '2026.12.04',
   category: 'ai'
 };
 </script>
