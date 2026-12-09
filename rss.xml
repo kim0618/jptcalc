@@ -5,9 +5,16 @@
     <link>https://www.jptcalc.kr/blog/</link>
     <description>세금, 부동산, 연봉, 금융, 건강, AI 등 실생활에 도움되는 계산 가이드와 정보를 제공합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 24 Nov 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://www.jptcalc.kr/rss.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title>월세 세액공제 조건과 계산 2026 - 최대 170만원, 총급여 5,500만원 넘으면 15%로 줄어듭니다</title>
+      <link>https://www.jptcalc.kr/blog/posts/rent-tax-credit-guide.html</link>
+      <description>월세 세액공제 조건과 계산법을 2026년 귀속 기준으로 풀었습니다. 총급여 8천만원 이하, 월세 연 1,000만원까지 15~17%로 최대 170만원이지만 낼 세금이 적으면 공제를 다 못 받고, 총급여가 5,500만원을 넘으면 17%가 15%로 내려갑니다.</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0900</pubDate>
+      <guid>https://www.jptcalc.kr/blog/posts/rent-tax-credit-guide.html</guid>
+    </item>
     <item>
       <title>고향사랑기부제 세액공제 2026 - 10만원은 전액, 20만원은 14.4만원 환급과 12월 31일 마감</title>
       <link>https://www.jptcalc.kr/blog/posts/hometown-donation-tax-credit-guide.html</link>
