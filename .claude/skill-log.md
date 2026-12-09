@@ -302,3 +302,5 @@
 | 2026-12-04 | 10:26 | jptcalc-refresh | DESKTOP-C4EV6UM |
 | 2026-12-09 | 08:48 | blog | DESKTOP-C4EV6UM |
 | 2026-12-09 | 09:03 | verify | DESKTOP-C4EV6UM |
+| 2026-12-09 | 16:30 | tistory | DESKTOP-C4EV6UM |
+| 2026-12-09 | 16:52 | tistory-verify | DESKTOP-C4EV6UM |

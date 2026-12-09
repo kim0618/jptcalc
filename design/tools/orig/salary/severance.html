@@ -98,6 +98,7 @@
           <div class="input-wrap"><input type="number" id="rt-end-m" placeholder="예) 3" min="1" max="12" oninput="calc()" /><span class="unit">월</span></div>
           <div class="input-wrap"><input type="number" id="rt-end-d" placeholder="예) 10" min="1" max="31" oninput="calc()" /><span class="unit">일</span></div>
         </div>
+        <div class="field-hint">마지막으로 근무한 날의 다음 날을 넣으세요. 12월 31일까지 일했다면 다음 해 1월 1일입니다.</div>
       </div>
     </div>
     <div class="card">
@@ -113,6 +114,11 @@
         <div class="converted" id="rt-bonus-conv"></div>
         <div class="field-hint">연봉에 포함된 상여금이면 0으로 입력</div>
       </div>
+      <div class="field">
+        <div class="field-label">1일 통상임금 <span class="label-hint">선택 · 원 단위</span></div>
+        <div class="input-wrap"><input type="number" id="rt-ordinary" placeholder="비우면 월급 ÷ 209 × 8" oninput="calc()" /><span class="unit">원</span></div>
+        <div class="field-hint">비워 두면 월급 ÷ 209시간 × 8시간(주 40시간 기준)으로 추정합니다. 월급에 연장·야간수당이 섞여 있거나 단시간 근로자라면 <a href="/calc/salary/ordinary-wage/">통상임금 계산기</a>로 구해 넣으세요.</div>
+      </div>
     </div>
     <div class="result-card" id="result">
       <div class="result-highlight">
@@ -122,13 +128,14 @@
       </div>
       <div class="result-row"><span class="result-label">재직일수</span><span class="result-value" id="rt-days">-</span></div>
       <div class="result-row"><span class="result-label">1일 평균임금</span><span class="result-value" id="rt-daily">-</span></div>
-      <div class="result-row"><span class="result-label">30일분 평균임금</span><span class="result-value" id="rt-30days">-</span></div>
+      <div class="result-row"><span class="result-label">1일 통상임금</span><span class="result-value" id="rt-ordinary-out">-</span></div>
+      <div class="result-row"><span class="result-label">30일분 적용 임금</span><span class="result-value" id="rt-30days">-</span></div>
       <div class="result-row result-total-row"><span class="result-total-label">퇴직금 (세전)</span><span class="result-total-value" id="rt-grand">-</span></div>
-      <p class="result-note">※ 법정 퇴직금 = 1일 평균임금 × 30 × (재직일수 / 365). 1일 평균임금 = (퇴직 전 3개월 급여 + 연간 상여금 × 3/12) ÷ 해당 3개월 총일수. 계속근로기간 1년 미만·주 15시간 미만 근로자는 지급 의무 없음. 표시 금액은 세전이며, 실제 수령 시 근속연수 공제가 반영된 퇴직소득세가 차감됩니다.</p>
+      <p class="result-note">※ 법정 퇴직금 = 1일 평균임금 × 30 × (재직일수 / 365). 1일 평균임금 = (퇴직 전 3개월 급여 + 연간 상여금 × 3/12) ÷ 해당 3개월 총일수. 평균임금이 통상임금보다 적으면 통상임금으로 계산합니다(근로기준법 제2조 제2항). 퇴직일은 마지막 근무일의 다음 날이며, 입사일의 1년 뒤 같은 날이 퇴직일이 되면 1년을 채운 것으로 봅니다. 계속근로기간 1년 미만·주 15시간 미만 근로자는 지급 의무 없음. 표시 금액은 세전이며, 실제 수령 시 근속연수 공제가 반영된 퇴직소득세가 차감됩니다.</p>
     </div>
   <script>
   window.TRUST_BLOCK_CONFIG = {
-    standard: '근로자퇴직급여 보장법 제8조, 2026년 1월 1일 기준',
+    standard: '근로자퇴직급여 보장법 제8조·근로기준법 제2조 제2항, 2026년 1월 1일 기준',
     appliedFrom: '2026년 1월 1일',
     exceptions: [
       '4주 평균 주 15시간 미만 단시간 근로자는 퇴직금이 발생하지 않습니다',
@@ -139,7 +146,7 @@
       { name: '고용노동부(moel.go.kr)', url: 'https://www.moel.go.kr' },
       { name: '고용노동부 민원마당(minwon.moel.go.kr)', url: 'https://minwon.moel.go.kr' },
     ],
-    lastReviewed: '2026.03',
+    lastReviewed: '2026.12',
   };
   </script>
   <script src="/assets/trust-block.js"></script>
@@ -155,7 +162,7 @@
       <div class="guide-grid">
         <div class="guide-box">
           <strong>계산 공식</strong>
-          <span>퇴직금 = (퇴직 전 3개월 총 급여 ÷ 해당 일수) × 30일 × (재직일수 ÷ 365). 3개월 총 급여에는 기본급, 수당, 상여금 포함.</span>
+          <span>퇴직금 = (퇴직 전 3개월 총 급여 ÷ 해당 일수) × 30일 × (재직일수 ÷ 365). 3개월 총 급여에는 기본급, 수당, 상여금 포함. 이렇게 구한 1일 평균임금이 1일 통상임금보다 적으면 통상임금으로 계산합니다.</span>
         </div>
         <div class="guide-box">
           <strong>지급 기한</strong>
@@ -174,7 +181,7 @@
     </div>
     <div class="guide-card">
       <h2>재직기간·급여별 퇴직금 계산 예시</h2>
-      <p>퇴직금은 재직일수, 마지막 3개월 평균임금, 상여금 포함 여부에 따라 금액이 달라집니다.</p>
+      <p>퇴직금은 재직일수, 마지막 3개월 평균임금, 상여금 포함 여부에 따라 금액이 달라집니다. 아래는 1월 1일 입사·1월 1일 퇴직, 1일 통상임금을 비워 둔 계산값이며 세 경우 모두 통상임금이 적용됐습니다.</p>
       <div class="guide-table-wrap">
         <table>
           <thead>
@@ -188,17 +195,17 @@
             <tr>
               <td>3년</td>
               <td>월 300만원 / 상여 없음</td>
-              <td>약 890만원</td>
+              <td>약 1,034만원</td>
             </tr>
             <tr>
               <td>5년</td>
               <td>월 400만원 / 연 상여 200만원 포함</td>
-              <td>약 2,060만원</td>
+              <td>약 2,298만원</td>
             </tr>
             <tr>
               <td>10년</td>
               <td>월 500만원 / 연 상여 400만원 포함</td>
-              <td>약 5,280만원</td>
+              <td>약 5,746만원</td>
             </tr>
           </tbody>
         </table>
@@ -207,7 +214,7 @@
       <ul>
         <li><strong>퇴직 직전 3개월 평균 월급</strong>에는 기본급뿐만 아니라 정기적으로 지급된 수당(직책수당·교통비 등)도 포함됩니다.</li>
         <li><strong>상여금</strong>은 연간 지급된 총 상여를 입력합니다. 연봉에 이미 포함된 구조라면 0으로 입력하세요.</li>
-        <li>입사일·퇴직일은 <strong>정확한 날짜</strong>로 입력할수록 재직일수 계산이 정확해집니다.</li>
+        <li>입사일·퇴직일은 <strong>정확한 날짜</strong>로 입력할수록 재직일수 계산이 정확해집니다. 퇴직일은 마지막 근무일이 아니라 그 <strong>다음 날</strong>입니다.</li>
         <li>주 15시간 미만 단시간 근로자는 법정 퇴직금 대상이 아닙니다.</li>
       </ul>
       <h3>결과 해석 방법</h3>
@@ -215,15 +222,15 @@
     </div>
     <div class="guide-card">
       <h2>월급여별 퇴직금 (근속 5년·상여 0)</h2>
-      <p style="font-size:14px;color:var(--gray-600);margin-bottom:12px">위 계산기에 대표 조건을 입력해 나온 실제 계산값입니다.</p>
+      <p style="font-size:14px;color:var(--gray-600);margin-bottom:12px">위 계산기에 2021년 1월 1일 입사, 2026년 1월 1일 퇴직, 수당 없는 월급으로 넣어 나온 실제 계산값입니다. 수당 없는 월급제는 1일 통상임금이 1일 평균임금보다 커서 통상임금으로 계산됩니다.</p>
       <div class="guide-table-wrap">
         <table>
-          <thead><tr><th>퇴직 전 월급여</th><th>재직일수</th><th>1일 평균임금</th><th>예상 퇴직금 (세전)</th></tr></thead>
+          <thead><tr><th>퇴직 전 월급여</th><th>1일 평균임금</th><th>1일 통상임금</th><th>예상 퇴직금 (세전)</th></tr></thead>
           <tbody>
-            <tr><td>250만원</td><td>1,825일</td><td>83,333원</td><td>1,250만원</td></tr>
-            <tr><td>300만원</td><td>1,825일</td><td>100,000원</td><td>1,500만원</td></tr>
-            <tr><td>400만원</td><td>1,825일</td><td>133,333원</td><td>2,000만원</td></tr>
-            <tr><td>500만원</td><td>1,825일</td><td>166,667원</td><td>2,500만원</td></tr>
+            <tr><td>250만원</td><td>81,522원</td><td>95,694원</td><td>1,436만원</td></tr>
+            <tr><td>300만원</td><td>97,826원</td><td>114,833원</td><td>1,723만원</td></tr>
+            <tr><td>400만원</td><td>130,435원</td><td>153,110원</td><td>2,298만원</td></tr>
+            <tr><td>500만원</td><td>163,043원</td><td>191,388원</td><td>2,872만원</td></tr>
           </tbody>
         </table>
       </div>
@@ -304,6 +311,8 @@ function comma(n){return Math.round(n).toLocaleString()+'원';}
 function calcAnnualTax(annual_man,dep_count){const annual=annual_man*10000;let wdc=0;if(annual<=5000000)wdc=annual*0.7;else if(annual<=15000000)wdc=3500000+(annual-5000000)*0.4;else if(annual<=45000000)wdc=7500000+(annual-15000000)*0.15;else if(annual<=100000000)wdc=12000000+(annual-45000000)*0.05;else wdc=14750000+(annual-100000000)*0.02;wdc=Math.min(wdc,20000000);const grossIncome=annual-wdc;const personalDed=1500000*Math.max(dep_count,1);const taxBase=Math.max(grossIncome-personalDed,0);let tax=0;if(taxBase<=14000000)tax=taxBase*0.06;else if(taxBase<=50000000)tax=840000+(taxBase-14000000)*0.15;else if(taxBase<=88000000)tax=6240000+(taxBase-50000000)*0.24;else if(taxBase<=150000000)tax=15360000+(taxBase-88000000)*0.35;else if(taxBase<=300000000)tax=37060000+(taxBase-150000000)*0.38;else if(taxBase<=500000000)tax=94060000+(taxBase-300000000)*0.40;else if(taxBase<=1000000000)tax=174060000+(taxBase-500000000)*0.42;else tax=384060000+(taxBase-1000000000)*0.45;let taxCredit=0;if(tax<=1300000)taxCredit=tax*0.55;else taxCredit=715000+(tax-1300000)*0.30;if(annual<=33000000)taxCredit=Math.min(taxCredit,740000);else if(annual<=70000000)taxCredit=Math.min(taxCredit,681000);else taxCredit=Math.min(taxCredit,500000);tax=Math.max(tax-taxCredit-70000,0);return tax;}
 function calcMonthly(annual_man,dep_count){const monthly=annual_man*10000/12;const pension=Math.min(monthly,6590000)*0.0475;const health=monthly*0.03595;const ltc=health*0.1314;const emp=monthly*0.009;const annualTax=calcAnnualTax(annual_man,dep_count);const monthlyTax=Math.max(Math.round(annualTax/12/10)*10,0);const localTax=Math.round(monthlyTax*0.1/10)*10;const totalDedu=pension+health+ltc+emp+monthlyTax+localTax;const net=monthly-totalDedu;return{monthly,pension,health,ltc,emp,monthlyTax,localTax,totalDedu,net};}
 
+function sameDayAfter(y,m,d,n){const b=new Date(y,m-1+n,1);const dim=new Date(b.getFullYear(),b.getMonth()+1,0).getDate();return d<=dim?new Date(b.getFullYear(),b.getMonth(),d):new Date(b.getFullYear(),b.getMonth()+1,1);}
+function fullMonths(sy,sm,sd,endDate){let mm=(endDate.getFullYear()-sy)*12+(endDate.getMonth()+1-sm)+1;while(mm>0&&sameDayAfter(sy,sm,sd,mm)>endDate)mm--;return{mm,rest:Math.round((endDate-sameDayAfter(sy,sm,sd,mm))/(1000*60*60*24))};}
 function calc(){
   const sy=parseInt(document.getElementById('rt-start-y').value)||0;
   const sm=parseInt(document.getElementById('rt-start-m').value)||0;
@@ -313,6 +322,7 @@ function calc(){
   const ed=parseInt(document.getElementById('rt-end-d').value)||0;
   const monthly=parseFloat(document.getElementById('rt-monthly').value)||0;
   const bonus=parseFloat(document.getElementById('rt-bonus').value)||0;
+  const ordinaryIn=parseFloat(document.getElementById('rt-ordinary').value)||0;
   document.getElementById('rt-monthly-conv').textContent = monthly > 0 ? fmtM(monthly) : '';
   document.getElementById('rt-bonus-conv').textContent = bonus > 0 ? fmtM(bonus) : '';
   const res=document.getElementById('result');
@@ -325,17 +335,21 @@ function calc(){
     document.getElementById('rt-period').textContent='⚠️ 퇴직일이 입사일보다 같거나 앞섭니다';
     document.getElementById('rt-days').textContent='-';
     document.getElementById('rt-daily').textContent='-';
+    document.getElementById('rt-ordinary-out').textContent='-';
     document.getElementById('rt-30days').textContent='-';
     document.getElementById('rt-grand').textContent='-';
     return;
   }
   const days=Math.round((endDate-startDate)/(1000*60*60*24));
-  if(days<365){
+  const per=fullMonths(sy,sm,sd,endDate);
+  if(per.mm<12){
+    const mm=per.mm,restDays=per.rest;
     res.classList.add('show');
     document.getElementById('rt-amount').textContent='0원';
-    document.getElementById('rt-period').textContent='재직기간 '+Math.floor(days/30)+'개월 '+(days%30)+'일 - 1년 미만은 퇴직금 없음';
+    document.getElementById('rt-period').textContent='재직기간 '+mm+'개월 '+restDays+'일 - 1년 미만은 퇴직금 없음';
     document.getElementById('rt-days').textContent=days+'일 (1년 미만)';
     document.getElementById('rt-daily').textContent='-';
+    document.getElementById('rt-ordinary-out').textContent='-';
     document.getElementById('rt-30days').textContent='-';
     document.getElementById('rt-grand').textContent='0원';
     return;
@@ -343,20 +357,23 @@ function calc(){
   const threeMonthBonus=bonus*10000*3/12;
   const totalWage=(monthly*10000*3)+threeMonthBonus;
   const threeMonthEnd=new Date(ey,em-1,ed);
-  const threeMonthStart=new Date(ey,em-1-3,ed);
+  const threeMonthStart=sameDayAfter(ey,em,ed,-3);
   const threeMonthDays=Math.round((threeMonthEnd-threeMonthStart)/(1000*60*60*24));
   const dailyWage=totalWage/threeMonthDays;
-  const retire=dailyWage*30*(days/365);
-  const years=Math.floor(days/365);
-  const remainDays=days-years*365;
-  const months=Math.floor(remainDays/30);
-  const leftDays=remainDays-months*30;
+  const ordinaryDaily=ordinaryIn>0?ordinaryIn:monthly*10000/209*8;
+  const useOrdinary=ordinaryDaily>dailyWage;
+  const appliedDaily=useOrdinary?ordinaryDaily:dailyWage;
+  const retire=appliedDaily*30*(days/365);
+  const years=Math.floor(per.mm/12);
+  const months=per.mm%12;
+  const leftDays=per.rest;
   res.classList.add('show');
   document.getElementById('rt-amount').textContent=fmtW(retire);
-  document.getElementById('rt-period').textContent='재직기간 '+years+'년 '+months+'개월 '+leftDays+'일 ('+days.toLocaleString()+'일)';
+  document.getElementById('rt-period').textContent='재직기간 '+years+'년 '+months+'개월 '+leftDays+'일 ('+days.toLocaleString()+'일)'+(useOrdinary?' · 통상임금 적용':'');
   document.getElementById('rt-days').textContent=days.toLocaleString()+'일';
   document.getElementById('rt-daily').textContent=Math.round(dailyWage).toLocaleString()+'원';
-  document.getElementById('rt-30days').textContent=fmtW(dailyWage*30);
+  document.getElementById('rt-ordinary-out').textContent=Math.round(ordinaryDaily).toLocaleString()+'원'+(ordinaryIn>0?'':' (추정)');
+  document.getElementById('rt-30days').textContent=fmtW(appliedDaily*30)+(useOrdinary?' (통상임금)':' (평균임금)');
   document.getElementById('rt-grand').textContent=fmtW(retire);
 }
 </script>
