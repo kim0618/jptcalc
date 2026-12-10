@@ -64,7 +64,7 @@
         <h1 class="page-title">연말정산 계산기</h1>
         <div class="ds-trust-chips" aria-label="기준 정보">
           <span class="ds-trust-chip">2026년 귀속</span>
-          <span class="ds-trust-chip">2026.10.29 검토</span>
+          <span class="ds-trust-chip">2026.12.10 검토</span>
         </div>
       </div>
       <p class="page-subtitle">총급여와 이미 낸 소득세로 2026년 귀속 연말정산 환급액·추가납부액을 미리 계산하세요</p>
@@ -247,7 +247,7 @@
       </div>
     </details>
     <details class="card ye-sec">
-      <summary><span><b>기부금·월세</b><small>기부 15~30%, 월세 15~17%</small></span><svg class="ds-i ds-faq-chev" aria-hidden="true"><use href="/assets/ds/icons.svg#i-chevron-down"></use></svg></summary>
+      <summary><span><b>기부금·월세</b><small>기부 15~40%, 월세 15~17%</small></span><svg class="ds-i ds-faq-chev" aria-hidden="true"><use href="/assets/ds/icons.svg#i-chevron-down"></use></svg></summary>
       <div class="field">
         <div class="field-label"><span>특례기부금 (국가·재난 등)</span></div>
         <div class="input-wrap"><input type="text" inputmode="numeric" autocomplete="off" data-ds-num id="ye-donsp" placeholder="예) 0" oninput="calcYE()" /><span class="unit">만원</span></div>
@@ -260,6 +260,10 @@
         <div class="field-label"><span>종교단체 기부금</span></div>
         <div class="input-wrap"><input type="text" inputmode="numeric" autocomplete="off" data-ds-num id="ye-donrel" placeholder="예) 0" oninput="calcYE()" /><span class="unit">만원</span></div>
         
+      </div>      <div class="field">
+        <div class="field-label"><span>고향사랑기부금</span></div>
+        <div class="input-wrap"><input type="text" inputmode="numeric" autocomplete="off" data-ds-num id="ye-donhome" placeholder="예) 0" oninput="calcYE()" /><span class="unit">만원</span></div>
+        <div class="field-hint">10만원까지 110분의 100, 20만원까지 40%, 그 위 15%(연 2,000만원 한도). 표준세액공제와 같이 받습니다</div>
       </div>      <div class="field">
         <div class="field-label"><span>월세 (연간 합계)</span></div>
         <div class="input-wrap"><input type="text" inputmode="numeric" autocomplete="off" data-ds-num id="ye-rent" placeholder="예) 0" oninput="calcYE()" /><span class="unit">만원</span></div>
@@ -276,7 +280,7 @@
         <div class="result-highlight"><div class="rh-label" id="ye-r-label">예상 환급액</div><div class="rh-value" id="ye-r-main">-</div><div class="rh-sub" id="ye-r-sub">-</div></div>
         <div id="ye-r-rows"></div>
         <ul class="ye-tips" id="ye-r-tips"></ul>
-        <p class="result-note">2026년 귀속 현행 세법 기준 참고치입니다(2026.10.29 확인). 주택담보대출 이자, 중소기업 취업자 감면, 고향사랑기부금, 근무지 2곳 이상은 반영하지 않습니다. 국회에 제출된 2026년 세법개정안은 통과 전이라 넣지 않았습니다.</p>
+        <p class="result-note">2026년 귀속 현행 세법 기준 참고치입니다(2026.12.10 확인). 주택담보대출 이자, 중소기업 취업자 감면, 근무지 2곳 이상, 특별재난지역 고향사랑기부(30%)는 반영하지 않습니다. 국회에 제출된 2026년 세법개정안은 통과 전이라 넣지 않았습니다.</p>
         <div class="ds-result-actions">
           <button type="button" class="ds-btn-outline" onclick="DSCalc.copy('ye-result')"><svg class="ds-i ds-i-sm" aria-hidden="true"><use href="/assets/ds/icons.svg#i-copy"></use></svg>결과 복사</button>
           <a class="ds-btn-primary" id="ds-primary-next" href="/calc/tax/medical-expense/">의료비 공제 계산 <svg class="ds-i ds-i-sm" aria-hidden="true"><use href="/assets/ds/icons.svg#i-arrow-right"></use></svg></a>
@@ -302,7 +306,7 @@
 
   <section class="ds-basis" aria-labelledby="ds-h-basis">
     <h2 class="ds-block-title" id="ds-h-basis">계산 근거</h2>
-    <div class="ds-basis-card">소득세법(2025.12.23·2026.4.21 개정) 제47조~제61조, 조세특례제한법 제87조·제92조·제95조의2·제126조의2(2025.12.23 개정) <a href="https://www.law.go.kr/법령/소득세법" target="_blank" rel="noopener">관련 법령 확인 <svg class="ds-i ds-i-sm" aria-hidden="true"><use href="/assets/ds/icons.svg#i-arrow-up-right"></use></svg></a></div>
+    <div class="ds-basis-card">소득세법(2025.12.23·2026.4.21 개정) 제47조~제61조, 조세특례제한법 제58조·제87조·제92조·제95조의2·제126조의2(2025.12.23 개정) <a href="https://www.law.go.kr/법령/소득세법" target="_blank" rel="noopener">관련 법령 확인 <svg class="ds-i ds-i-sm" aria-hidden="true"><use href="/assets/ds/icons.svg#i-arrow-up-right"></use></svg></a></div>
   </section>
 
   <div class="ds-calc-flow">
@@ -334,6 +338,7 @@
             <tr><td>신용카드 공제 기본한도 (총급여 7천만원 이하)</td><td>300만원</td><td>자녀 1명 350만원, 2명 이상 400만원</td><td>조특법 제126조의2⑩</td></tr>
             <tr><td>신용카드 공제 기본한도 (7천만원 초과)</td><td>250만원</td><td>자녀 1명 275만원, 2명 이상 300만원</td><td>조특법 제126조의2⑩</td></tr>
             <tr><td>월세 세액공제</td><td>세대주(또는 세대원) 1명</td><td>주소가 다른 배우자도 추가 공제(부부 합산 1,000만원)</td><td>조특법 제95조의2②</td></tr>
+            <tr><td>고향사랑기부금 세액공제</td><td>10만원 초과분 15%</td><td>10만원 초과 20만원 이하분 40%, 20만원 초과분 15%</td><td>조특법 제58조①</td></tr>
             <tr><td>교육비 세액공제</td><td>취학 전 아동 학원비</td><td>초등 1~2학년 예체능 학원·체육시설 수강료 추가</td><td>소득세법 제59조의4③</td></tr>
           </tbody>
         </table>
@@ -452,7 +457,7 @@
 <details class="faq-item"><summary><h3>의료비는 얼마부터 공제되나요?</h3><svg class="ds-i ds-faq-chev" aria-hidden="true"><use href="/assets/ds/icons.svg#i-chevron-down"></use></svg></summary>
               <p>1년 의료비가 총급여의 3%를 넘는 부분부터 15%를 공제합니다. 총급여 4,000만원이면 120만원을 넘는 금액부터입니다. 부양가족 일반 의료비는 연 700만원 한도이고, 본인·6세 이하·65세 이상·장애인 의료비는 한도가 없습니다. 미숙아·선천성이상아는 20%, 난임시술비는 30%입니다.</p>
             </details>
-      <div class="update-note">최종 검토: 2026.10.29 · 계산 결과는 참고용입니다.</div>
+      <div class="update-note">최종 검토: 2026.12.10 · 계산 결과는 참고용입니다.</div>
           </div>
         </section>
   </div>
@@ -467,7 +472,7 @@
     standard: '소득세법(법률 제21221호·제21548호)·조세특례제한법(법률 제21223호) 2026년 귀속 현행 규정',
     appliedFrom: '2026년 1월 1일 ~ 12월 31일 소득 (2027년 1~2월 연말정산)',
     exceptions: [
-      '주택담보대출 이자, 중소기업 취업자 감면, 고향사랑기부금, 근무지 2곳 이상은 반영하지 않습니다',
+      '주택담보대출 이자, 중소기업 취업자 감면, 근무지 2곳 이상, 특별재난지역 고향사랑기부(30%)는 반영하지 않습니다',
       '국회 심사 중인 2026년 세법개정안은 통과 후 적용 여부를 확인해 반영합니다',
       '기납부세액·4대보험을 비우면 2026년 간이세액표·요율로 추정합니다',
     ],
@@ -599,6 +604,13 @@ const YE = (function () {
     return Math.min(base, 1000 * MAN) * 0.15 + Math.max(base - 1000 * MAN, 0) * 0.30;
   }
 
+  // 고향사랑기부금 세액공제 (조특 §58①, 2025.12.23 개정, 2026.1.1 이후 기부분)
+  // 10만원 이하 110분의 100, 10만~20만원 40%, 20만~2천만원 15%. 특례·일반기부금과 별개(§58③), 표준세액공제와 함께 적용
+  function hometownCredit(amt) {
+    const a = Math.min(Math.max(amt || 0, 0), 2000 * MAN);
+    return Math.min(a, 10 * MAN) * 100 / 110 + Math.min(Math.max(a - 10 * MAN, 0), 10 * MAN) * 0.40 + Math.max(a - 20 * MAN, 0) * 0.15;
+  }
+
   function run(o, itemized) {
     const sal = o.salary;
     const earnDed = earnedDeduction(sal);
@@ -628,6 +640,7 @@ const YE = (function () {
     const pAcc = Math.min(save + (o.irp || 0), 900 * MAN);
     const cPension = pAcc * (sal <= 5500 * MAN ? 0.15 : 0.12);
     const cMarriage = o.marriage ? 50 * MAN : 0;
+    const cHome = hometownCredit(o.hometown);
     let cIns = 0, cMed = 0, cEdu = 0, cDon = 0, cRent = 0, cStd = 0;
     if (itemized) {
       cIns = Math.min(o.insProtect || 0, 100 * MAN) * 0.12 + Math.min(o.insDisabled || 0, 100 * MAN) * 0.15;
@@ -641,10 +654,10 @@ const YE = (function () {
     } else {
       cStd = 13 * MAN;
     }
-    const credits = cEarn + cChild + cPension + cMarriage + cIns + cMed + cEdu + cDon + cRent + cStd;
+    const credits = cEarn + cChild + cPension + cMarriage + cHome + cIns + cMed + cEdu + cDon + cRent + cStd;
     const decided = Math.max(calcTax - credits, 0);
     return { itemized, sal, earnDed, earnInc, personal, pension, special, housing, card, base, calcTax,
-      cEarn, cChild, cPension, cMarriage, cIns, cMed, cEdu, cDon, cRent, cStd, credits, decided,
+      cEarn, cChild, cPension, cMarriage, cHome, cIns, cMed, cEdu, cDon, cRent, cStd, credits, decided,
       lostCredit: Math.max(credits - calcTax, 0) };
   }
 
@@ -669,7 +682,7 @@ const YE = (function () {
     return { best, itemizedRun: A, standardRun: B, decided, paid, diff: decided - paid, local: localDecided - localPaid,
       total: (decided - paid) + (localDecided - localPaid) };
   }
-  return { calc, run, estimatePaid, estimateIns, cardDeduction, medicalCredit, donationCredit, earnedCredit, earnedDeduction, taxOn };
+  return { calc, run, estimatePaid, estimateIns, cardDeduction, medicalCredit, donationCredit, hometownCredit, earnedCredit, earnedDeduction, taxOn };
 })();
 // ===== YE-ENGINE END =====
 
@@ -718,6 +731,7 @@ function calcYE() {
     medical: { general: yeWon('ye-medgen'), special: yeWon('ye-medsp'), preemie: yeWon('ye-medpre'), infertility: yeWon('ye-medinf') },
     edu: { self: yeWon('ye-eduself'), k12: yeWon('ye-edukid'), k12Count: yeCnt('ye-edukidn'), college: yeWon('ye-educol'), collegeCount: yeCnt('ye-educoln') },
     donation: { special: yeWon('ye-donsp'), general: yeWon('ye-dongen'), religious: yeWon('ye-donrel') },
+    hometown: yeWon('ye-donhome'),
     rent: yeWon('ye-rent'),
   };
   const r = YE.calc(o), b = r.best;
@@ -747,6 +761,7 @@ function calcYE() {
   ];
   if (b.housing > 0) rows.splice(7, 0, ['  주택자금·청약', yeFmt(b.housing)]);
   if (b.cMarriage > 0) rows.splice(rows.length - 2, 0, ['  혼인', yeFmt(b.cMarriage)]);
+  if (b.cHome > 0) rows.splice(rows.length - 2, 0, ['  고향사랑기부금', yeFmt(b.cHome)]);
   document.getElementById('ye-r-rows').innerHTML = rows.map(([l, v]) => '<div class="result-row"><span class="result-label">' + l.replace(/^  /, '· ') + '</span><span class="result-value">' + v + '</span></div>').join('');
   const tips = [];
   tips.push(b.itemized ? '특별공제가 표준세액공제(13만원)보다 유리해 특별공제로 계산했습니다.' : '특별공제 합계가 작아 표준세액공제 13만원으로 계산했습니다.');
@@ -768,7 +783,7 @@ window.ARTICLE_INFO_CONFIG = {
   reviewBasis: '소득세법·조세특례제한법 2026년 귀속 현행 규정',
   basisDate: '2026년 귀속',
   referenceOrg: '국세청·국가법령정보센터',
-  lastReviewed: '2026.10.29',
+  lastReviewed: '2026.12.10',
   category: 'salary'
 };
 </script>

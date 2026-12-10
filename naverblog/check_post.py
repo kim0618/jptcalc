@@ -157,8 +157,11 @@ for idx, n in marks:
     if not any(f.replace(' ', '') in norm_body for f in forms):
         errs.append(f'cap{n} 결과 금액 {first} 가 본문에 없음 (표기 {sorted(forms)[:3]})')
     below = next((l for l in lines[idx + 1:] if l.strip()), '')
-    if any(f.replace(' ', '') in below.replace(' ', '') for f in forms):
-        errs.append(f'cap{n} 바로 아래 첫 문장이 화면 숫자 {first} 반복: {below[:40]}')
+    # 캡처 화면의 모든 금액(감면·세부 줄 포함, 0원 제외)을 첫 문장과 대조(12/10 g273: 대표값만 보다가 '200만원' 반복을 놓침)
+    allm = {x.strip() for x in re.findall(r'(?:\d+억\s*)?(?:[\d,]+만\s*)?[\d,]+\s*원|[\d,]+만\s*원', raw) if not re.fullmatch(r'0\s*원', x.strip())}
+    hit = [m for m in sorted(allm) if any(f.replace(' ', '') in below.replace(' ', '') for f in money_forms(m))]
+    if hit:
+        errs.append(f'cap{n} 바로 아래 첫 문장이 화면 숫자 {", ".join(hit)} 반복: {below[:40]}')
 
 # 6. 분량
 plain = '\n'.join(l for l in lines if not re.match(CAP_RE, l.strip()) and l.strip() not in ('[인용]', '[/인용]'))

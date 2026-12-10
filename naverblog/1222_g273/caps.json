@@ -1,0 +1,8 @@
+{"calc":"/calc/realestate/acquisition/",
+ "common":{"inputs":{"acq-price":"40000"}},
+ "caps":[
+  {"inputs":{},"clicks":[]},
+  {"inputs":{},"clicks":["seg-group#4:생애최초"]},
+  {"inputs":{},"clicks":["seg-group#4:소형"]},
+  {"inputs":{},"clicks":["seg-group#4:생애최초","seg-group#7:초과"]}
+ ]}
