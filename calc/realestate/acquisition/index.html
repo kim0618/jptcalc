@@ -70,7 +70,7 @@
         <h1 class="page-title">취득세 계산기</h1>
         <div class="ds-trust-chips" aria-label="기준 정보">
           <span class="ds-trust-chip">2026년 지방세법 기준</span>
-          <span class="ds-trust-chip">2026.11.12 검토</span>
+          <span class="ds-trust-chip">2026.12.10 검토</span>
         </div>
       </div>
       <p class="page-subtitle">2026년 기준 · 주택 수·지역별 세율 자동 계산</p>
@@ -122,6 +122,15 @@
             <button class="seg-btn" onclick="selectHouseCnt(4, this)">법인</button>
           </div>
         </div>
+        <div class="card" id="first-home-field">
+          <div class="field-label">생애최초 주택 구입</div>
+          <div class="seg-group">
+            <button class="seg-btn active" onclick="selectFirstHome(0, this)">해당 없음</button>
+            <button class="seg-btn" onclick="selectFirstHome(200, this)">생애최초</button>
+            <button class="seg-btn" onclick="selectFirstHome(300, this)">생애최초 소형·인구감소지역</button>
+          </div>
+          <div class="field-hint">본인과 배우자 모두 주택을 가진 적이 없고, 거주할 집을 12억원 이하에 사면 취득세에서 200만원을 뺍니다(산출세액이 200만원 이하면 면제). 아파트가 아닌 전용 60㎡ 이하 공동주택·도시형 생활주택(3억원 이하, 수도권 6억원 이하)이나 인구감소지역 주택은 300만원입니다. 2028년 12월 31일 취득분까지, 3년 안에 팔거나 임대하면 추징됩니다(지방세특례제한법 제36조의3).</div>
+        </div>
         <div class="card" id="adjust-field">
           <div class="field-label">지역 구분</div>
           <div class="seg-group">
@@ -163,10 +172,11 @@
         </div>
         <div class="ds-result-detail">
           <div class="result-row"><span class="result-label">취득세율</span><span class="result-value"><span id="acq-rate"></span></span></div>
+          <div class="result-row hidden" id="first-row"><span class="result-label">생애최초 감면</span><span class="result-value" id="first-cut"></span></div>
           <div class="result-row"><span class="result-label">취득세</span><span class="result-value" id="acq-tax"></span></div>
           <div class="result-row"><span class="result-label">지방교육세</span><span class="result-value" id="edu-tax"></span></div>
           <div class="result-row"><span class="result-label">농어촌특별세</span><span class="result-value" id="rural-tax"></span></div>
-          <div class="result-note"><span id="acq-area-note">* 전용 85㎡ 이하 기준(농어촌특별세 비과세)</span> / 실제 세액은 관할 세무서에서 확인하세요</div>
+          <div class="result-note"><span id="acq-area-note">* 전용 85㎡ 이하 기준(농어촌특별세 비과세)</span><span id="first-note"></span> / 실제 세액은 관할 세무서에서 확인하세요</div>
         </div>
         <div class="ds-result-actions">
           <button type="button" class="ds-btn-outline" onclick="DSCalc.copy('acq-result')"><svg class="ds-i ds-i-sm" aria-hidden="true"><use href="/assets/ds/icons.svg#i-copy"></use></svg>결과 복사</button>
@@ -353,7 +363,7 @@
       { name: '위택스(wetax.go.kr)', url: 'https://www.wetax.go.kr' },
       { name: '국토교통부(molit.go.kr)', url: 'https://www.molit.go.kr' },
     ],
-    lastReviewed: '2026.11.12',
+    lastReviewed: '2026.12.10',
   };
   </script>
   <script src="/assets/trust-block.js?v=ac07516f"></script>
@@ -473,7 +483,7 @@ document.addEventListener('DOMContentLoaded', function() {
 });
 
 
-let propType = '주택', acqMethod = '매수', houseCnt = 1, isAdjust = false, giftHeavy = true, isSmall = true;
+let propType = '주택', acqMethod = '매수', houseCnt = 1, isAdjust = false, giftHeavy = true, isSmall = true, firstHome = 0;
 function updateFieldVisibility() {
   const showHouseCnt = propType === '주택' && acqMethod === '매수';
   const showAdjust = propType === '주택' && (
@@ -483,6 +493,13 @@ function updateFieldVisibility() {
   document.getElementById('adjust-field').classList.toggle('hidden', !showAdjust);
   document.getElementById('gift-heavy-field').classList.toggle('hidden', !(propType === '주택' && acqMethod === '증여' && isAdjust));
   document.getElementById('area-field').classList.toggle('hidden', propType !== '주택');
+  // 생애최초 감면: 주택 유상거래로 취득 후 1주택(무주택자가 처음 사는 경우)일 때만
+  document.getElementById('first-home-field').classList.toggle('hidden', !(propType === '주택' && acqMethod === '매수' && houseCnt === 1));
+}
+function selectFirstHome(cap, btn) {
+  firstHome = cap;
+  setActive('.seg-btn[onclick^="selectFirstHome"]', btn);
+  calcAcquisition();
 }
 function selectGiftHeavy(v, btn) {
   giftHeavy = v;
@@ -560,19 +577,27 @@ function calcAcquisition() {
   if (!priceMan) { document.getElementById('acq-result').classList.remove('show'); acqAfter(0); return; }
   const rate = getAcqRate(priceMan, houseCnt, isAdjust);
   const price = priceMan * 10000;
-  const acqTax = price * rate;
+  const baseTax = price * rate;  // 산출세액
+  // 생애최초 감면(지방세특례제한법 제36조의3): 취득당시가액 12억원 이하, 산출세액에서 200만원(소형·인구감소지역 300만원) 공제, 그 이하면 면제
+  const firstOn = firstHome > 0 && propType === '주택' && acqMethod === '매수' && houseCnt === 1;
+  const firstCut = firstOn && price <= 1200000000 ? Math.min(baseTax, firstHome * 10000) : 0;
+  const acqTax = baseTax - firstCut;
   // 지방교육세: 중과(8%+) 과표 × 0.4% 고정 / 주택 유상거래 일반(1~3%) 취득세×10% (지방세법 제151조 주택특례) / 기타(증여·상속·비주택 매수) (세율-2%)×20%
   let eduTax;
   if (rate >= 0.08) eduTax = price * 0.004;
-  else if (propType === '주택' && acqMethod === '매수') eduTax = acqTax * 0.1;
+  else if (propType === '주택' && acqMethod === '매수') eduTax = baseTax * 0.1;  // 생애최초는 정액 공제라 지방교육세는 감면 전 산출세액 기준(제151조①1다는 감면율로 정한 감면에만 적용)
   else eduTax = price * Math.max(rate - 0.02, 0) * 0.2;
   // 농어촌특별세: 전용 85㎡ 이하 주택은 비과세, 그 밖에는 중과 (적용세율-2%)×10%, 일반 0.2%
-  const ruralTax = (propType === '주택' && isSmall) ? 0 : (rate >= 0.08 ? price * (rate - 0.02) * 0.1 : price * 0.002);
+  // 감면을 받으면 감면세액의 20%가 농어촌특별세(농특세법 제5조①1), 85㎡ 이하 서민주택 감면은 비과세(제4조9호)
+  const ruralTax = (propType === '주택' && isSmall) ? 0 : (rate >= 0.08 ? price * (rate - 0.02) * 0.1 : price * 0.002) + firstCut * 0.2;
   const areaNote = document.getElementById('acq-area-note');
   if (areaNote) areaNote.textContent = propType === '주택' ? (isSmall ? '* 전용 85㎡ 이하 기준(농어촌특별세 비과세)' : '* 전용 85㎡ 초과 기준') : '* 주택 외 부동산 기준';
   const total = acqTax + eduTax + ruralTax;
   document.getElementById('acq-rate').textContent = (rate * 100).toFixed(2) + '%';
-  document.getElementById('acq-tax').textContent = fmt(Math.round(acqTax / 10000));
+  document.getElementById('acq-tax').textContent = firstCut && acqTax <= 0 ? '0원 (면제)' : fmt(Math.round(acqTax / 10000));
+  document.getElementById('first-row').classList.toggle('hidden', !firstCut);
+  document.getElementById('first-cut').textContent = firstCut ? '−' + fmt(Math.round(firstCut / 10000)) : '';
+  document.getElementById('first-note').textContent = firstOn && !firstCut ? ' / 취득가액 12억원 초과라 생애최초 감면 대상이 아닙니다' : (firstCut ? ' / 생애최초 감면 반영(지방교육세는 감면 전 기준)' : '');
   document.getElementById('edu-tax').textContent = fmt(Math.round(eduTax / 10000));
   document.getElementById('rural-tax').textContent = ruralTax === 0 && propType === '주택' && isSmall ? '0원 (85㎡ 이하 비과세)' : fmt(Math.round(ruralTax / 10000));
   document.getElementById('acq-total').textContent = fmt(Math.round(total / 10000));
@@ -630,7 +655,7 @@ window.ARTICLE_INFO_CONFIG = {
   reviewBasis: '부동산 관련 법령 2026년 기준',
   basisDate: '2026년 기준',
   referenceOrg: '국토교통부·대법원',
-  lastReviewed: '2026.11.12',
+  lastReviewed: '2026.12.10',
   category: 'realestate'
 };
 </script>
