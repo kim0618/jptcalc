@@ -10,6 +10,7 @@ P /.well-known/
 - .*
 - /design/
 - /scripts/
+- /naverblog/
 - __pycache__/
 - node_modules/
 - *.md

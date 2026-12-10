@@ -304,3 +304,6 @@
 | 2026-12-09 | 09:03 | verify | DESKTOP-C4EV6UM |
 | 2026-12-09 | 16:30 | tistory | DESKTOP-C4EV6UM |
 | 2026-12-09 | 16:52 | tistory-verify | DESKTOP-C4EV6UM |
+| 2026-12-10 | 10:25 | tistory-publish | DESKTOP-C4EV6UM |
+| 2026-12-10 | 13:48 | blog | DESKTOP-C4EV6UM |
+| 2026-12-10 | 13:58 | verify | DESKTOP-C4EV6UM |

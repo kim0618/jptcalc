@@ -66,7 +66,7 @@
       key:'year-end-tax',
       quick:['환급액 = 기납부세액 - 결정세액이고, 지방소득세 10%가 따로 붙습니다.','신용카드는 소득공제라 100만원당 환급이 작고, 연금저축·IRP는 세액공제라 15%(총급여 5,500만원 초과 12%)가 돌아옵니다.','세액공제 합계가 산출세액을 넘으면 초과분은 사라집니다(소득세법 제61조).'],
       related:[['/calc/salary/take-home-pay/','연봉 실수령액','💵'],['/calc/tax/medical-expense/','의료비 세액공제','🏥'],['/calc/salary/severance/','퇴직금','📦']],
-      guides:[['/blog/posts/rent-tax-credit-guide.html','월세 세액공제 조건과 계산 2026 - 최대 170만원, 총급여 5,500만원 넘으면 15%로 줄어듭니다'],['/blog/posts/hometown-donation-tax-credit-guide.html','고향사랑기부제 세액공제 2026 - 10만원은 전액, 20만원은 14.4만원 환급과 12월 31일 마감'],['/blog/posts/year-end-withholding-receipt-guide.html','원천징수영수증 보는 법 2026 - 결정세액·기납부세액·차감징수세액 읽는 순서와 발급 기한'],['/blog/posts/year-end-tax-refund-guide.html','연말정산 환급액 계산법 2026 - 카드 100만원은 약 2.5만원, 연금저축 100만원은 16.5만원'],['/blog/posts/year-end-tax-2026-changes.html','연말정산 2026년 귀속 달라진 점 - 자녀세액공제 9세·카드 자녀 한도·월세 배우자 공제']]
+      guides:[['/blog/posts/parents-dependent-deduction-guide.html','부모님 인적공제 소득 100만원 기준 2026 - 국민연금은 연 516만원까지 됩니다'],['/blog/posts/rent-tax-credit-guide.html','월세 세액공제 조건과 계산 2026 - 최대 170만원, 총급여 5,500만원 넘으면 15%로 줄어듭니다'],['/blog/posts/hometown-donation-tax-credit-guide.html','고향사랑기부제 세액공제 2026 - 10만원은 전액, 20만원은 14.4만원 환급과 12월 31일 마감'],['/blog/posts/year-end-withholding-receipt-guide.html','원천징수영수증 보는 법 2026 - 결정세액·기납부세액·차감징수세액 읽는 순서와 발급 기한'],['/blog/posts/year-end-tax-refund-guide.html','연말정산 환급액 계산법 2026 - 카드 100만원은 약 2.5만원, 연금저축 100만원은 16.5만원'],['/blog/posts/year-end-tax-2026-changes.html','연말정산 2026년 귀속 달라진 점 - 자녀세액공제 9세·카드 자녀 한도·월세 배우자 공제']]
     }
   };
   let cfg=pages[path];
