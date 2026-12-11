@@ -20,6 +20,7 @@ const cancel = fl.locator('.se-popup-button-cancel');
 if (await cancel.count()) await cancel.first().click();
 await fl.locator('button[class*=reserve_btn]').first().click();
 await p.waitForTimeout(1500);
+console.log('LIST<<' + JSON.stringify(await fl.locator('li[class*=item__]').evaluateAll(es => es.map(e => e.innerText.replace(/\\s+/g, ' ').trim()).filter(t => /20\\d\\d\\./.test(t)))) + '>>LIST');
 const it = fl.locator('li[class*=item__]').filter({ hasText: WHEN });
 console.log('N<<' + await it.count() + '>>N');
 await it.first().locator('button[class*=article_button]').evaluate(b => b.click());
@@ -44,6 +45,32 @@ n = re.search(r'N<<(\d+)>>N', out)
 if not n or n.group(1) != '1':
     sys.exit(f'예약 목록에서 {when} 글을 하나로 찾지 못함: {n and n.group(1)}')
 r = json.loads(re.search(r'DUMP<<(.*)>>DUMP', out, re.S).group(1))
+
+# 12/10 추가: 원고·예약본 자동 대조(제목, 본문 줄, 캡처 수, 링크, 예약 목록 날짜 중복)
+import html as _h
+probs = []
+lst = json.loads(re.search(r'LIST<<(.*?)>>LIST', out, re.S).group(1))
+dates = [m.group(0) for t in lst if (m := re.search(r'20\d\d\.\d\d\.\d\d \d\d:\d\d', t))]
+dup = sorted({x for x in dates if dates.count(x) > 1})
+if dup: probs.append(f'예약 목록 날짜 중복 {dup}')
+if r['title'].strip() != meta['title']: probs.append(f'제목 다름: 예약본 "{r["title"].strip()}"')
+CAP = r'^-{3,}\s*(?:여기에\s*)?\[?\s*캡처\s*(\d+)'
+body = (d / 'body.txt').read_text().split('\n')
+want = [l.strip() for l in body if l.strip() and not re.match(CAP, l.strip())]
+paras = re.findall(r'<p[^>]*class="[^"]*se-text-paragraph[^"]*"[^>]*>(.*?)</p>', r['html'], re.S)
+# 자리표시(se-placeholder: "사진 설명을 입력하세요." 등)는 발행 화면에 안 나오므로 뺀다
+got = [_h.unescape(re.sub(r'<[^>]+>', '', re.sub(r'<span[^>]*se-placeholder[^>]*>.*?</span>', '', x, flags=re.S))).replace('\u200b', '').strip() for x in paras]
+got = [g for g in got if g]
+if got and got[0] == r['title'].strip(): got = got[1:]  # 문서 제목 칸도 se-text-paragraph라 뺀다
+miss = [w for w in want if w not in got]; extra = [g for g in got if g not in want]
+if miss: probs.append(f'원고에만 있는 줄 {len(miss)}개: {miss[:3]}')
+if extra: probs.append(f'예약본에만 있는 줄 {len(extra)}개: {extra[:3]}')
+ncap = sum(1 for l in body if re.match(CAP, l.strip()))
+if len(r['img']) != ncap: probs.append(f'이미지 {len(r["img"])}개 ≠ 원고 캡처 {ncap}개')
+for u in re.findall(r'https?://\S+', '\n'.join(body)):
+    if u.replace('&', '&amp;') not in r['html'] and u not in r['html']: probs.append(f'링크 없음 {u}')
+print('예약 목록', len(lst), '건 |', '대조 OK' if not probs else '대조 실패', f'| 원고 {len(want)}줄 · 예약본 {len(got)}줄')
+for x in probs: print(' -', x)
 pv = d / 'preview'; pv.mkdir(exist_ok=True)
 for f in pv.glob('*'): f.unlink()
 html = r['html']
@@ -84,4 +111,5 @@ await b.close();
 h = subprocess.run(['node', str(pv / 'render.mjs')], capture_output=True, text=True, timeout=120,
                    env={**__import__('os').environ, 'LD_LIBRARY_PATH': str(pathlib.Path.home() / '.local/emulib')})
 if h.returncode: sys.exit(h.stderr[-500:])
+if probs: print('※ 위 대조 실패를 먼저 고칠 것')
 print('제목', r['title'], '| 이미지', len(r['img']), '| 높이', h.stdout.strip(), '|', ' '.join(sorted(p.name for p in pv.glob('pv*.png'))))

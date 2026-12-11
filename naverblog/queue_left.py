@@ -17,7 +17,7 @@ lines = Q.read_text().split('\n')
 head = max(i for i, l in enumerate(lines) if re.match(r'^\| # \| 날짜 \|', l))
 rows = []
 for l in lines[head + 2:]:
-    m = re.match(r'^\| \[[ x]\] (\w+) \| (\d{1,2})/(\d{1,2}) ?\S* \| ([^|]+)\| ([^|]+)\| ([^|]+)\|', l)
+    m = re.match(r'^\| \[[ x]\] (\w+)[^|]*\| (\d{1,2})/(\d{1,2}) ?\S* \| ([^|]+)\| ([^|]+)\| ([^|]+)\|', l)
     if not m:
         if rows and not l.startswith('|'):
             break

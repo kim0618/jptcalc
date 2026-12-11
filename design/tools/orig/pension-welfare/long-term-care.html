@@ -121,7 +121,16 @@
 
     <div class="info-box">
       <span class="info-icon">&#128161;</span>
-      <p>2026년 고시 기준 급여 한도액으로 계산됩니다. 실제 이용 금액은 선택하는 서비스 종류와 이용 시간에 따라 달라질 수 있습니다.</p>
+      <p>2026년 고시와 2027년 장기요양위원회 의결(2026.10.30) 한도액 중 연도를 골라 계산합니다. 실제 이용 금액은 선택하는 서비스 종류와 이용 시간에 따라 달라질 수 있습니다.</p>
+    </div>
+
+    <!-- 적용 연도 -->
+    <div class="field">
+      <div class="field-label">적용 연도</div>
+      <div class="seg-group" id="yearGroup">
+        <button class="seg-btn" data-year="2026" onclick="setYear(this)">2026년</button>
+        <button class="seg-btn" data-year="2027" onclick="setYear(this)">2027년</button>
+      </div>
     </div>
 
     <!-- 장기요양 등급 -->
@@ -189,6 +198,10 @@
 
     <div class="result-section-title" style="margin-top:16px;">적용 기준</div>
     <div class="result-row">
+      <span class="result-label">적용 연도</span>
+      <span class="result-value" id="rYear">-</span>
+    </div>
+    <div class="result-row">
       <span class="result-label">등급</span>
       <span class="result-value" id="rGrade">-</span>
     </div>
@@ -206,7 +219,7 @@
 
   <!-- 등급별 한도액 표 -->
   <div class="card" style="margin-top:0;">
-    <div class="card-title">2026년 등급별 월 급여 한도액</div>
+    <div class="card-title" id="limitTableTitle">2026년 등급별 월 급여 한도액</div>
     <div style="overflow-x:auto;">
       <table class="rate-table" id="limitTable">
         <thead>
@@ -225,7 +238,7 @@
       * 시설급여는 노인요양시설(장기입소) 기준. 노인요양공동생활가정은 별도 요율 적용.<br>
       * 인지지원등급은 재가급여만 이용 가능.<br>
       * 감경 대상 시 60% 감경은 재가 6%·시설 8%, 40% 감경은 재가 9%·시설 12%. 기초생활보장 의료급여 수급자(1종·2종)는 면제.<br>
-      * 출처: 보건복지부 「장기요양급여 제공기준 및 급여비용 산정방법 등에 관한 고시」(제2026-189호)
+      * 출처: 2026년 보건복지부 「장기요양급여 제공기준 및 급여비용 산정방법 등에 관한 고시」(제2026-189호), 2027년 보건복지부 보도자료(2026.10.30, 제5차 장기요양위원회 의결) 붙임2. 2027년 값은 고시 확정 전 의결 기준입니다.
     </p>
   </div>
 
@@ -366,15 +379,36 @@
 </footer>
 
 <script>
-// 2026년 장기요양 급여 한도액 (원) - 시설급여는 일일수가 × 30일 환산
-const LIMITS = {
-  '1': { home: 2512900, facility: 2792100 },
-  '2': { home: 2331200, facility: 2590200 },
-  '3': { home: 1528200, facility: 2446200 },
-  '4': { home: 1409700, facility: 2446200 },
-  '5': { home: 1208900, facility: 2446200 },
-  'cog': { home: 676320, facility: null }
+// 연도별 장기요양 급여 한도액 (원) - 시설급여는 노인요양시설 일일수가 × 30일 환산
+// 2026: 고시 제2026-189호 / 2027: 복지부 보도자료 2026.10.30 붙임2(재가 월 한도액, 노인요양시설 수가 1등급 96,380·2등급 89,410·3~5등급 84,440)
+const LIMITS_BY_YEAR = {
+  '2026': {
+    '1': { home: 2512900, facility: 2792100 },
+    '2': { home: 2331200, facility: 2590200 },
+    '3': { home: 1528200, facility: 2446200 },
+    '4': { home: 1409700, facility: 2446200 },
+    '5': { home: 1208900, facility: 2446200 },
+    'cog': { home: 676320, facility: null }
+  },
+  '2027': {
+    '1': { home: 2891400, facility: 2891400 },
+    '2': { home: 2682300, facility: 2682300 },
+    '3': { home: 1586300, facility: 2533200 },
+    '4': { home: 1462000, facility: 2533200 },
+    '5': { home: 1254900, facility: 2533200 },
+    'cog': { home: 700200, facility: null }
+  }
 };
+// 2027년 1월 1일부터 2027년을 기본으로 보여 준다
+let currentYear = new Date() >= new Date(2027, 0, 1) ? '2027' : '2026';
+let LIMITS = LIMITS_BY_YEAR[currentYear];
+
+function setYear(btn) {
+  currentYear = btn.dataset.year;
+  LIMITS = LIMITS_BY_YEAR[currentYear];
+  document.querySelectorAll('#yearGroup .seg-btn').forEach(b => b.classList.toggle('active', b === btn));
+  calculate();
+}
 
 const GRADE_DESC = {
   '1': '신체 기능이 매우 저하된 최중증 상태로, 일상생활 전반에 걸쳐 도움이 필요합니다.',
@@ -460,6 +494,7 @@ function buildTable() {
     ['5등급', '5'],
     ['인지지원등급', 'cog']
   ];
+  document.getElementById('limitTableTitle').textContent = currentYear + '년 등급별 월 급여 한도액';
   const body = document.getElementById('limitTableBody');
   body.innerHTML = grades.map(([label, g]) => {
     const l = LIMITS[g];
@@ -510,6 +545,7 @@ function calculate() {
   document.getElementById('rLimit').textContent = fmt(limitAmt);
   document.getElementById('rPublic').textContent = fmt(publicPay);
   document.getElementById('rSelfPayTotal').textContent = fmt(selfPay);
+  document.getElementById('rYear').textContent = currentYear + '년' + (currentYear === '2027' ? ' (위원회 의결)' : ' (고시)');
   document.getElementById('rGrade').textContent = gradeLabel;
   document.getElementById('rCareType').textContent = careLabel;
   document.getElementById('rRate').textContent = rateDisplay + REDUCTION_RATES[reductionType].label;
@@ -519,6 +555,7 @@ function calculate() {
 }
 
 // 초기 실행
+document.querySelectorAll('#yearGroup .seg-btn').forEach(b => b.classList.toggle('active', b.dataset.year === currentYear));
 calculate();
 
 function toggleExplain(btn) {

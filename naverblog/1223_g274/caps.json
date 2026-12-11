@@ -1,0 +1,6 @@
+{"calc":"/calc/salary/year-end-tax/","common":{"inputs":{},"clicks":[]},"caps":[
+ {"inputs":{"ye-salary":"4800","ye-paid":"260","ye-donhome":"10"}},
+ {"inputs":{"ye-salary":"4800","ye-paid":"260","ye-donhome":"30"}},
+ {"inputs":{"ye-salary":"4800","ye-paid":"260","ye-donhome":"50"}},
+ {"inputs":{"ye-salary":"2000","ye-paid":"15","ye-donhome":"50"}}
+]}

@@ -1,0 +1,6 @@
+{"calc":"/calc/tools/lunar-calendar/","common":{"inputs":{},"clicks":["mode-group:음력 → 양력"]},"caps":[
+ {"inputs":{"in-y":"1975","in-m":"1","in-d":"20"}},
+ {"inputs":{"in-y":"1968","in-m":"8","in-d":"10"}},
+ {"inputs":{"in-y":"1987","in-m":"6","in-d":"10","in-leap":"on"}},
+ {"inputs":{"in-y":"1985","in-m":"12","in-d":"30"}}
+]}

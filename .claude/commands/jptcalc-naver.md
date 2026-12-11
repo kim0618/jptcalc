@@ -15,7 +15,7 @@ description: 제이퍼 네이버 블로그(blog.naver.com/jptcalc) 1편 작성�
 - `capture_calc.mjs <폴더>`: caps.json대로 실서버 계산기에 값을 넣고 결과 영역을 찍는다(capN.png + capN.txt 첫 줄 `HEADLINE: 대표값`)
 - `check_post.py <폴더>`: 원고 자동 검사(v7 규칙 + 캡처 대표값과 본문 대조)
 - `build_publish.py <폴더> [--dry]`: 검사 → 예약 스크립트 생성 → 문법 검사
-- `preview_reserved.py <폴더>`: 예약된 글을 꺼내 독자 화면(뷰어 CSS)으로 그려 `<폴더>/preview/pv*.png`
+- `preview_reserved.py <폴더>`: 예약된 글을 꺼내 독자 화면(뷰어 CSS)으로 그려 `<폴더>/preview/pv*.png` + **자동 대조**(제목, 본문 줄 전부, 캡처 수, 링크, 예약 목록 같은 날짜 중복). 끝에 `대조 OK`가 나와야 한다(12/10 추가)
 
 ## v7과 다른 점 (12/10 실제 운영 기준)
 - 원고는 클로드 웹이 아니라 여기서 쓴다. v7 §5 전달 형식(코드블록·썸네일 문구·캡처 가이드)은 필요 없다. 대신 폴더 파일을 만든다.
@@ -33,6 +33,16 @@ description: 제이퍼 네이버 블로그(blog.naver.com/jptcalc) 1편 작성�
 ## 1. 하위 검색어 조사 (`/keyword jptcalc` 방식)
 - 큐 제목의 헤드 검색어(앞 12자)를 씨앗으로 자동완성 확장 → 키워드사운드 12개월 검색량. 결과는 `~/tools/kwsound/runs/jptcalc-<날짜>-<주제>/`.
 - 하위 검색어 4~6개를 고른다(조건형·비교형·기한형). 고른 검색어는 **표현 그대로** 도입·개념 소제목·알아둘 것 항목에 넣는다. 제목은 큐 제목을 쓴다(축이 겹칠 때만 하이픈 뒤를 고치고 보고에 적는다).
+- 명령(12/10 g274 실행 순서, 약 5분):
+  ```
+  R=~/tools/kwsound/runs/jptcalc-<YYYYMMDD>-<주제>; mkdir -p $R
+  printf '<헤드 검색어>\n<변형1>\n...' > $R/seeds.txt           # 씨앗 3~5개
+  python3 ~/tools/kwsound/kw.py expand $R/seeds.txt $R             # 자동완성 → candidates.tsv
+  cut -f1 $R/candidates.tsv | grep -v -E '<지역·브랜드·디시 등 무관어>' > $R/keywords.txt
+  python3 ~/tools/kwsound/kw.py groups $R/keywords.txt $R
+  LD_LIBRARY_PATH=$HOME/.local/emulib node ~/tools/kwsound/harvest.js $R/groups.txt $R/out
+  python3 ~/tools/kwsound/kw.py summary $R jptcalc; sort -t$'\t' -k2,2nr $R/summary.tsv | head -30 | cut -f1-3,7
+  ```
 - meta.json `keyword`에 헤드 검색어를 적는다(check_post가 제목 앞 12자에 있는지 본다).
 
 ## 2. 케이스 4개 확정 + 캡처
@@ -40,6 +50,8 @@ description: 제이퍼 네이버 블로그(blog.naver.com/jptcalc) 1편 작성�
   `{"calc":"/calc/…/","common":{"inputs":{"id":"값"},"clicks":["그룹:버튼글자"]},"caps":[{"inputs":{…}},…4개]}`
   입력 id·세그먼트 그룹 이름은 describe.mjs 출력 그대로. select도 inputs에 값으로 넣는다.
 - `cd ~/jptcalc/naverblog && node capture_calc.mjs <폴더>` → 대표값 4개가 찍힌다. 대표값이 케이스 사이에 의미 있게 달라야 한다(같으면 케이스를 다시 잡는다).
+- 숫자 입력 칸은 정수만 받는다(`data-ds-num`이 소수점을 지움: 253.284 → 253284). 환급·납부처럼 기준값이 섞이는 계산기는 공통 입력(예: 기납부세액)을 정수 만원으로 고정하고, 고정값을 원고에 밝힌다(12/10 g274: 기납부 260만원 고정, 기부 없을 때 값은 run.mjs로 따로 재서 본문에 씀).
+- 케이스 하나는 "한도·경계에 걸리는 경우"(산출세액 한도, 12억 경계 등)로 두면 비교가 산다.
 - cap1~4.png를 **Read로 전부 열어 본다**: 잘림, 광고·제휴 문구, 서식 깨짐(12/10 확인: bonus-pay·premium-pay·ordinary-wage는 결과 상단 카드 스타일이 사이트에서 빠져 있음), 입력이 반영된 숫자인지.
 - 본문 숫자는 **화면 표시 단위 그대로**(v7 §9). capN.txt의 표기를 따른다.
 
@@ -54,7 +66,7 @@ v7 §6 구조·금지를 따른다. 요약:
 - meta.json: `{"gno":"g273","date":"YYYY-MM-DD","time":"09:00","category":"1. 부동산 계산"(6개 중 정확히),"title","keyword","tags":[8개, 한글·영문·숫자만],"calc":"/calc/…/"}`. 카테고리 연속·주 2편 상한은 큐가 이미 맞춰 둠.
 
 ## 4. 별도 에이전트 재검증 (작성 맥락 없이)
-Agent(general-purpose)에 폴더 경로·rules-v7.md·큐 행만 주고 아래를 **전부** 보게 한다. 결과에서 틀린 것·티 나는 것만 고친다.
+Agent(general-purpose)에 폴더 경로·rules-v7.md·큐 행, **그리고 이 파일의 "v7과 다른 점" 절**(안 주면 결과 영역 캡처를 v7 §8 위반으로 지적한다, 12/10 g274), 사이트에 같은 주제 블로그 글이 있으면 그 경로(숫자·결론 판박이 확인용)만 주고 아래를 **전부** 보게 한다. 결과에서 틀린 것·티 나는 것만 고친다.
 1. 숫자: 본문 숫자를 capN.txt와 대조하고, 같은 계산기를 calc-runner `run.mjs --live`로 다시 돌려 본문의 다른 숫자(차이·배수·비율)도 재계산.
 2. 외부 기준(★): 세율·한도·요율·고시를 공식 원문(law.go.kr·국세청·공단)으로 확인, 적용 연도(귀속연도)와 시행일.
 3. 카니발: ledger·rules-v7 §15에서 같은 계산기 글의 제목 숫자를 역산해 축·기준 금액이 겹치는지.
@@ -78,12 +90,14 @@ cd /mnt/c/Users/jinsung && <aside.exe> repl --agent claude-code --title "<gNNN> 
 
 ## 6. 예약 목록·화면 확인 후 보고
 - `python3 ~/jptcalc/naverblog/preview_reserved.py <폴더>` → `preview/pv*.png`를 **전부 Read로 본다**: 캡처 위치(소제목 바로 아래), 잘림, 문단 빈 줄, 링크 줄. 문제가 있으면 고쳐 다시 예약(제목 같으면 옛 예약 먼저 삭제, 다르면 새로 예약 후 옛 것 삭제. `button[class*=delete_button]` evaluate click, 확인창 없음).
-- 예약 목록(`button[class*=reserve_btn]` → `li[class*=item__]`)에서 제목·날짜·시각, 같은 날짜 중복 없음 확인.
-- 큐 표 해당 행 `[ ]` → `[x]`로 바꾸고 g번호를 적는다. 제목이 큐와 다르면 옆에 적는다(큐 규칙 7).
+- 예약 목록·중복은 preview_reserved.py가 같이 본다. 목록만 따로 볼 때: `aside.exe repl --agent claude-code --title "제이퍼 예약 목록" --file 'C:\Users\jinsung\aside_tmp\jpt_list.js'`(원본 `~/jptcalc/naverblog/jpt_list.js`).
+- 큐 표 해당 행 `[ ]` → `[x]`로 바꾸고 g번호를 적는다: `| [x] b16 g274 |`. 제목이 큐와 다르면 같은 칸 g번호 뒤 괄호에 적는다(queue_left.py가 읽음, 큐 규칙 7). rules-v7.md §16 표는 11/26 이후 갱신이 안 됐으니 큐는 naverblog-queue.md만 본다.
 - 보고: 제목, 예약 일시, g번호, 케이스 4개 대표값, 하위 검색어 반영, 재검증에서 고친 것, 검사 결과.
 - 보고 맨 끝에 **"사용자 확인 필요"** 칸을 반드시 둔다: 2차 자료로만 확인한 주장, 재검증과 판단이 갈린 것, 사용자 결정 필요(칸 교체, 계정 로그인, 사이트 계산기 이상 등). 없으면 "확인할 것 없음, 예약 목록만 보시면 됩니다" 한 줄.
 
 ## 알아 둘 것
+- 제목 30자 상한 때문에 큐 제목을 줄여야 하는 경우가 있다(12/10 b16 34자 → 30자). 줄이면 보고와 큐 행에 적는다.
+- 예약본의 "사진 설명을 입력하세요."는 빈 캡션 자리표시라 발행 화면에 안 나온다(대조에서 자동 제외).
 - 붙여넣기는 합성 paste 이벤트(DataTransfer). 시스템 클립보드를 안 쓴다.
 - Aside repl 스크린샷은 실패(CDP 시간초과) → 화면 확인은 preview_reserved.py.
 - 편집기 글자 크기 클래스 `se-fs15` ↔ 뷰어 CSS `se-fs-fs15`: preview_reserved.py가 바꿔서 그린다(12/10 전 폼다 미리보기는 본문이 11px로 그려졌음).
