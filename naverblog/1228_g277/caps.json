@@ -1,0 +1,6 @@
+{"calc":"/calc/pension-welfare/long-term-care/","common":{"inputs":{},"clicks":["gradeGroup:3등급"]},"caps":[
+ {"inputs":{},"clicks":["yearGroup:2026년","seg-group#2:일반"]},
+ {"inputs":{},"clicks":["yearGroup:2027년","seg-group#2:일반"]},
+ {"inputs":{},"clicks":["yearGroup:2027년","seg-group#2:40% 감경"]},
+ {"inputs":{},"clicks":["yearGroup:2027년","seg-group#2:60% 감경"]}
+]}

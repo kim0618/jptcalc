@@ -307,3 +307,5 @@
 | 2026-12-10 | 10:25 | tistory-publish | DESKTOP-C4EV6UM |
 | 2026-12-10 | 13:48 | blog | DESKTOP-C4EV6UM |
 | 2026-12-10 | 13:58 | verify | DESKTOP-C4EV6UM |
+| 2026-12-14 | 09:07 | blog | DESKTOP-C4EV6UM |
+| 2026-12-14 | 09:13 | verify | DESKTOP-C4EV6UM |
