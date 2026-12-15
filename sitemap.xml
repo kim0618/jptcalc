@@ -86,7 +86,7 @@
   </url>
   <url>
     <loc>https://www.jptcalc.kr/blog/posts/year-end-tax-2026-changes.html</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -524,7 +524,7 @@
   </url>
   <url>
     <loc>https://www.jptcalc.kr/blog/posts/bonus-tax-guide.html</loc>
-    <lastmod>2026-09-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -542,7 +542,7 @@
   </url>
   <url>
     <loc>https://www.jptcalc.kr/blog/posts/medical-expense-deduction-guide.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -997,7 +997,7 @@
   <url><loc>https://www.jptcalc.kr/calc/salary/raise-rate/</loc><lastmod>2026-08-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.jptcalc.kr/calc/salary/severance/</loc><lastmod>2026-08-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.jptcalc.kr/calc/salary/take-home-pay/</loc><lastmod>2026-09-04</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://www.jptcalc.kr/calc/salary/year-end-tax/</loc><lastmod>2026-10-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://www.jptcalc.kr/calc/salary/year-end-tax/</loc><lastmod>2026-12-15</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://www.jptcalc.kr/calc/salary/unemployment/</loc><lastmod>2026-08-24</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 
   <!-- 금융 계산기 하위 페이지 -->
@@ -1145,6 +1145,12 @@
   <url>
     <loc>https://www.jptcalc.kr/blog/posts/year-end-donation-credit-guide.html</loc>
     <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.jptcalc.kr/blog/posts/year-end-education-credit-guide.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
