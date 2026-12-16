@@ -7,6 +7,7 @@
     "실수령·비교",
     [
      "take-home-pay",
+     "earned-income-tax",
      "year-end-tax",
      "bonus-pay",
      "hourly-wage"
@@ -267,6 +268,18 @@
       "carry": {
        "salary": "ye-salary"
       }
+     }
+    ]
+   },
+   "earned-income-tax": {
+    "next": [
+     {
+      "to": "take-home-pay",
+      "sub": "4대보험까지 뺀 월 실수령액"
+     },
+     {
+      "to": "year-end-tax",
+      "sub": "매달 뗀 세금이 돌려받을지 더 낼지"
      }
     ]
    }

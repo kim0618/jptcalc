@@ -176,6 +176,11 @@ window.CALC_REGISTRY = {
         "name": "연봉 실수령액"
       },
       {
+        "slug": "earned-income-tax",
+        "icon": "🧮",
+        "name": "근로소득세"
+      },
+      {
         "slug": "year-end-tax",
         "icon": "🧾",
         "name": "연말정산"

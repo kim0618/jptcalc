@@ -595,5 +595,96 @@
     "1000"
    ]
   ]
+ },
+ "salary/severance": {
+  "a": [
+   [
+    "set",
+    "#rt-start-y",
+    "2020"
+   ],
+   [
+    "set",
+    "#rt-start-m",
+    "3"
+   ],
+   [
+    "set",
+    "#rt-start-d",
+    "15"
+   ],
+   [
+    "set",
+    "#rt-end-y",
+    "2026"
+   ],
+   [
+    "set",
+    "#rt-end-m",
+    "3"
+   ],
+   [
+    "set",
+    "#rt-end-d",
+    "10"
+   ],
+   [
+    "set",
+    "#rt-monthly",
+    "350"
+   ],
+   [
+    "set",
+    "#rt-bonus",
+    "200"
+   ]
+  ],
+  "b": [
+   [
+    "set",
+    "#rt-start-y",
+    "2014"
+   ],
+   [
+    "set",
+    "#rt-start-m",
+    "6"
+   ],
+   [
+    "set",
+    "#rt-start-d",
+    "30"
+   ],
+   [
+    "set",
+    "#rt-end-y",
+    "2026"
+   ],
+   [
+    "set",
+    "#rt-end-m",
+    "6"
+   ],
+   [
+    "set",
+    "#rt-end-d",
+    "20"
+   ],
+   [
+    "set",
+    "#rt-monthly",
+    "700"
+   ],
+   [
+    "set",
+    "#rt-bonus",
+    "400"
+   ],
+   [
+    "set",
+    "#rt-ordinary",
+    "200000"
+   ]
+  ]
  }
 }
