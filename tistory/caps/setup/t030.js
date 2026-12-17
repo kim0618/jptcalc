@@ -1,0 +1,1 @@
+(() => { const b=[...document.querySelectorAll('#iw-sex-group .seg-btn')].find(x=>(x.getAttribute('onclick')||'').includes("'female'")); setIwSex('female',b); document.getElementById('iw-height').value='160'; calcIdealWeight(); return ['iw-ideal','iw-broca','iw-beauty'].map(i=>document.getElementById(i).textContent).join(' | '); })()

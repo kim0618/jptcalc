@@ -1,0 +1,1 @@
+(() => { document.getElementById('wage').value='260'; document.getElementById('days').value='21'; calcLeave(); return ['r-daily','r-allowance'].map(i=>document.getElementById(i).textContent).join(' | '); })()

@@ -1,0 +1,1 @@
+(() => { const b=[...document.querySelectorAll('.mode-btn')][0]; setMode('s2l',b); document.getElementById('in-y').value='1991'; document.getElementById('in-m').value='2'; document.getElementById('in-d').value='10'; calc(); return ['r-main','r-gapja','r-ddi','r-ddi2'].map(i=>document.getElementById(i).textContent).join(' | '); })()

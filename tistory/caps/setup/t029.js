@@ -1,0 +1,1 @@
+(() => { document.getElementById('ye-parents').closest('details').open=true; const set=(id,v)=>{document.getElementById(id).value=v;}; set('ye-salary','5000'); set('ye-paid','260.784'); set('ye-parents','2'); set('ye-elderly','1'); calcYE(); return [document.getElementById('ye-r-label').innerText,document.getElementById('ye-r-main').innerText].join(' '); })()

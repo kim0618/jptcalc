@@ -39,7 +39,7 @@ console.log('DUMP<<' + JSON.stringify(r) + '>>DUMP');
 """.replace('WHEN', json.dumps(when))
 win = pathlib.Path('/mnt/c/Users/jinsung/aside_tmp'); win.mkdir(exist_ok=True)
 (win / 'preview_dump.js').write_text(js)
-out = subprocess.run([str(ASIDE), 'repl', '--agent', 'claude-code', '--title', '예약 글 미리보기', '--file', r'C:\Users\jinsung\aside_tmp\preview_dump.js'],
+out = subprocess.run([str(ASIDE), 'repl', '--profile', 'e137c914-2d24-4870-a66e-c414c5b223f5', '--agent', 'claude-code', '--title', '예약 글 미리보기', '--file', r'C:\Users\jinsung\aside_tmp\preview_dump.js'],
                      cwd='/mnt/c/Users/jinsung', capture_output=True, text=True, timeout=240).stdout
 n = re.search(r'N<<(\d+)>>N', out)
 if not n or n.group(1) != '1':

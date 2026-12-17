@@ -80,17 +80,17 @@ Agent(general-purpose)에 폴더 경로·rules-v7.md·큐 행, **그리고 이 �
 cd ~/jptcalc/naverblog
 python3 build_publish.py <폴더> --dry      # check_post.py 먼저, 실패하면 publish.js 안 만듦
 cp <폴더>/publish.js /mnt/c/Users/jinsung/aside_tmp/<gNNN>.js
-cd /mnt/c/Users/jinsung && <aside.exe> repl --agent claude-code --title "<gNNN> 드라이런" --file 'C:\Users\jinsung\aside_tmp\<gNNN>.js'
+cd /mnt/c/Users/jinsung && <aside.exe> repl --profile e137c914-2d24-4870-a66e-c414c5b223f5 --agent claude-code --title "<gNNN> 드라이런" --file 'C:\Users\jinsung\aside_tmp\<gNNN>.js'
 ```
 - aside.exe: `/mnt/c/Users/jinsung/AppData/Local/Aside/CLI/versions/win-x64/<버전>/aside.exe`(`ls`로 최신). stdin 파이프 금지.
-- **Aside 로그인 계정**: 네이버 ID가 블로그마다 다르다. 스크립트가 jptcalc 글쓰기 화면이 아니면 "Aside 네이버 로그인 계정 확인 필요"로 멈춘다 → 사용자에게 Aside 브라우저에서 제이퍼 ID로 로그인해 달라고 한다(12/10 오후 기준 jptcalc로 로그인됨. 이 상태에선 폼다 jaybuilds 글쓰기가 안 된다).
+- **Aside 프로필(12/17~)**: 사용자가 Aside 프로필을 블로그별로 나눴다. 모든 `aside.exe repl`에 `--profile e137c914-2d24-4870-a66e-c414c5b223f5`(김진성 (제이퍼))를 붙인다(목록: `aside.exe host profiles`, 폼다 1a793371…, 부모 076dfffe…). 빼면 첫 프로필(폼다)로 열려 jaybuilds로 넘어가고 "붙여넣기 확인 실패"로 멈춘다(12/17 g278). preview_reserved.py는 12/17에 프로필을 넣어 둠.
 - 드라이런 출력에서 `검사 OK`, `줄 수 원고/편집기` 같음, 구성(text/image 번갈아 4장), 링크 3~4개, 발행설정(카테고리·태그 8·날짜·09:00·pre true) 확인. 통과하면 `--dry` 없이 다시 만들어 실행. 출력에 `예약 후 URL`이 있어야 예약된 것.
 - 일시 오류(`Element is not visible`)로 멈추면 한 번 더 실행하고, 그 뒤 예약 목록에서 같은 날짜 중복이 없는지 본다.
 - calc-runner 실행 시 `export PW_EXEC=$(ls ~/.cache/ms-playwright/chromium-1223/chrome-linux*/chrome)`.
 
 ## 6. 예약 목록·화면 확인 후 보고
 - `python3 ~/jptcalc/naverblog/preview_reserved.py <폴더>` → `preview/pv*.png`를 **전부 Read로 본다**: 캡처 위치(소제목 바로 아래), 잘림, 문단 빈 줄, 링크 줄. 문제가 있으면 고쳐 다시 예약(제목 같으면 옛 예약 먼저 삭제, 다르면 새로 예약 후 옛 것 삭제. `button[class*=delete_button]` evaluate click, 확인창 없음).
-- 예약 목록·중복은 preview_reserved.py가 같이 본다. 목록만 따로 볼 때: `aside.exe repl --agent claude-code --title "제이퍼 예약 목록" --file 'C:\Users\jinsung\aside_tmp\jpt_list.js'`(원본 `~/jptcalc/naverblog/jpt_list.js`).
+- 예약 목록·중복은 preview_reserved.py가 같이 본다. 목록만 따로 볼 때: `aside.exe repl --profile e137c914-2d24-4870-a66e-c414c5b223f5 --agent claude-code --title "제이퍼 예약 목록" --file 'C:\Users\jinsung\aside_tmp\jpt_list.js'`(원본 `~/jptcalc/naverblog/jpt_list.js`).
 - 큐 표 해당 행 `[ ]` → `[x]`로 바꾸고 g번호를 적는다: `| [x] b16 g274 |`. 제목이 큐와 다르면 같은 칸 g번호 뒤 괄호에 적는다(queue_left.py가 읽음, 큐 규칙 7). rules-v7.md §16 표는 11/26 이후 갱신이 안 됐으니 큐는 naverblog-queue.md만 본다.
 - 보고: 제목, 예약 일시, g번호, 케이스 4개 대표값, 하위 검색어 반영, 재검증에서 고친 것, 검사 결과.
 - 보고 맨 끝에 **"사용자 확인 필요"** 칸을 반드시 둔다: 2차 자료로만 확인한 주장, 재검증과 판단이 갈린 것, 사용자 결정 필요(칸 교체, 계정 로그인, 사이트 계산기 이상 등). 없으면 "확인할 것 없음, 예약 목록만 보시면 됩니다" 한 줄.
