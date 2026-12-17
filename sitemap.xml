@@ -698,7 +698,7 @@
   </url>
   <url>
     <loc>https://www.jptcalc.kr/blog/posts/national-pension-additional-payment.html</loc>
-    <lastmod>2026-07-06</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1146,6 +1146,12 @@
   <url>
     <loc>https://www.jptcalc.kr/blog/posts/year-end-donation-credit-guide.html</loc>
     <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.jptcalc.kr/blog/posts/year-end-housing-subscription-deduction-guide.html</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
