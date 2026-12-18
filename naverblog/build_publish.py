@@ -175,6 +175,15 @@ const cal = await fl.locator('body').evaluate(b => {{
   return c.length ? c[0].className + ' | ' + c[0].innerText.replace(/\\s+/g, ' ').slice(0, 300) : 'NO-CAL';
 }});
 console.log('달력', cal);
+// 12/18 g281: 다음 달·다음 해 날짜(1/1)를 12월 달력에서 찾다 실패 → 목표 연·월이 보일 때까지 "다음 달"을 누른다(폼다 12/17 수정과 같음)
+const wantYM = '{y}년 {int(m)}월';
+for (let i = 0; i < 12; i++) {{
+  const head = await fl.locator('[class*=datepicker]').first().evaluate(e => e.innerText.replace(/\\s+/g, ' '));
+  if (head.includes(wantYM)) break;
+  await fl.locator('[class*=datepicker] [class*=next]').first().click();
+  await p.waitForTimeout(400);
+}}
+console.log('달력 월', (await fl.locator('[class*=datepicker]').first().innerText()).replace(/\\s+/g, ' ').slice(0, 40));
 const day = String({int(dd)});
 const dayBtn = fl.locator('[class*=datepicker] td:not([class*=other]) a, [class*=datepicker] td:not([class*=other]) button').filter({{hasText: new RegExp('^' + day + '$')}});
 console.log('날짜 후보', await dayBtn.count());
@@ -204,7 +213,8 @@ if (cnt('se-oglink')) errs.push('링크카드 남음 ' + cnt('se-oglink'));
 const nz = x => x.replace(/[^0-9A-Za-z가-힣]/g, '');  // 가운뎃점 글자 코드가 네이버와 다를 수 있음(12/10)
 if (!nz(st.cat).includes(nz(META.category))) errs.push('카테고리 ' + st.cat);
 if (!st.pre) errs.push('예약 미선택');
-if (st.date.replace(/\\s/g, '') !== WANT.date.replace(/\\s/g, '')) errs.push('날짜 ' + st.date);
+const ymd = x => (x.match(/\\d+/g) || []).map(Number).join('-');  // '2027. 01. 01'과 '2027. 1. 1'을 같게(12/18 g281)
+if (ymd(st.date) !== ymd(WANT.date)) errs.push('날짜 ' + st.date);
 if (st.hour !== WANT.hour || st.minute !== WANT.minute) errs.push('시각 ' + st.hour + ':' + st.minute);
 for (const t of META.tags) if (!st.tags.join(' ').includes(t)) errs.push('태그 없음 ' + t);
 for (const probe of [META.title, '이어서 보면 좋은']) if (!bodyText.includes(probe)) errs.push('본문 확인 실패 ' + probe);

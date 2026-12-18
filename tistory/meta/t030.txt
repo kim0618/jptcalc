@@ -7,3 +7,4 @@ EXAMPLE: 160cm 여: BMI22 56.3, 브로카 51.0, 차이 5.3, 미용(BMI20) 51.2
 EXAMPLE: 155cm 여: BMI22 52.9, 브로카 46.8(BMI 19.5), 차이 6.1
 EXAMPLE: 150cm 여: 브로카 42.5(BMI 18.9)
 EXAMPLE: 175cm 남: BMI22 67.4, 브로카 67.5
+POSTNO: 32

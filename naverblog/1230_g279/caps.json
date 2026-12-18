@@ -1,0 +1,6 @@
+{"calc":"/calc/salary/year-end-tax/","common":{"inputs":{"ye-rent":"720"},"clicks":[]},"caps":[
+ {"inputs":{"ye-salary":"3800"}},
+ {"inputs":{"ye-salary":"3800","ye-saving":"600"}},
+ {"inputs":{"ye-salary":"4300","ye-saving":"600"}},
+ {"inputs":{"ye-salary":"4600","ye-saving":"600"}}
+]}

@@ -1,0 +1,6 @@
+{"calc":"/calc/pension-welfare/housing-pension/","common":{"inputs":{},"clicks":["householdGroup:단독(본인)"]},"caps":[
+ {"inputs":{"inpAge":"60","inpPrice":"30000"}},
+ {"inputs":{"inpAge":"60","inpPrice":"90000"}},
+ {"inputs":{"inpAge":"80","inpPrice":"30000"}},
+ {"inputs":{"inpAge":"80","inpPrice":"90000"}}
+]}
