@@ -1,0 +1,1 @@
+(() => { const set=(i,v)=>document.getElementById(i).value=v; set('salary','5200'); set('infertility',''); set('premature',''); set('selfDisabled','150'); set('other',''); onInput(); return ['rThreshold','rTotalMedical','rTotalCredit'].map(i=>document.getElementById(i).textContent).join(' | '); })()

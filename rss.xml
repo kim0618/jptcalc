@@ -5,9 +5,23 @@
     <link>https://www.jptcalc.kr/blog/</link>
     <description>세금, 부동산, 연봉, 금융, 건강, AI 등 실생활에 도움되는 계산 가이드와 정보를 제공합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://www.jptcalc.kr/rss.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title>연말정산 환급금 지급일 2027 - 2월 월급에 안 들어올 때, 공제를 빠뜨렸다면 경정청구 5년</title>
+      <link>https://www.jptcalc.kr/blog/posts/year-end-refund-timing-claim-guide.html</link>
+      <description>연말정산 환급금은 법에 날짜가 없고, 회사가 2월 급여에서 바로 정산하거나 국세청 환급(2026년 3월 18일 일괄 지급)을 받아 넘겨줍니다. 경로별 시기, 회사가 안 줄 때 직접 신청, 추가 납부 분납, 5년 경정청구 마감일을 원문으로 정리했습니다.</description>
+      <pubDate>Tue, 22 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://www.jptcalc.kr/blog/posts/year-end-refund-timing-claim-guide.html</guid>
+    </item>
+    <item>
+      <title>이직 후 연말정산 2026 - 전 직장 영수증 제출, 중도퇴사자 5월 신고, 환급이 뒤집히는 경우</title>
+      <link>https://www.jptcalc.kr/blog/posts/job-change-year-end-tax-guide.html</link>
+      <description>이직한 해에는 전 직장 영수증을 새 회사에 내야 합산 정산됩니다. 안 내면 2월 환급 153만원이 5월 추가 납부 261만원이 되는 예시, 퇴사월 정산 환급, 공제신고서 기한, 5월 31일 신고와 가산세까지 정리했습니다.</description>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://www.jptcalc.kr/blog/posts/job-change-year-end-tax-guide.html</guid>
+    </item>
     <item>
       <title>주택청약 소득공제 2026 - 300만원 한도와 무주택 조건, 전세대출 있으면 0원 되는 구간</title>
       <link>https://www.jptcalc.kr/blog/posts/year-end-housing-subscription-deduction-guide.html</link>

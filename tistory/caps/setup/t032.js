@@ -1,0 +1,1 @@
+(() => { const s=(i,v)=>document.getElementById(i).value=v; s('aw-y','2027'); s('aw-m','2'); s('aw-d','1'); s('aw-monthly','320.1914'); s('aw-bonus',''); s('aw-leave',''); s('aw-ordinary','107177'); calc(); return ['aw-daily','aw-days','aw-applied','aw-30'].map(i=>document.getElementById(i).textContent).join(' | ')+' | '+document.getElementById('aw-badge').textContent; })()

@@ -505,8 +505,10 @@ function calcGift() {
     ? `<div class="result-row"><span class="result-label">기납부세액 공제</span><span class="result-value">- ${fmtWon(prevTaxMan * 10000)}</span></div>
     <div class="result-row"><span class="result-label">이번 산출세액</span><span class="result-value">${fmtWon(rawTaxWon)}</span></div>`
     : '';
-  const marriageRow = marriageMan > 0
-    ? `<div class="result-row"><span class="result-label">혼인·출산 공제</span><span class="result-value">- ${fmt(marriageMan)}</span></div>`
+  // 혼인·출산 공제 줄: 기본 공제 뒤 남은 금액만큼만 실제로 쓴다(평생 1억원 한도라 다 쓴 것처럼 보이면 안 됨)
+  const shownMarriage = Math.min(marriageMan, Math.max(totalGiftMan - shownDeduct, 0));
+  const marriageRow = shownMarriage > 0
+    ? `<div class="result-row"><span class="result-label">혼인·출산 공제</span><span class="result-value">- ${fmt(shownMarriage)}</span></div>`
     : '';
   const surRow = surRate > 0
     ? `<div class="result-row"><span class="result-label">세대생략 할증 (${Math.round(surRate * 100)}%${prevRate > 0 ? ', 종전 할증 차감' : ''})</span><span class="result-value">+ ${fmtWon(surMan * 10000)}</span></div>`

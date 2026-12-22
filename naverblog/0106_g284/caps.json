@@ -1,0 +1,5 @@
+{"calc":"/calc/finance/savings/","common":{"inputs":{"sav-monthly":"40"},"clicks":[]},"caps":[
+ {"inputs":{"sav-rate":"3.4"},"clicks":["sav-period-group:36개월"]},
+ {"inputs":{"sav-rate":"1.8"},"clicks":["sav-period-group:24개월"]},
+ {"inputs":{"sav-rate":"0.9"},"clicks":["sav-period-group:12개월"]},
+ {"inputs":{"sav-rate":"0.35"},"clicks":["sav-period-group:6개월"]}]}

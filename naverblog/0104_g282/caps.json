@@ -1,0 +1,5 @@
+{"calc":"/calc/salary/weekly-holiday-pay/","common":{"inputs":{},"clicks":[]},"caps":[
+ {"inputs":{"wage":"10320","day-hours":"4"},"clicks":["seg-group:5일"]},
+ {"inputs":{"wage":"10700","day-hours":"4"},"clicks":["seg-group:5일"]},
+ {"inputs":{"wage":"10700","day-hours":"8"},"clicks":["seg-group:3일"]},
+ {"inputs":{"wage":"10700","day-hours":"6"},"clicks":["seg-group:5일"]}]}

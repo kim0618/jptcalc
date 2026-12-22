@@ -122,5 +122,25 @@
  "t031": {
   "calc": "tools/lunar-calendar",
   "result": "\"음력 1990년 12월 26일 | 경오년 | 말띠 | 양띠 (1991년 입춘 2월 4일 17시 무렵 이후)\""
+ },
+ "t032": {
+  "calc": "salary/ordinary-wage",
+  "result": "오류: l (<anonymous>)\n    at UtilityScript.evaluate (<anonymous>:311:30)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)\n    at /home/tjd618/jptcalc/tistory/run.mjs:10:36 {\n  log: []\n}\n\nNode.js v24.14.0"
+ },
+ "t033": {
+  "calc": "salary/year-end-tax",
+  "result": "오류: l (<anonymous>)\n    at UtilityScript.evaluate (<anonymous>:311:30)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)\n    at /home/tjd618/jptcalc/tistory/run.mjs:10:36 {\n  log: []\n}\n\nNode.js v24.14.0"
+ },
+ "t034": {
+  "calc": "tax/medical-expense",
+  "result": "\"1,560,000원 | 1,500,000원 | 0원\""
+ },
+ "t035": {
+  "calc": "baby/ovulation",
+  "result": "\"2027년 1월 18일 (월) | 1월 13일 ~ 1월 19일 (7일간) | 2027년 2월 1일 (월)\""
+ },
+ "t036": {
+  "calc": "date/date-difference",
+  "result": "오류: l (<anonymous>)\n    at UtilityScript.evaluate (<anonymous>:311:30)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)\n    at /home/tjd618/jptcalc/tistory/run.mjs:10:36 {\n  log: []\n}\n\nNode.js v24.14.0"
  }
 }

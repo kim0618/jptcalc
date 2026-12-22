@@ -1,0 +1,1 @@
+(() => { document.getElementById('lmp').value='2026-12-28'; document.getElementById('cycle').value='35'; calc(); return ['r-ovulation','r-fertile','r-next-period'].map(i=>document.getElementById(i).textContent).join(' | '); })()

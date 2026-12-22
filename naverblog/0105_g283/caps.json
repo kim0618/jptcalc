@@ -1,0 +1,5 @@
+{"calc":"/calc/tax/vat/","common":{"inputs":{},"clicks":["vat-mode:신고 납부세액","seg-group#3:일반과세자"]},"caps":[
+ {"inputs":{"vat-sales":"3000"}},
+ {"inputs":{"vat-sales":"3000","vat-purchase":"1100"}},
+ {"inputs":{"vat-sales":"3000","vat-purchase":"1100","vat-card":"3300"}},
+ {"inputs":{"vat-sales":"3000","vat-purchase":"2800","vat-card":"3300"}}]}
