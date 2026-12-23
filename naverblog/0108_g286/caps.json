@@ -1,0 +1,5 @@
+{"calc":"/calc/tools/lunar-calendar/","common":{"inputs":{},"clicks":["mode-group:양력 → 음력"]},"caps":[
+ {"inputs":{"in-y":"2027","in-m":"1","in-d":"20"}},
+ {"inputs":{"in-y":"2027","in-m":"2","in-d":"5"}},
+ {"inputs":{"in-y":"2027","in-m":"2","in-d":"7"}},
+ {"inputs":{"in-y":"2028","in-m":"1","in-d":"30"}}]}

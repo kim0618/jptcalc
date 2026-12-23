@@ -1,0 +1,5 @@
+{"calc":"/calc/finance/prepayment-fee/","common":{"inputs":{"pf-amt":"20000","pf-term":"30"},"clicks":[]},"caps":[
+ {"inputs":{"pf-rate":"1.2","pf-start":"2024-07-15","pf-end":"2027-01-20"}},
+ {"inputs":{"pf-rate":"0.58","pf-start":"2025-03-14","pf-end":"2027-01-20"}},
+ {"inputs":{"pf-rate":"0.55","pf-start":"2026-01-15","pf-end":"2027-01-20"}},
+ {"inputs":{"pf-rate":"0.75","pf-start":"2026-01-15","pf-end":"2027-01-20"}}]}

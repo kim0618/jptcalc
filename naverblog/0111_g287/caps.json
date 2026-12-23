@@ -1,0 +1,5 @@
+{"calc":"/calc/pension-welfare/national-pension/","common":{"inputs":{"inpMonths":"0","inpIncome":"350"},"clicks":["typeGroup:정규수령 (65세)"]},"caps":[
+ {"inputs":{"inpYears":"34","inpStart":"1995"}},
+ {"inputs":{"inpYears":"39","inpStart":"1995"}},
+ {"inputs":{"inpYears":"29","inpStart":"2000"}},
+ {"inputs":{"inpYears":"34","inpStart":"2000"}}]}

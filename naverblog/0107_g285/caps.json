@@ -1,0 +1,5 @@
+{"calc":"/calc/baby/parental-leave-pay/","common":{"inputs":{},"clicks":[]},"caps":[
+ {"inputs":{"wage":"380"},"clicks":["months-group:6개월","mode-group:일반"]},
+ {"inputs":{"wage":"380"},"clicks":["months-group:6개월","mode-group:6+6 부모육아휴직제"]},
+ {"inputs":{"wage":"280"},"clicks":["months-group:6개월","mode-group:6+6 부모육아휴직제"]},
+ {"inputs":{"wage":"380"},"clicks":["months-group:3개월","mode-group:6+6 부모육아휴직제"]}]}

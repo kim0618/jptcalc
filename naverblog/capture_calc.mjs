@@ -42,7 +42,7 @@ for (const [i, c] of spec.caps.entries()) {
     return { text: col.innerText.trim(), head, h: col.getBoundingClientRect().height };
   });
   if (!box || box.h < 50) { console.error(`cap${n}: 결과 칸(#ds-h-result 부모)을 못 찾음`); bad++; continue; }
-  if (/광고|쿠팡|수수료/.test(box.text)) { console.error(`cap${n}: 결과 칸에 광고 문구`); bad++; continue; }
+  if (/광고|쿠팡|파트너스|제휴/.test(box.text)) { console.error(`cap${n}: 결과 칸에 광고 문구`); bad++; continue; }
   await p.waitForTimeout(400);
   await p.locator('#ds-h-result').locator('xpath=..').screenshot({ path: `${dir}/cap${n}.png` });
   fs.writeFileSync(`${dir}/cap${n}.txt`, 'HEADLINE: ' + box.head + '\n' + box.text + '\n');
