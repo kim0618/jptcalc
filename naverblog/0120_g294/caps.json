@@ -1,0 +1,6 @@
+{"calc":"/calc/realestate/loan/","common":{"inputs":{"loan-rate":"4.2"},"clicks":["seg-group:원리금균등"]},"caps":[
+ {"inputs":{"loan-amount":"40000","loan-period":"30"}},
+ {"inputs":{"loan-amount":"40000","loan-period":"40"}},
+ {"inputs":{"loan-amount":"40000","loan-period":"50"}},
+ {"inputs":{"loan-amount":"45000","loan-period":"40"}}
+]}

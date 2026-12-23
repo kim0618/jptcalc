@@ -1,0 +1,32 @@
+{
+ "date": "2026-12-23",
+ "submitted": {
+  "formda": [
+   "https://formda.kr/tools/meeting-minutes",
+   "https://formda.kr/tools/reflection-letter",
+   "https://formda.kr/tools/privacy-consent",
+   "https://formda.kr/guides/lease-contract-checklist",
+   "https://formda.kr/guides/how-to-write-meeting-minutes",
+   "https://formda.kr/guides/how-to-write-reflection-letter",
+   "https://formda.kr/guides/privacy-consent-retention-period"
+  ],
+  "jpt": [
+   "https://www.jptcalc.kr/calc/salary/earned-income-tax/",
+   "https://www.jptcalc.kr/blog/posts/year-end-donation-credit-guide.html",
+   "https://www.jptcalc.kr/blog/posts/year-end-housing-subscription-deduction-guide.html",
+   "https://www.jptcalc.kr/blog/posts/year-end-refund-timing-claim-guide.html",
+   "https://www.jptcalc.kr/blog/posts/job-change-year-end-tax-guide.html",
+   "https://www.jptcalc.kr/blog/posts/year-end-education-credit-guide.html"
+  ]
+ },
+ "result": {
+  "https://www.jptcalc.kr": [
+   200,
+   6
+  ],
+  "https://formda.kr": [
+   200,
+   7
+  ]
+ }
+}

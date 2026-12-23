@@ -14,6 +14,9 @@ const spec = JSON.parse(fs.readFileSync(dir + '/caps.json', 'utf8'));
 const { browser } = await openBrowser();
 const ctx = await browser.newContext({ viewport: { width: 430, height: 1400 }, deviceScaleFactor: 2 });
 await ctx.route('**/*', r => /googlesyndication|googletagmanager|google-analytics|doubleclick|daumcdn|kakao|adfit|linkprice|coupang|analytics\.google/.test(r.request().url()) ? r.abort() : r.continue());
+// .bridge-cta(폼다 차용증 등 홍보 상자)는 캡처에서 숨긴다(12/23).
+// CAP_NOW=2027-01-15T09:00:00+09:00 처럼 주면 그 시각을 '오늘'로 찍는다(오늘 기준 D-day·N일 후 문구가 발행일과 맞게, 12/23 추가)
+if (process.env.CAP_NOW) await ctx.clock.setFixedTime(new Date(process.env.CAP_NOW));
 const p = await ctx.newPage();
 let bad = 0;
 for (const [i, c] of spec.caps.entries()) {
@@ -28,7 +31,7 @@ for (const [i, c] of spec.caps.entries()) {
     for (const e of document.querySelectorAll('body *')) { const s = getComputedStyle(e).position; if (s === 'fixed' || s === 'sticky') e.style.display = 'none'; }
     const col = document.querySelector('#ds-h-result')?.parentElement;
     if (!col) return null;
-    for (const k of col.querySelectorAll('#ds-h-result, .ds-tools-toggle, .history-panel, .ds-result-empty, .adsbygoogle, ins, [class*=adfit], [class*=aff]')) k.style.display = 'none';
+    for (const k of col.querySelectorAll('#ds-h-result, .ds-tools-toggle, .history-panel, .ds-result-empty, .adsbygoogle, ins, [class*=adfit], [class*=aff], .bridge-cta')) k.style.display = 'none';
     col.scrollIntoView();
     // 대표값 = 결과 칸에서 글씨가 가장 큰 숫자(화면 맨 위 큰 숫자. 글자 순서와 화면 순서가 다른 계산기가 있음)
     let head = '', best = 0;

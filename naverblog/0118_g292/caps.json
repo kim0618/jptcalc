@@ -1,0 +1,6 @@
+{"calc":"/calc/realestate/gift/","common":{"inputs":{},"clicks":["seg-group#2:조부모→손주"]},"caps":[
+ {"inputs":{"gift-amount":"10000"},"clicks":["seg-group#1:직계존비속"]},
+ {"inputs":{"gift-amount":"10000"},"clicks":["seg-group#1:미성년자녀"]},
+ {"inputs":{"gift-amount":"20000"},"clicks":["seg-group#1:직계존비속"]},
+ {"inputs":{"gift-amount":"210000"},"clicks":["seg-group#1:미성년자녀"]}
+]}

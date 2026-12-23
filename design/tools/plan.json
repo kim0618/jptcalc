@@ -42,7 +42,8 @@
     [
      "severance",
      "unemployment",
-     "dismissal-notice-pay"
+     "dismissal-notice-pay",
+     "work-days"
     ]
    ]
   ],
@@ -280,6 +281,18 @@
      {
       "to": "year-end-tax",
       "sub": "매달 뗀 세금이 돌려받을지 더 낼지"
+     }
+    ]
+   },
+   "work-days": {
+    "next": [
+     {
+      "to": "severance",
+      "sub": "1년 넘었다면 받을 퇴직금"
+     },
+     {
+      "to": "unemployment",
+      "sub": "180일 넘었다면 받을 금액과 기간"
      }
     ]
    }

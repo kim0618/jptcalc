@@ -249,6 +249,11 @@ window.CALC_REGISTRY = {
         "slug": "unemployment",
         "icon": "🛟",
         "name": "실업급여"
+      },
+      {
+        "slug": "work-days",
+        "icon": "📅",
+        "name": "근무일수"
       }
     ]
   },

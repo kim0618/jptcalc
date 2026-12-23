@@ -1,0 +1,6 @@
+{"calc":"/calc/date/date-add/","common":{"inputs":{"add-months":"18"},"clicks":[]},"caps":[
+ {"inputs":{"add-start":"2027-01-04"}},
+ {"inputs":{"add-start":"2027-01-12"}},
+ {"inputs":{"add-start":"2027-01-26"}},
+ {"inputs":{"add-start":"2026-01-12"}}
+]}

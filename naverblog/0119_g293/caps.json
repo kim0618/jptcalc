@@ -1,0 +1,6 @@
+{"calc":"/calc/salary/severance/","common":{"inputs":{"rt-start-y":"2022","rt-start-m":"3","rt-start-d":"2","rt-end-y":"2027","rt-end-m":"2","rt-end-d":"1","rt-monthly":"350","rt-ordinary":"100000"},"clicks":[]},"caps":[
+ {"inputs":{"rt-bonus":"0"}},
+ {"inputs":{"rt-bonus":"100"}},
+ {"inputs":{"rt-bonus":"160"}},
+ {"inputs":{"rt-bonus":"260"}}
+]}
