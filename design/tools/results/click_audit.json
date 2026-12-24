@@ -32,7 +32,7 @@
   "bb_scroll": -0.0,
   "clicks": 13,
   "kind": "calc",
-  "sec": 18.3,
+  "sec": 23.1,
   "ext_hold": []
  },
  {
@@ -68,7 +68,7 @@
   "bb_scroll": -0.0,
   "clicks": 16,
   "kind": "calc",
-  "sec": 18.3,
+  "sec": 23.8,
   "ext_hold": []
  },
  {
@@ -104,7 +104,7 @@
   "bb_scroll": 0,
   "clicks": 13,
   "kind": "calc",
-  "sec": 18.2,
+  "sec": 23.3,
   "ext_hold": []
  },
  {
@@ -125,7 +125,7 @@
   "c_next": "/calc/ai/infra-forecast/",
   "clicks": 13,
   "kind": "calc",
-  "sec": 13.5,
+  "sec": 17.2,
   "ext_hold": []
  },
  {
@@ -161,7 +161,7 @@
   "bb_scroll": 508,
   "clicks": 12,
   "kind": "calc",
-  "sec": 17.5,
+  "sec": 22.5,
   "ext_hold": []
  },
  {
@@ -197,7 +197,7 @@
   "bb_scroll": -0.0,
   "clicks": 18,
   "kind": "calc",
-  "sec": 21.3,
+  "sec": 16.8,
   "ext_hold": []
  },
  {
@@ -233,7 +233,7 @@
   "bb_scroll": 0,
   "clicks": 15,
   "kind": "calc",
-  "sec": 20.6,
+  "sec": 16.5,
   "ext_hold": []
  },
  {
@@ -254,7 +254,6 @@
   "a_hint": "\"배기량\" 칸을 입력해 주세요.",
   "ba_scroll": 0,
   "dl": [
-   "자동차세 계산기.png",
    "자동차세 계산기.png"
   ],
   "img_ok": true,
@@ -270,7 +269,7 @@
   "bb_scroll": 0,
   "clicks": 22,
   "kind": "calc",
-  "sec": 20.8,
+  "sec": 17.7,
   "ext_hold": []
  },
  {
@@ -313,7 +312,7 @@
   "bb_scroll": 0,
   "clicks": 15,
   "kind": "calc",
-  "sec": 21.5,
+  "sec": 18.6,
   "ext_hold": []
  },
  {
@@ -349,7 +348,7 @@
   "bb_scroll": -0.0,
   "clicks": 15,
   "kind": "calc",
-  "sec": 20.2,
+  "sec": 16.6,
   "ext_hold": []
  },
  {
@@ -385,7 +384,7 @@
   "bb_scroll": 0,
   "clicks": 15,
   "kind": "calc",
-  "sec": 16.5,
+  "sec": 20.4,
   "ext_hold": []
  },
  {
@@ -421,7 +420,7 @@
   "bb_scroll": -0.0,
   "clicks": 13,
   "kind": "calc",
-  "sec": 17.9,
+  "sec": 20.0,
   "ext_hold": []
  },
  {
@@ -457,7 +456,7 @@
   "bb_scroll": 470,
   "clicks": 11,
   "kind": "calc",
-  "sec": 17.9,
+  "sec": 18.6,
   "ext_hold": []
  },
  {
@@ -493,7 +492,7 @@
   "bb_scroll": 470,
   "clicks": 11,
   "kind": "calc",
-  "sec": 16.1,
+  "sec": 19.4,
   "ext_hold": []
  },
  {
@@ -529,7 +528,7 @@
   "bb_scroll": 0,
   "clicks": 13,
   "kind": "calc",
-  "sec": 17.5,
+  "sec": 19.0,
   "ext_hold": []
  },
  {
@@ -548,12 +547,9 @@
   "button": false,
   "c_buttons": [],
   "c_next": "/calc/baby/total-support/",
-  "dl": [
-   "첫만남이용권 계산기.png"
-  ],
   "clicks": 23,
   "kind": "calc",
-  "sec": 17.0,
+  "sec": 14.4,
   "ext_hold": []
  },
  {
@@ -589,12 +585,15 @@
   "bb_scroll": 0,
   "clicks": 14,
   "kind": "calc",
-  "sec": 19.7,
+  "sec": 20.6,
   "ext_hold": []
  },
  {
   "key": "baby/ovulation",
-  "fail": [],
+  "fail": [
+   "ba: 결과 불일치\n      기대 배란예상일2024년3월29일(금)D+934(지남)가임기3월24일~3월30일가임기(임신확률높음)3월24일~3월30일(6일간)다음생리예정일2024년4월12일(금)다음배란예상일2024년4월26일(금)※배란일은황체기14일을기준으로한추정치입니다.생리주기가불규칙하면오차가커지므로,\n      실제 배란예상일2024년3월29일(금)D+934(지남)가임기3월24일~3월30일가임기(임신확률높음)3월24일~3월30일(7일간)다음생리예정일2024년4월12일(금)다음배란예상일2024년4월26일(금)※배란일은황체기14일을기준으로한추정치입니다.생리주기가불규칙하면오차가커지므로,",
+   "bb: 결과 불일치\n      기대 배란예상일2023년7월22일(토)D+1185(지남)가임기7월17일~7월23일가임기(임신확률높음)7월17일~7월23일(6일간)다음생리예정일2023년8월5일(토)다음배란예상일2023년8월26일(토)※배란일은황체기14일을기준으로한추정치입니다.생리주기가불규칙하면오차가커지므로,\n      실제 배란예상일2023년7월22일(토)D+1185(지남)가임기7월17일~7월23일가임기(임신확률높음)7월17일~7월23일(7일간)다음생리예정일2023년8월5일(토)다음배란예상일2023년8월26일(토)※배란일은황체기14일을기준으로한추정치입니다.생리주기가불규칙하면오차가커지므로,"
+  ],
   "errors": [],
   "dialogs": [],
   "notes": [],
@@ -625,7 +624,7 @@
   "bb_scroll": -0.0,
   "clicks": 16,
   "kind": "calc",
-  "sec": 20.1,
+  "sec": 20.9,
   "ext_hold": []
  },
  {
@@ -661,7 +660,7 @@
   "bb_scroll": 0,
   "clicks": 13,
   "kind": "calc",
-  "sec": 19.3,
+  "sec": 18.0,
   "ext_hold": []
  },
  {
@@ -697,7 +696,7 @@
   "bb_scroll": -0.0,
   "clicks": 16,
   "kind": "calc",
-  "sec": 20.7,
+  "sec": 17.4,
   "ext_hold": []
  },
  {
@@ -715,6 +714,7 @@
   ],
   "button": false,
   "dl": [
+   "출산 지원금 통합 계산기.png",
    "출산 지원금 통합 계산기.png"
   ],
   "img_ok": true,
@@ -729,7 +729,7 @@
   "c_next": "/calc/baby/first-meeting/",
   "clicks": 22,
   "kind": "calc",
-  "sec": 16.0,
+  "sec": 19.8,
   "ext_hold": []
  },
  {
@@ -765,7 +765,7 @@
   "bb_scroll": -0.0,
   "clicks": 18,
   "kind": "calc",
-  "sec": 20.3,
+  "sec": 21.5,
   "ext_hold": []
  },
  {
@@ -801,7 +801,7 @@
   "bb_scroll": -0.0,
   "clicks": 18,
   "kind": "calc",
-  "sec": 23.1,
+  "sec": 24.1,
   "ext_hold": []
  },
  {
@@ -821,7 +821,6 @@
   "a": "default",
   "ba_scroll": -0.0,
   "dl": [
-   "날짜 차이 계산기.png",
    "날짜 차이 계산기.png"
   ],
   "img_ok": true,
@@ -837,7 +836,7 @@
   "bb_scroll": -0.0,
   "clicks": 24,
   "kind": "calc",
-  "sec": 22.2,
+  "sec": 25.6,
   "ext_hold": []
  },
  {
@@ -857,6 +856,7 @@
   "a": "default",
   "ba_scroll": -0.0,
   "dl": [
+   "D-day 계산기.png",
    "D-day 계산기.png"
   ],
   "img_ok": true,
@@ -872,7 +872,7 @@
   "bb_scroll": -0.0,
   "clicks": 23,
   "kind": "calc",
-  "sec": 18.4,
+  "sec": 21.8,
   "ext_hold": []
  },
  {
@@ -892,6 +892,7 @@
   "a": "default",
   "ba_scroll": 446,
   "dl": [
+   "요일 계산기.png",
    "요일 계산기.png"
   ],
   "img_ok": true,
@@ -907,7 +908,7 @@
   "bb_scroll": 446,
   "clicks": 23,
   "kind": "calc",
-  "sec": 21.9,
+  "sec": 21.4,
   "ext_hold": []
  },
  {
@@ -943,7 +944,7 @@
   "bb_scroll": -0.0,
   "clicks": 17,
   "kind": "calc",
-  "sec": 19.8,
+  "sec": 20.6,
   "ext_hold": []
  },
  {
@@ -979,7 +980,7 @@
   "bb_scroll": -0.0,
   "clicks": 19,
   "kind": "calc",
-  "sec": 20.2,
+  "sec": 21.1,
   "ext_hold": []
  },
  {
@@ -1015,7 +1016,7 @@
   "bb_scroll": -0.0,
   "clicks": 14,
   "kind": "calc",
-  "sec": 20.3,
+  "sec": 19.7,
   "ext_hold": []
  },
  {
@@ -1051,7 +1052,7 @@
   "bb_scroll": -0.0,
   "clicks": 14,
   "kind": "calc",
-  "sec": 19.6,
+  "sec": 20.0,
   "ext_hold": []
  },
  {
@@ -1087,7 +1088,7 @@
   "bb_scroll": -0.0,
   "clicks": 21,
   "kind": "calc",
-  "sec": 17.4,
+  "sec": 17.6,
   "ext_hold": []
  },
  {
@@ -1123,7 +1124,7 @@
   "bb_scroll": -0.0,
   "clicks": 19,
   "kind": "calc",
-  "sec": 18.1,
+  "sec": 17.7,
   "ext_hold": []
  },
  {
@@ -1159,7 +1160,7 @@
   "bb_scroll": 0,
   "clicks": 16,
   "kind": "calc",
-  "sec": 19.9,
+  "sec": 16.8,
   "ext_hold": []
  },
  {
@@ -1195,7 +1196,7 @@
   "bb_scroll": -0.0,
   "clicks": 14,
   "kind": "calc",
-  "sec": 17.0,
+  "sec": 16.7,
   "ext_hold": []
  },
  {
@@ -1231,7 +1232,7 @@
   "bb_scroll": 0,
   "clicks": 14,
   "kind": "calc",
-  "sec": 17.6,
+  "sec": 17.0,
   "ext_hold": []
  },
  {
@@ -1267,7 +1268,7 @@
   "bb_scroll": -0.0,
   "clicks": 14,
   "kind": "calc",
-  "sec": 19.7,
+  "sec": 19.1,
   "ext_hold": []
  },
  {
@@ -1339,7 +1340,7 @@
   "bb_scroll": -0.0,
   "clicks": 16,
   "kind": "calc",
-  "sec": 17.2,
+  "sec": 20.2,
   "ext_hold": []
  },
  {
@@ -1418,7 +1419,7 @@
   "bb_scroll": 0,
   "clicks": 15,
   "kind": "calc",
-  "sec": 19.9,
+  "sec": 19.4,
   "ext_hold": []
  },
  {
@@ -1439,6 +1440,7 @@
   "a_hint": "\"월 근로소득\" 칸을 입력해 주세요.",
   "ba_scroll": 0,
   "dl": [
+   "기초연금 수급 판정 계산기.png",
    "기초연금 수급 판정 계산기.png"
   ],
   "img_ok": true,
@@ -1454,7 +1456,7 @@
   "bb_scroll": 0,
   "clicks": 23,
   "kind": "calc",
-  "sec": 18.0,
+  "sec": 18.9,
   "ext_hold": []
  },
  {
@@ -1490,15 +1492,12 @@
   "bb_scroll": 0,
   "clicks": 14,
   "kind": "calc",
-  "sec": 19.7,
+  "sec": 17.1,
   "ext_hold": []
  },
  {
   "key": "pension-welfare/long-term-care",
-  "fail": [
-   "ba: 결과 불일치\n      기대 월본인부담금(예상)376,935원공단부담2,135,965원·본인부담15.0%급여상세월급여한도액2,512,900원공단부담금2,135,965원본인부담금376,935원적용기준등급1등급이용형태재가급여본인부담률15.0%🧭부모님이받을수있는다른혜택진단하기→\n      실제 월본인부담금(예상)376,935원공단부담2,135,965원·본인부담15.0%급여상세월급여한도액2,512,900원공단부담금2,135,965원본인부담금376,935원적용기준적용연도2026년(고시)등급1등급이용형태재가급여본인부담률15.0%🧭부모님이받을수있는다른혜택진단하기→",
-   "bb: 결과 불일치\n      기대 월본인부담금(예상)349,680원공단부담1,981,520원·본인부담15.0%급여상세월급여한도액2,331,200원공단부담금1,981,520원본인부담금349,680원적용기준등급2등급이용형태재가급여본인부담률15.0%🧭부모님이받을수있는다른혜택진단하기→\n      실제 월본인부담금(예상)433,710원공단부담2,457,690원·본인부담15.0%급여상세월급여한도액2,891,400원공단부담금2,457,690원본인부담금433,710원적용기준적용연도2027년(위원회의결)등급1등급이용형태재가급여본인부담률15.0%🧭부모님이받을수있는다른혜택진단하"
-  ],
+  "fail": [],
   "errors": [],
   "dialogs": [],
   "notes": [],
@@ -1511,6 +1510,7 @@
   ],
   "button": false,
   "dl": [
+   "장기요양 본인부담금 계산기.png",
    "장기요양 본인부담금 계산기.png"
   ],
   "img_ok": true,
@@ -1525,7 +1525,7 @@
   "c_next": "/calc/pension-welfare/retirement-living/",
   "clicks": 33,
   "kind": "calc",
-  "sec": 20.3,
+  "sec": 18.0,
   "ext_hold": []
  },
  {
@@ -1598,7 +1598,7 @@
   "c_next": "/calc/pension-welfare/national-pension/",
   "clicks": 19,
   "kind": "calc",
-  "sec": 30.0,
+  "sec": 27.4,
   "ext_hold": []
  },
  {
@@ -1634,7 +1634,7 @@
   "bb_scroll": 0,
   "clicks": 12,
   "kind": "calc",
-  "sec": 19.5,
+  "sec": 20.6,
   "ext_hold": []
  },
  {
@@ -1670,7 +1670,7 @@
   "bb_scroll": 0,
   "clicks": 22,
   "kind": "calc",
-  "sec": 26.4,
+  "sec": 29.2,
   "ext_hold": []
  },
  {
@@ -1706,7 +1706,7 @@
   "bb_scroll": 442,
   "clicks": 12,
   "kind": "calc",
-  "sec": 16.1,
+  "sec": 19.9,
   "ext_hold": []
  },
  {
@@ -1742,7 +1742,7 @@
   "bb_scroll": -0.0,
   "clicks": 16,
   "kind": "calc",
-  "sec": 16.5,
+  "sec": 17.9,
   "ext_hold": []
  },
  {
@@ -1778,7 +1778,7 @@
   "bb_scroll": -0.0,
   "clicks": 22,
   "kind": "calc",
-  "sec": 17.7,
+  "sec": 21.6,
   "ext_hold": []
  },
  {
@@ -1814,7 +1814,7 @@
   "bb_scroll": -0.0,
   "clicks": 18,
   "kind": "calc",
-  "sec": 18.0,
+  "sec": 18.6,
   "ext_hold": []
  },
  {
@@ -1850,7 +1850,7 @@
   "bb_scroll": -0.0,
   "clicks": 17,
   "kind": "calc",
-  "sec": 19.9,
+  "sec": 21.1,
   "ext_hold": []
  },
  {
@@ -1886,7 +1886,7 @@
   "bb_scroll": -0.0,
   "clicks": 18,
   "kind": "calc",
-  "sec": 20.1,
+  "sec": 21.3,
   "ext_hold": []
  },
  {
@@ -1922,7 +1922,7 @@
   "bb_scroll": -0.0,
   "clicks": 17,
   "kind": "calc",
-  "sec": 19.9,
+  "sec": 21.9,
   "ext_hold": []
  },
  {
@@ -1958,7 +1958,7 @@
   "bb_scroll": -0.0,
   "clicks": 33,
   "kind": "calc",
-  "sec": 56.2,
+  "sec": 57.5,
   "ext_hold": []
  },
  {
@@ -1994,12 +1994,14 @@
   "bb_scroll": -0.0,
   "clicks": 25,
   "kind": "calc",
-  "sec": 28.6,
+  "sec": 31.2,
   "ext_hold": []
  },
  {
   "key": "realestate/capital-gains",
-  "fail": [],
+  "fail": [
+   "bb: 결과 불일치\n      기대 양도차익4억원과세양도차익4억원기본공제-250만원과세표준3억9,750만원적용세율2년미만주택60%양도소득세2억3,850만원지방소득세(10%)2,385만원총납부세액2억6,235만원실효세율65.6%*예정신고:양도일다음달말일까지/확정신고:다음해5월\n      실제 양도차익4억원과세양도차익4억원기본공제-250만원과세표준3억9,750만원적용세율2년미만주택60%양도소득세2억3,850만원지방소득세(10%)2,385만원총납부세액2억6,235만원실효세율65.6%*예정신고:양도일이속한달말일부터2개월이내/확정신고:다음해5월31일까지"
+  ],
   "errors": [],
   "dialogs": [],
   "notes": [],
@@ -2030,12 +2032,15 @@
   "bb_scroll": -0.0,
   "clicks": 28,
   "kind": "calc",
-  "sec": 43.1,
+  "sec": 44.4,
   "ext_hold": []
  },
  {
   "key": "realestate/conversion",
-  "fail": [],
+  "fail": [
+   "ba: 결과 불일치\n      기대 보증금차액2억5,000만원월세93만8천원/월보증금5,000만원+월93만8천원\n      실제 보증금차액2억5,000만원월세93만7,500원/월보증금5,000만원+월93만7,500원",
+   "bb: 결과 불일치\n      기대 월세환산전세금2억1,333만원전세환산금액3억1,333만원\n      실제 월세환산전세금2억1,333만3,333원전세환산금액3억1,333만3,333원"
+  ],
   "errors": [],
   "dialogs": [],
   "notes": [],
@@ -2063,10 +2068,10 @@
    "이미지저장"
   ],
   "c_next": "/calc/realestate/brokerage/",
-  "bb_scroll": -0.0,
+  "bb_scroll": 154,
   "clicks": 16,
   "kind": "calc",
-  "sec": 16.5,
+  "sec": 18.4,
   "ext_hold": []
  },
  {
@@ -2102,7 +2107,7 @@
   "bb_scroll": -0.0,
   "clicks": 22,
   "kind": "calc",
-  "sec": 20.9,
+  "sec": 18.6,
   "ext_hold": []
  },
  {
@@ -2143,15 +2148,17 @@
   "bb_scroll": -0.0,
   "clicks": 19,
   "kind": "calc",
-  "sec": 18.2
+  "sec": 18.1
  },
  {
   "key": "realestate/gift",
-  "fail": [],
+  "fail": [
+   "ba: 결과 불일치\n      기대 증여재산가액5억원증여재산공제(6억원)-6억원과세표준0만원산출세액0만원신고세액공제(3%)-0만원납부할증여세0만원*증여일속하는달말일로부터3개월이내신고시3%공제적용*10년내동일인증여액은합산과세됩니다(상증세법제47조)\n      실제 증여재산가액5억원증여재산공제(6억원)-5억원과세표준0만원산출세액0원신고세액공제(3%)-0원납부할증여세0원*증여일속하는달말일로부터3개월이내신고시3%공제적용*10년내동일인증여액은합산과세됩니다(상증세법제47조)"
+  ],
   "errors": [],
   "dialogs": [],
   "notes": [],
-  "step": "390 button\"닫기\"",
+  "step": "390 button\"1억원 공제\"",
   "ext": [
    "http://t1.kakaocdn.net/kas/static/ba.min.js",
    "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
@@ -2175,10 +2182,10 @@
    "이미지저장"
   ],
   "c_next": "/calc/realestate/inheritance/",
-  "bb_scroll": -0.0,
-  "clicks": 19,
+  "bb_scroll": 0,
+  "clicks": 24,
   "kind": "calc",
-  "sec": 19.9,
+  "sec": 31.2,
   "ext_hold": []
  },
  {
@@ -2214,7 +2221,7 @@
   "bb_scroll": -0.0,
   "clicks": 20,
   "kind": "calc",
-  "sec": 20.5,
+  "sec": 22.1,
   "ext_hold": []
  },
  {
@@ -2250,7 +2257,7 @@
   "bb_scroll": 0,
   "clicks": 22,
   "kind": "calc",
-  "sec": 20.9,
+  "sec": 20.7,
   "ext_hold": []
  },
  {
@@ -2286,7 +2293,7 @@
   "bb_scroll": -0.0,
   "clicks": 17,
   "kind": "calc",
-  "sec": 17.6,
+  "sec": 21.7,
   "ext_hold": []
  },
  {
@@ -2322,12 +2329,15 @@
   "bb_scroll": 0,
   "clicks": 29,
   "kind": "calc",
-  "sec": 45.9,
+  "sec": 44.9,
   "ext_hold": []
  },
  {
   "key": "realestate/loan",
-  "fail": [],
+  "fail": [
+   "ba: 결과 불일치\n      기대 총납입금액5억1,561만원총이자2억1,561만원월납입금143만2천원/월이금액으로차용증만들기폼다에서자동작성→\n      실제 총납입금액5억1,560만8,519원총이자2억1,560만8,519원월납입금143만2,246원/월이금액으로차용증만들기폼다에서자동작성→",
+   "bb: 결과 불일치\n      기대 첫달납입금483만3천원마지막달납입금83만9천원총이자14억4,200만원이금액으로차용증만들기폼다에서자동작성→\n      실제 첫달납입금483만3,333원마지막달납입금83만8,889원총이자14억4,200만원이금액으로차용증만들기폼다에서자동작성→"
+  ],
   "errors": [],
   "dialogs": [],
   "notes": [],
@@ -2358,7 +2368,7 @@
   "bb_scroll": -0.0,
   "clicks": 17,
   "kind": "calc",
-  "sec": 16.6,
+  "sec": 21.3,
   "ext_hold": []
  },
  {
@@ -2394,7 +2404,7 @@
   "bb_scroll": -0.0,
   "clicks": 19,
   "kind": "calc",
-  "sec": 17.3,
+  "sec": 18.9,
   "ext_hold": []
  },
  {
@@ -2430,7 +2440,7 @@
   "bb_scroll": 0,
   "clicks": 26,
   "kind": "calc",
-  "sec": 42.2,
+  "sec": 43.0,
   "ext_hold": []
  },
  {
@@ -2466,12 +2476,14 @@
   "bb_scroll": 0,
   "clicks": 19,
   "kind": "calc",
-  "sec": 20.9,
+  "sec": 21.5,
   "ext_hold": []
  },
  {
   "key": "realestate/registry",
-  "fail": [],
+  "fail": [
+   "ba: 결과 불일치\n      기대 거래금액5억원등기유형소유권이전(매매)등록면허세·지방교육세0원(취득세에포함)인지세(계약서1통,주택기준)15만원등기신청수수료(서면)18,000원등기단계비용(취득세·채권·법무사제외)168,000원*매매·증여·상속으로소유권을옮기는등기는등록면허세를따로내지않습니다.취득세·지방교육\n      실제 거래금액5억원등기유형소유권이전(매매)등록면허세·지방교육세0원(취득세에포함)인지세(계약서1통,주택기준)15만원등기신청수수료(서면)1만8,000원등기단계비용(취득세·채권·법무사제외)16만8,000원*매매·증여·상속으로소유권을옮기는등기는등록면허세를따로내지않습니다.취득세·지방"
+  ],
   "errors": [],
   "dialogs": [],
   "notes": [],
@@ -2502,7 +2514,7 @@
   "bb_scroll": -0.0,
   "clicks": 19,
   "kind": "calc",
-  "sec": 19.2,
+  "sec": 22.2,
   "ext_hold": []
  },
  {
@@ -2538,7 +2550,7 @@
   "bb_scroll": -0.0,
   "clicks": 14,
   "kind": "calc",
-  "sec": 20.2,
+  "sec": 18.2,
   "ext_hold": []
  },
  {
@@ -2574,7 +2586,7 @@
   "bb_scroll": -0.0,
   "clicks": 13,
   "kind": "calc",
-  "sec": 19.2,
+  "sec": 21.1,
   "ext_hold": []
  },
  {
@@ -2610,7 +2622,7 @@
   "bb_scroll": 0,
   "clicks": 12,
   "kind": "calc",
-  "sec": 17.2,
+  "sec": 17.6,
   "ext_hold": []
  },
  {
@@ -2646,7 +2658,7 @@
   "bb_scroll": 0,
   "clicks": 16,
   "kind": "calc",
-  "sec": 16.8,
+  "sec": 18.7,
   "ext_hold": []
  },
  {
@@ -2682,7 +2694,7 @@
   "bb_scroll": -0.0,
   "clicks": 12,
   "kind": "calc",
-  "sec": 19.3,
+  "sec": 20.4,
   "ext_hold": []
  },
  {
@@ -2718,7 +2730,44 @@
   "bb_scroll": -0.0,
   "clicks": 16,
   "kind": "calc",
-  "sec": 16.6,
+  "sec": 21.3,
+  "ext_hold": []
+ },
+ {
+  "key": "salary/earned-income-tax",
+  "fail": [],
+  "errors": [],
+  "dialogs": [],
+  "notes": [],
+  "step": "390 button\"전체 삭제\"",
+  "ext": [
+   "http://t1.kakaocdn.net/kas/static/ba.min.js",
+   "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
+   "https://t1.kakaocdn.net/kas/static/third-party/cookie/ct2.html",
+   "https://www.googletagmanager.com/gtag/js"
+  ],
+  "button": true,
+  "a": "hint",
+  "a_hint": "\"세전 월급\" 칸을 입력해 주세요.",
+  "ba_scroll": 0,
+  "dl": [
+   "근로소득세 계산기.png",
+   "근로소득세 계산기.png"
+  ],
+  "img_ok": true,
+  "c_buttons": [
+   "결과 복사",
+   "저장·공유",
+   "저장",
+   "기록",
+   "결과공유",
+   "이미지저장"
+  ],
+  "c_next": "/calc/salary/take-home-pay/",
+  "bb_scroll": 0,
+  "clicks": 35,
+  "kind": "calc",
+  "sec": 28.4,
   "ext_hold": []
  },
  {
@@ -2754,7 +2803,7 @@
   "bb_scroll": -0.0,
   "clicks": 22,
   "kind": "calc",
-  "sec": 26.1,
+  "sec": 30.0,
   "ext_hold": []
  },
  {
@@ -2790,7 +2839,7 @@
   "bb_scroll": -0.0,
   "clicks": 13,
   "kind": "calc",
-  "sec": 19.3,
+  "sec": 21.2,
   "ext_hold": []
  },
  {
@@ -2826,7 +2875,7 @@
   "bb_scroll": -0.0,
   "clicks": 13,
   "kind": "calc",
-  "sec": 19.6,
+  "sec": 21.1,
   "ext_hold": []
  },
  {
@@ -2862,7 +2911,7 @@
   "bb_scroll": 0,
   "clicks": 16,
   "kind": "calc",
-  "sec": 17.3,
+  "sec": 19.2,
   "ext_hold": []
  },
  {
@@ -2898,15 +2947,12 @@
   "bb_scroll": 0,
   "clicks": 13,
   "kind": "calc",
-  "sec": 19.4,
+  "sec": 18.0,
   "ext_hold": []
  },
  {
   "key": "salary/severance",
-  "fail": [
-   "ba: 결과 불일치\n      기대 예상퇴직금(세전)2,195만9,817원재직기간5년12개월1일(2,186일)재직일수2,186일1일평균임금122,222원30일분평균임금366만6,667원퇴직금(세전)2,195만9,817원※법정퇴직금=1일평균임금×30×(재직일수/365).1일평균임금=(퇴직전3개월급여+연간상\n      실제 예상퇴직금(세전)2,195만9,817원재직기간5년11개월23일(2,186일)재직일수2,186일1일평균임금122,222원1일통상임금209원30일분적용임금366만6,667원(평균임금)퇴직금(세전)2,195만9,817원※법정퇴직금=1일평균임금×30×(재직일수/365).1일평",
-   "bb: 결과 불일치\n      기대 예상퇴직금(세전)8,594만9,375원재직기간11년11개월28일(4,373일)재직일수4,373일1일평균임금239,130원30일분평균임금717만3,913원퇴직금(세전)8,594만9,375원※법정퇴직금=1일평균임금×30×(재직일수/365).1일평균임금=(퇴직전3개월급여+연\n      실제 예상퇴직금(세전)8,594만9,375원재직기간11년11개월21일(4,373일)재직일수4,373일1일평균임금239,130원1일통상임금418원30일분적용임금717만3,913원(평균임금)퇴직금(세전)8,594만9,375원※법정퇴직금=1일평균임금×30×(재직일수/365).1일"
-  ],
+  "fail": [],
   "errors": [],
   "dialogs": [],
   "notes": [],
@@ -2937,7 +2983,7 @@
   "bb_scroll": 0,
   "clicks": 14,
   "kind": "calc",
-  "sec": 19.6,
+  "sec": 20.4,
   "ext_hold": []
  },
  {
@@ -2973,7 +3019,7 @@
   "bb_scroll": -0.0,
   "clicks": 22,
   "kind": "calc",
-  "sec": 20.7,
+  "sec": 21.9,
   "ext_hold": []
  },
  {
@@ -3045,14 +3091,12 @@
   "bb_scroll": 0,
   "clicks": 18,
   "kind": "calc",
-  "sec": 20.0,
+  "sec": 22.1,
   "ext_hold": []
  },
  {
   "key": "tax/copay-ceiling",
-  "fail": [
-   "ba: 결과 불일치\n      기대 예상환급금1,800,000원상한액초과분을환급받을수있습니다(참고용추정치)환급금산출내역적용소득분위2025년·6~7분위본인부담상한액3,200,000원연간본인부담의료비5,000,000원예상환급금(초과분)1,800,000원⚠이결과는2026년기준참고용추정치입니다.급여본인부담금만대\n      실제 예상환급금1,740,000원상한액초과분을환급받을수있습니다(참고용추정치)환급금산출내역적용소득분위2026년·6~7분위본인부담상한액3,260,000원연간본인부담의료비5,000,000원예상환급금(초과분)1,740,000원⚠이결과는2026년기준참고용추정치입니다.급여본인부담금만대"
-  ],
+  "fail": [],
   "errors": [],
   "dialogs": [],
   "notes": [],
@@ -3083,7 +3127,7 @@
   "bb_scroll": 0,
   "clicks": 16,
   "kind": "calc",
-  "sec": 17.8,
+  "sec": 20.7,
   "ext_hold": []
  },
  {
@@ -3119,7 +3163,7 @@
   "bb_scroll": -0.0,
   "clicks": 13,
   "kind": "calc",
-  "sec": 20.1,
+  "sec": 21.9,
   "ext_hold": []
  },
  {
@@ -3155,7 +3199,7 @@
   "bb_scroll": -0.0,
   "clicks": 19,
   "kind": "calc",
-  "sec": 17.9,
+  "sec": 19.7,
   "ext_hold": []
  },
  {
@@ -3227,7 +3271,7 @@
   "bb_scroll": -0.0,
   "clicks": 11,
   "kind": "calc",
-  "sec": 16.5,
+  "sec": 19.0,
   "ext_hold": []
  },
  {
@@ -3263,7 +3307,7 @@
   "bb_scroll": 0,
   "clicks": 14,
   "kind": "calc",
-  "sec": 21.2,
+  "sec": 17.9,
   "ext_hold": []
  },
  {
@@ -3299,7 +3343,7 @@
   "bb_scroll": -0.0,
   "clicks": 12,
   "kind": "calc",
-  "sec": 17.3,
+  "sec": 19.2,
   "ext_hold": []
  },
  {
@@ -3332,10 +3376,10 @@
    "이미지저장"
   ],
   "c_next": "/calc/tax/income-tax/",
-  "bb_scroll": -0.0,
+  "bb_scroll": 0,
   "clicks": 31,
   "kind": "calc",
-  "sec": 48.3,
+  "sec": 54.1,
   "ext_hold": []
  },
  {
@@ -3371,7 +3415,7 @@
   "bb_scroll": -0.0,
   "clicks": 20,
   "kind": "calc",
-  "sec": 17.2,
+  "sec": 18.0,
   "ext_hold": []
  },
  {
@@ -3407,7 +3451,7 @@
   "bb_scroll": -0.0,
   "clicks": 13,
   "kind": "calc",
-  "sec": 20.8,
+  "sec": 23.3,
   "ext_hold": []
  },
  {
@@ -3440,7 +3484,7 @@
   "c_next": "/calc/tools/gpa/",
   "clicks": 20,
   "kind": "calc",
-  "sec": 15.7,
+  "sec": 20.3,
   "ext_hold": []
  },
  {
@@ -3476,7 +3520,7 @@
   "bb_scroll": -0.0,
   "clicks": 16,
   "kind": "calc",
-  "sec": 19.6,
+  "sec": 22.8,
   "ext_hold": []
  },
  {
@@ -3512,7 +3556,7 @@
   "bb_scroll": -0.0,
   "clicks": 21,
   "kind": "calc",
-  "sec": 22.0,
+  "sec": 20.7,
   "ext_hold": []
  },
  {
@@ -3548,7 +3592,7 @@
   "bb_scroll": 0,
   "clicks": 23,
   "kind": "calc",
-  "sec": 25.2,
+  "sec": 29.1,
   "ext_hold": []
  },
  {
@@ -3584,7 +3628,7 @@
   "bb_scroll": 0,
   "clicks": 28,
   "kind": "calc",
-  "sec": 18.9,
+  "sec": 22.7,
   "ext_hold": []
  },
  {
@@ -3620,7 +3664,7 @@
   "bb_scroll": -0.0,
   "clicks": 18,
   "kind": "calc",
-  "sec": 19.6,
+  "sec": 22.0,
   "ext_hold": []
  },
  {
@@ -3656,7 +3700,7 @@
   "bb_scroll": 0,
   "clicks": 19,
   "kind": "calc",
-  "sec": 17.2,
+  "sec": 20.6,
   "ext_hold": []
  },
  {
@@ -3674,7 +3718,7 @@
   ],
   "clicks": 7,
   "kind": "page",
-  "sec": 9.7,
+  "sec": 13.1,
   "ext_hold": []
  },
  {
@@ -3689,7 +3733,7 @@
   ],
   "clicks": 5,
   "kind": "page",
-  "sec": 3.3,
+  "sec": 4.4,
   "ext_hold": []
  },
  {
@@ -3704,7 +3748,7 @@
   ],
   "clicks": 5,
   "kind": "page",
-  "sec": 3.4,
+  "sec": 4.3,
   "ext_hold": []
  },
  {
@@ -3713,39 +3757,39 @@
   "errors": [],
   "dialogs": [],
   "notes": [
-   "390 button\"부동산\" → http://127.0.0.1:37645/blog/?cat=%EB%B6%80%EB%8F%99%EC%82%B0",
-   "390 button\"이직/연봉\" → http://127.0.0.1:37645/blog/?cat=%EC%9D%B4%EC%A7%81%2F%EC%97%B0%EB%B4%89",
-   "390 button\"생활·도구\" → http://127.0.0.1:37645/blog/?cat=%EC%83%9D%ED%99%9C%C2%B7%EB%8F%84%EA%B5%AC",
-   "390 button\"프리랜서 세금\" → http://127.0.0.1:37645/blog/?cat=%ED%94%84%EB%A6%AC%EB%9E%9C%EC%84%9C%20%EC%84%B8%EA%B8%88",
-   "390 button\"연금·복지\" → http://127.0.0.1:37645/blog/?cat=%EC%97%B0%EA%B8%88%C2%B7%EB%B3%B5%EC%A7%80",
-   "390 button\"금융·이자\" → http://127.0.0.1:37645/blog/?cat=%EA%B8%88%EC%9C%B5%C2%B7%EC%9D%B4%EC%9E%90",
-   "390 button\"날짜·D-day\" → http://127.0.0.1:37645/blog/?cat=%EB%82%A0%EC%A7%9C%C2%B7D-day",
-   "390 button\"건강\" → http://127.0.0.1:37645/blog/?cat=%EA%B1%B4%EA%B0%95",
-   "390 button\"AI/테크\" → http://127.0.0.1:37645/blog/?cat=AI%2F%ED%85%8C%ED%81%AC",
-   "390 button\"반려동물\" → http://127.0.0.1:37645/blog/?cat=%EB%B0%98%EB%A0%A4%EB%8F%99%EB%AC%BC",
-   "390 button\"자동차\" → http://127.0.0.1:37645/blog/?cat=%EC%9E%90%EB%8F%99%EC%B0%A8",
-   "390 button\"출산·육아\" → http://127.0.0.1:37645/blog/?cat=%EC%B6%9C%EC%82%B0%C2%B7%EC%9C%A1%EC%95%84",
-   "1280 button\"부동산\" → http://127.0.0.1:37645/blog/?cat=%EB%B6%80%EB%8F%99%EC%82%B0",
-   "1280 button\"이직/연봉\" → http://127.0.0.1:37645/blog/?cat=%EC%9D%B4%EC%A7%81%2F%EC%97%B0%EB%B4%89",
-   "1280 button\"생활·도구\" → http://127.0.0.1:37645/blog/?cat=%EC%83%9D%ED%99%9C%C2%B7%EB%8F%84%EA%B5%AC",
-   "1280 button\"프리랜서 세금\" → http://127.0.0.1:37645/blog/?cat=%ED%94%84%EB%A6%AC%EB%9E%9C%EC%84%9C%20%EC%84%B8%EA%B8%88",
-   "1280 button\"연금·복지\" → http://127.0.0.1:37645/blog/?cat=%EC%97%B0%EA%B8%88%C2%B7%EB%B3%B5%EC%A7%80",
-   "1280 button\"금융·이자\" → http://127.0.0.1:37645/blog/?cat=%EA%B8%88%EC%9C%B5%C2%B7%EC%9D%B4%EC%9E%90",
-   "1280 button\"날짜·D-day\" → http://127.0.0.1:37645/blog/?cat=%EB%82%A0%EC%A7%9C%C2%B7D-day",
-   "1280 button\"건강\" → http://127.0.0.1:37645/blog/?cat=%EA%B1%B4%EA%B0%95",
-   "1280 button\"AI/테크\" → http://127.0.0.1:37645/blog/?cat=AI%2F%ED%85%8C%ED%81%AC",
-   "1280 button\"반려동물\" → http://127.0.0.1:37645/blog/?cat=%EB%B0%98%EB%A0%A4%EB%8F%99%EB%AC%BC",
-   "1280 button\"자동차\" → http://127.0.0.1:37645/blog/?cat=%EC%9E%90%EB%8F%99%EC%B0%A8",
-   "1280 button\"출산·육아\" → http://127.0.0.1:37645/blog/?cat=%EC%B6%9C%EC%82%B0%C2%B7%EC%9C%A1%EC%95%84"
+   "390 button\"부동산\" → http://127.0.0.1:47793/blog/?cat=%EB%B6%80%EB%8F%99%EC%82%B0",
+   "390 button\"이직/연봉\" → http://127.0.0.1:47793/blog/?cat=%EC%9D%B4%EC%A7%81%2F%EC%97%B0%EB%B4%89",
+   "390 button\"생활·도구\" → http://127.0.0.1:47793/blog/?cat=%EC%83%9D%ED%99%9C%C2%B7%EB%8F%84%EA%B5%AC",
+   "390 button\"프리랜서 세금\" → http://127.0.0.1:47793/blog/?cat=%ED%94%84%EB%A6%AC%EB%9E%9C%EC%84%9C%20%EC%84%B8%EA%B8%88",
+   "390 button\"연금·복지\" → http://127.0.0.1:47793/blog/?cat=%EC%97%B0%EA%B8%88%C2%B7%EB%B3%B5%EC%A7%80",
+   "390 button\"금융·이자\" → http://127.0.0.1:47793/blog/?cat=%EA%B8%88%EC%9C%B5%C2%B7%EC%9D%B4%EC%9E%90",
+   "390 button\"날짜·D-day\" → http://127.0.0.1:47793/blog/?cat=%EB%82%A0%EC%A7%9C%C2%B7D-day",
+   "390 button\"건강\" → http://127.0.0.1:47793/blog/?cat=%EA%B1%B4%EA%B0%95",
+   "390 button\"AI/테크\" → http://127.0.0.1:47793/blog/?cat=AI%2F%ED%85%8C%ED%81%AC",
+   "390 button\"반려동물\" → http://127.0.0.1:47793/blog/?cat=%EB%B0%98%EB%A0%A4%EB%8F%99%EB%AC%BC",
+   "390 button\"자동차\" → http://127.0.0.1:47793/blog/?cat=%EC%9E%90%EB%8F%99%EC%B0%A8",
+   "390 button\"출산·육아\" → http://127.0.0.1:47793/blog/?cat=%EC%B6%9C%EC%82%B0%C2%B7%EC%9C%A1%EC%95%84",
+   "1280 button\"부동산\" → http://127.0.0.1:47793/blog/?cat=%EB%B6%80%EB%8F%99%EC%82%B0",
+   "1280 button\"이직/연봉\" → http://127.0.0.1:47793/blog/?cat=%EC%9D%B4%EC%A7%81%2F%EC%97%B0%EB%B4%89",
+   "1280 button\"생활·도구\" → http://127.0.0.1:47793/blog/?cat=%EC%83%9D%ED%99%9C%C2%B7%EB%8F%84%EA%B5%AC",
+   "1280 button\"프리랜서 세금\" → http://127.0.0.1:47793/blog/?cat=%ED%94%84%EB%A6%AC%EB%9E%9C%EC%84%9C%20%EC%84%B8%EA%B8%88",
+   "1280 button\"연금·복지\" → http://127.0.0.1:47793/blog/?cat=%EC%97%B0%EA%B8%88%C2%B7%EB%B3%B5%EC%A7%80",
+   "1280 button\"금융·이자\" → http://127.0.0.1:47793/blog/?cat=%EA%B8%88%EC%9C%B5%C2%B7%EC%9D%B4%EC%9E%90",
+   "1280 button\"날짜·D-day\" → http://127.0.0.1:47793/blog/?cat=%EB%82%A0%EC%A7%9C%C2%B7D-day",
+   "1280 button\"건강\" → http://127.0.0.1:47793/blog/?cat=%EA%B1%B4%EA%B0%95",
+   "1280 button\"AI/테크\" → http://127.0.0.1:47793/blog/?cat=AI%2F%ED%85%8C%ED%81%AC",
+   "1280 button\"반려동물\" → http://127.0.0.1:47793/blog/?cat=%EB%B0%98%EB%A0%A4%EB%8F%99%EB%AC%BC",
+   "1280 button\"자동차\" → http://127.0.0.1:47793/blog/?cat=%EC%9E%90%EB%8F%99%EC%B0%A8",
+   "1280 button\"출산·육아\" → http://127.0.0.1:47793/blog/?cat=%EC%B6%9C%EC%82%B0%C2%B7%EC%9C%A1%EC%95%84"
   ],
-  "step": "1280 button\"+174개의 글 더 보기\"",
+  "step": "1280 button\"+178개의 글 더 보기\"",
   "ext": [
    "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
    "https://www.googletagmanager.com/gtag/js"
   ],
   "clicks": 32,
   "kind": "page",
-  "sec": 27.7,
+  "sec": 29.3,
   "ext_hold": []
  },
  {
@@ -3763,7 +3807,7 @@
   ],
   "clicks": 37,
   "kind": "page",
-  "sec": 15.9,
+  "sec": 13.4,
   "ext_hold": []
  },
  {
@@ -3780,7 +3824,7 @@
   ],
   "clicks": 37,
   "kind": "page",
-  "sec": 13.0,
+  "sec": 17.0,
   "ext_hold": []
  },
  {
@@ -3797,7 +3841,7 @@
   ],
   "clicks": 37,
   "kind": "page",
-  "sec": 13.0,
+  "sec": 13.3,
   "ext_hold": []
  },
  {
@@ -3814,7 +3858,7 @@
   ],
   "clicks": 27,
   "kind": "page",
-  "sec": 14.8,
+  "sec": 15.0,
   "ext_hold": []
  },
  {
@@ -3832,7 +3876,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 12.5,
+  "sec": 14.2,
   "ext_hold": []
  },
  {
@@ -3850,7 +3894,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 12.9,
+  "sec": 16.0,
   "ext_hold": []
  },
  {
@@ -3868,7 +3912,7 @@
   ],
   "clicks": 37,
   "kind": "page",
-  "sec": 16.0,
+  "sec": 13.4,
   "ext_hold": []
  },
  {
@@ -3886,7 +3930,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 15.2,
+  "sec": 12.5,
   "ext_hold": []
  },
  {
@@ -3904,7 +3948,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 12.5,
+  "sec": 12.6,
   "ext_hold": []
  },
  {
@@ -3922,7 +3966,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 12.3,
+  "sec": 15.6,
   "ext_hold": []
  },
  {
@@ -3940,7 +3984,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 12.6,
+  "sec": 12.7,
   "ext_hold": []
  },
  {
@@ -3958,7 +4002,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 12.5,
+  "sec": 15.6,
   "ext_hold": []
  },
  {
@@ -3976,7 +4020,7 @@
   ],
   "clicks": 39,
   "kind": "page",
-  "sec": 13.1,
+  "sec": 16.1,
   "ext_hold": []
  },
  {
@@ -3994,7 +4038,7 @@
   ],
   "clicks": 39,
   "kind": "page",
-  "sec": 13.3,
+  "sec": 17.3,
   "ext_hold": []
  },
  {
@@ -4012,7 +4056,7 @@
   ],
   "clicks": 45,
   "kind": "page",
-  "sec": 16.9,
+  "sec": 14.1,
   "ext_hold": []
  },
  {
@@ -4030,7 +4074,7 @@
   ],
   "clicks": 41,
   "kind": "page",
-  "sec": 16.3,
+  "sec": 17.1,
   "ext_hold": []
  },
  {
@@ -4048,7 +4092,7 @@
   ],
   "clicks": 25,
   "kind": "page",
-  "sec": 14.5,
+  "sec": 11.8,
   "ext_hold": []
  },
  {
@@ -4066,7 +4110,7 @@
   ],
   "clicks": 27,
   "kind": "page",
-  "sec": 11.9,
+  "sec": 12.3,
   "ext_hold": []
  },
  {
@@ -4084,7 +4128,7 @@
   ],
   "clicks": 45,
   "kind": "page",
-  "sec": 16.8,
+  "sec": 14.1,
   "ext_hold": []
  },
  {
@@ -4102,7 +4146,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 12.5,
+  "sec": 15.4,
   "ext_hold": []
  },
  {
@@ -4120,7 +4164,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 12.5,
+  "sec": 13.1,
   "ext_hold": []
  },
  {
@@ -4138,7 +4182,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 12.3,
+  "sec": 13.0,
   "ext_hold": []
  },
  {
@@ -4156,7 +4200,7 @@
   ],
   "clicks": 29,
   "kind": "page",
-  "sec": 15.0,
+  "sec": 15.8,
   "ext_hold": []
  },
  {
@@ -4174,7 +4218,7 @@
   ],
   "clicks": 29,
   "kind": "page",
-  "sec": 12.1,
+  "sec": 12.0,
   "ext_hold": []
  },
  {
@@ -4192,7 +4236,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 12.3,
+  "sec": 13.4,
   "ext_hold": []
  },
  {
@@ -4210,7 +4254,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 15.2,
+  "sec": 12.2,
   "ext_hold": []
  },
  {
@@ -4228,7 +4272,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 12.6,
+  "sec": 16.7,
   "ext_hold": []
  },
  {
@@ -4264,7 +4308,7 @@
   ],
   "clicks": 27,
   "kind": "page",
-  "sec": 14.9,
+  "sec": 14.7,
   "ext_hold": []
  },
  {
@@ -4282,7 +4326,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 15.4,
+  "sec": 13.1,
   "ext_hold": []
  },
  {
@@ -4300,7 +4344,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 12.8,
+  "sec": 15.6,
   "ext_hold": []
  },
  {
@@ -4318,7 +4362,7 @@
   ],
   "clicks": 41,
   "kind": "page",
-  "sec": 16.3,
+  "sec": 13.3,
   "ext_hold": []
  },
  {
@@ -4335,7 +4379,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 15.5,
+  "sec": 12.3,
   "ext_hold": []
  },
  {
@@ -4353,7 +4397,7 @@
   ],
   "clicks": 39,
   "kind": "page",
-  "sec": 13.2,
+  "sec": 13.1,
   "ext_hold": []
  },
  {
@@ -4371,7 +4415,7 @@
   ],
   "clicks": 37,
   "kind": "page",
-  "sec": 12.8,
+  "sec": 16.9,
   "ext_hold": []
  },
  {
@@ -4389,7 +4433,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 12.8,
+  "sec": 12.5,
   "ext_hold": []
  },
  {
@@ -4407,7 +4451,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 12.5,
+  "sec": 15.2,
   "ext_hold": []
  },
  {
@@ -4425,7 +4469,7 @@
   ],
   "clicks": 41,
   "kind": "page",
-  "sec": 13.4,
+  "sec": 16.2,
   "ext_hold": []
  },
  {
@@ -4442,7 +4486,7 @@
   ],
   "clicks": 43,
   "kind": "page",
-  "sec": 13.5,
+  "sec": 16.3,
   "ext_hold": []
  },
  {
@@ -4460,7 +4504,7 @@
   ],
   "clicks": 39,
   "kind": "page",
-  "sec": 15.9,
+  "sec": 13.0,
   "ext_hold": []
  },
  {
@@ -4478,7 +4522,7 @@
   ],
   "clicks": 43,
   "kind": "page",
-  "sec": 16.8,
+  "sec": 13.7,
   "ext_hold": []
  },
  {
@@ -4496,7 +4540,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 15.5,
+  "sec": 12.6,
   "ext_hold": []
  },
  {
@@ -4514,7 +4558,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 12.3,
+  "sec": 12.1,
   "ext_hold": []
  },
  {
@@ -4532,7 +4576,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 15.8,
+  "sec": 12.8,
   "ext_hold": []
  },
  {
@@ -4549,7 +4593,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 12.1,
+  "sec": 14.8,
   "ext_hold": []
  },
  {
@@ -4567,7 +4611,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 13.5,
+  "sec": 15.5,
   "ext_hold": []
  },
  {
@@ -4603,7 +4647,7 @@
   ],
   "clicks": 37,
   "kind": "page",
-  "sec": 15.9,
+  "sec": 15.5,
   "ext_hold": []
  },
  {
@@ -4621,7 +4665,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 12.7,
+  "sec": 12.5,
   "ext_hold": []
  },
  {
@@ -4639,7 +4683,7 @@
   ],
   "clicks": 25,
   "kind": "page",
-  "sec": 11.6,
+  "sec": 11.7,
   "ext_hold": []
  },
  {
@@ -4657,7 +4701,7 @@
   ],
   "clicks": 43,
   "kind": "page",
-  "sec": 16.4,
+  "sec": 13.5,
   "ext_hold": []
  },
  {
@@ -4675,7 +4719,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 12.3,
+  "sec": 15.1,
   "ext_hold": []
  },
  {
@@ -4693,7 +4737,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 12.7,
+  "sec": 12.8,
   "ext_hold": []
  },
  {
@@ -4711,7 +4755,7 @@
   ],
   "clicks": 29,
   "kind": "page",
-  "sec": 15.0,
+  "sec": 14.9,
   "ext_hold": []
  },
  {
@@ -4729,7 +4773,7 @@
   ],
   "clicks": 29,
   "kind": "page",
-  "sec": 15.2,
+  "sec": 12.1,
   "ext_hold": []
  },
  {
@@ -4747,7 +4791,7 @@
   ],
   "clicks": 39,
   "kind": "page",
-  "sec": 13.1,
+  "sec": 15.8,
   "ext_hold": []
  },
  {
@@ -4765,7 +4809,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 15.3,
+  "sec": 12.3,
   "ext_hold": []
  },
  {
@@ -4783,7 +4827,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 15.3,
+  "sec": 12.3,
   "ext_hold": []
  },
  {
@@ -4801,7 +4845,7 @@
   ],
   "clicks": 49,
   "kind": "page",
-  "sec": 14.1,
+  "sec": 14.2,
   "ext_hold": []
  },
  {
@@ -4819,7 +4863,7 @@
   ],
   "clicks": 37,
   "kind": "page",
-  "sec": 12.9,
+  "sec": 15.7,
   "ext_hold": []
  },
  {
@@ -4836,7 +4880,7 @@
   ],
   "clicks": 27,
   "kind": "page",
-  "sec": 11.8,
+  "sec": 11.7,
   "ext_hold": []
  },
  {
@@ -4854,7 +4898,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 12.4,
+  "sec": 12.2,
   "ext_hold": []
  },
  {
@@ -4872,7 +4916,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 12.3,
+  "sec": 15.2,
   "ext_hold": []
  },
  {
@@ -4890,7 +4934,7 @@
   ],
   "clicks": 39,
   "kind": "page",
-  "sec": 13.1,
+  "sec": 13.9,
   "ext_hold": []
  },
  {
@@ -4908,7 +4952,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 15.4,
+  "sec": 12.4,
   "ext_hold": []
  },
  {
@@ -4926,7 +4970,7 @@
   ],
   "clicks": 37,
   "kind": "page",
-  "sec": 16.0,
+  "sec": 13.2,
   "ext_hold": []
  },
  {
@@ -4944,7 +4988,7 @@
   ],
   "clicks": 39,
   "kind": "page",
-  "sec": 13.1,
+  "sec": 16.0,
   "ext_hold": []
  },
  {
@@ -4962,7 +5006,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 13.2,
+  "sec": 12.3,
   "ext_hold": []
  },
  {
@@ -4980,7 +5024,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 15.4,
+  "sec": 12.4,
   "ext_hold": []
  },
  {
@@ -4998,7 +5042,7 @@
   ],
   "clicks": 27,
   "kind": "page",
-  "sec": 11.7,
+  "sec": 11.9,
   "ext_hold": []
  },
  {
@@ -5016,7 +5060,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 12.7,
+  "sec": 13.4,
   "ext_hold": []
  },
  {
@@ -5034,7 +5078,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 15.1,
+  "sec": 12.4,
   "ext_hold": []
  },
  {
@@ -5052,7 +5096,7 @@
   ],
   "clicks": 37,
   "kind": "page",
-  "sec": 15.8,
+  "sec": 13.6,
   "ext_hold": []
  },
  {
@@ -5070,7 +5114,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 12.2,
+  "sec": 12.3,
   "ext_hold": []
  },
  {
@@ -5088,7 +5132,7 @@
   ],
   "clicks": 41,
   "kind": "page",
-  "sec": 13.2,
+  "sec": 16.1,
   "ext_hold": []
  },
  {
@@ -5106,7 +5150,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 15.5,
+  "sec": 12.6,
   "ext_hold": []
  },
  {
@@ -5124,7 +5168,7 @@
   ],
   "clicks": 37,
   "kind": "page",
-  "sec": 13.0,
+  "sec": 13.5,
   "ext_hold": []
  },
  {
@@ -5160,7 +5204,7 @@
   ],
   "clicks": 29,
   "kind": "page",
-  "sec": 15.2,
+  "sec": 12.6,
   "ext_hold": []
  },
  {
@@ -5178,7 +5222,7 @@
   ],
   "clicks": 39,
   "kind": "page",
-  "sec": 16.1,
+  "sec": 13.3,
   "ext_hold": []
  },
  {
@@ -5196,7 +5240,7 @@
   ],
   "clicks": 23,
   "kind": "page",
-  "sec": 11.5,
+  "sec": 11.4,
   "ext_hold": []
  },
  {
@@ -5214,7 +5258,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 15.8,
+  "sec": 12.6,
   "ext_hold": []
  },
  {
@@ -5232,7 +5276,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 15.5,
+  "sec": 12.7,
   "ext_hold": []
  },
  {
@@ -5268,7 +5312,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 12.8,
+  "sec": 13.5,
   "ext_hold": []
  },
  {
@@ -5340,7 +5384,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 12.5,
+  "sec": 12.4,
   "ext_hold": []
  },
  {
@@ -5357,7 +5401,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 15.4,
+  "sec": 12.3,
   "ext_hold": []
  },
  {
@@ -5375,7 +5419,7 @@
   ],
   "clicks": 39,
   "kind": "page",
-  "sec": 16.0,
+  "sec": 13.0,
   "ext_hold": []
  },
  {
@@ -5411,7 +5455,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 12.7,
+  "sec": 12.8,
   "ext_hold": []
  },
  {
@@ -5429,7 +5473,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 15.4,
+  "sec": 12.5,
   "ext_hold": []
  },
  {
@@ -5447,7 +5491,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 12.5,
+  "sec": 12.6,
   "ext_hold": []
  },
  {
@@ -5465,7 +5509,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 12.5,
+  "sec": 12.4,
   "ext_hold": []
  },
  {
@@ -5483,7 +5527,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 15.7,
+  "sec": 12.8,
   "ext_hold": []
  },
  {
@@ -5501,7 +5545,25 @@
   ],
   "clicks": 39,
   "kind": "page",
-  "sec": 16.0,
+  "sec": 13.0,
+  "ext_hold": []
+ },
+ {
+  "key": "/blog/posts/job-change-year-end-tax-guide.html",
+  "fail": [],
+  "errors": [],
+  "dialogs": [],
+  "notes": [],
+  "step": "1280 summary\"Q. 이직한 해에 연말정산 계산기는 어떻게 넣어야 하나\"",
+  "ext": [
+   "http://t1.kakaocdn.net/kas/static/ba.min.js",
+   "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
+   "https://t1.kakaocdn.net/kas/static/third-party/cookie/ct2.html",
+   "https://www.googletagmanager.com/gtag/js"
+  ],
+  "clicks": 33,
+  "kind": "page",
+  "sec": 12.4,
   "ext_hold": []
  },
  {
@@ -5519,7 +5581,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 12.5,
+  "sec": 12.7,
   "ext_hold": []
  },
  {
@@ -5537,7 +5599,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 12.2,
+  "sec": 12.3,
   "ext_hold": []
  },
  {
@@ -5608,7 +5670,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 15.7,
+  "sec": 12.6,
   "ext_hold": []
  },
  {
@@ -5626,7 +5688,7 @@
   ],
   "clicks": 43,
   "kind": "page",
-  "sec": 16.5,
+  "sec": 13.6,
   "ext_hold": []
  },
  {
@@ -5644,7 +5706,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 15.7,
+  "sec": 12.6,
   "ext_hold": []
  },
  {
@@ -5662,7 +5724,7 @@
   ],
   "clicks": 45,
   "kind": "page",
-  "sec": 16.7,
+  "sec": 14.0,
   "ext_hold": []
  },
  {
@@ -5680,7 +5742,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 15.2,
+  "sec": 12.1,
   "ext_hold": []
  },
  {
@@ -5698,7 +5760,7 @@
   ],
   "clicks": 29,
   "kind": "page",
-  "sec": 12.2,
+  "sec": 12.1,
   "ext_hold": []
  },
  {
@@ -5716,7 +5778,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 12.2,
+  "sec": 12.3,
   "ext_hold": []
  },
  {
@@ -5734,7 +5796,7 @@
   ],
   "clicks": 63,
   "kind": "page",
-  "sec": 15.6,
+  "sec": 15.7,
   "ext_hold": []
  },
  {
@@ -5770,7 +5832,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 12.6,
+  "sec": 12.5,
   "ext_hold": []
  },
  {
@@ -5788,7 +5850,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 12.6,
+  "sec": 12.7,
   "ext_hold": []
  },
  {
@@ -5806,7 +5868,7 @@
   ],
   "clicks": 37,
   "kind": "page",
-  "sec": 12.8,
+  "sec": 12.9,
   "ext_hold": []
  },
  {
@@ -5824,7 +5886,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 15.6,
+  "sec": 12.7,
   "ext_hold": []
  },
  {
@@ -5842,7 +5904,7 @@
   ],
   "clicks": 41,
   "kind": "page",
-  "sec": 16.3,
+  "sec": 13.4,
   "ext_hold": []
  },
  {
@@ -5860,7 +5922,7 @@
   ],
   "clicks": 29,
   "kind": "page",
-  "sec": 12.4,
+  "sec": 12.3,
   "ext_hold": []
  },
  {
@@ -5878,7 +5940,7 @@
   ],
   "clicks": 29,
   "kind": "page",
-  "sec": 15.0,
+  "sec": 12.1,
   "ext_hold": []
  },
  {
@@ -5896,7 +5958,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 15.1,
+  "sec": 12.2,
   "ext_hold": []
  },
  {
@@ -5932,7 +5994,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 12.3,
+  "sec": 12.6,
   "ext_hold": []
  },
  {
@@ -5950,7 +6012,7 @@
   ],
   "clicks": 43,
   "kind": "page",
-  "sec": 16.6,
+  "sec": 13.5,
   "ext_hold": []
  },
  {
@@ -5968,7 +6030,7 @@
   ],
   "clicks": 41,
   "kind": "page",
-  "sec": 13.2,
+  "sec": 13.3,
   "ext_hold": []
  },
  {
@@ -5986,7 +6048,7 @@
   ],
   "clicks": 29,
   "kind": "page",
-  "sec": 12.1,
+  "sec": 12.3,
   "ext_hold": []
  },
  {
@@ -6004,7 +6066,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 15.6,
+  "sec": 12.7,
   "ext_hold": []
  },
  {
@@ -6058,7 +6120,7 @@
   ],
   "clicks": 37,
   "kind": "page",
-  "sec": 12.8,
+  "sec": 12.9,
   "ext_hold": []
  },
  {
@@ -6076,7 +6138,7 @@
   ],
   "clicks": 29,
   "kind": "page",
-  "sec": 15.0,
+  "sec": 12.3,
   "ext_hold": []
  },
  {
@@ -6094,7 +6156,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 12.4,
+  "sec": 12.7,
   "ext_hold": []
  },
  {
@@ -6112,7 +6174,7 @@
   ],
   "clicks": 37,
   "kind": "page",
-  "sec": 15.9,
+  "sec": 12.9,
   "ext_hold": []
  },
  {
@@ -6130,7 +6192,7 @@
   ],
   "clicks": 29,
   "kind": "page",
-  "sec": 15.0,
+  "sec": 12.0,
   "ext_hold": []
  },
  {
@@ -6148,7 +6210,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 15.2,
+  "sec": 12.3,
   "ext_hold": []
  },
  {
@@ -6184,7 +6246,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 12.4,
+  "sec": 12.6,
   "ext_hold": []
  },
  {
@@ -6202,7 +6264,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 12.6,
+  "sec": 12.8,
   "ext_hold": []
  },
  {
@@ -6220,7 +6282,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 12.5,
+  "sec": 12.8,
   "ext_hold": []
  },
  {
@@ -6238,7 +6300,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 12.7,
+  "sec": 12.9,
   "ext_hold": []
  },
  {
@@ -6256,7 +6318,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 12.8,
+  "sec": 12.9,
   "ext_hold": []
  },
  {
@@ -6274,7 +6336,7 @@
   ],
   "clicks": 37,
   "kind": "page",
-  "sec": 15.6,
+  "sec": 12.9,
   "ext_hold": []
  },
  {
@@ -6292,7 +6354,7 @@
   ],
   "clicks": 39,
   "kind": "page",
-  "sec": 16.1,
+  "sec": 13.3,
   "ext_hold": []
  },
  {
@@ -6309,7 +6371,7 @@
   ],
   "clicks": 29,
   "kind": "page",
-  "sec": 11.9,
+  "sec": 12.1,
   "ext_hold": []
  },
  {
@@ -6327,7 +6389,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 15.2,
+  "sec": 12.4,
   "ext_hold": []
  },
  {
@@ -6345,7 +6407,7 @@
   ],
   "clicks": 39,
   "kind": "page",
-  "sec": 16.1,
+  "sec": 13.1,
   "ext_hold": []
  },
  {
@@ -6363,7 +6425,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 12.1,
+  "sec": 12.4,
   "ext_hold": []
  },
  {
@@ -6381,7 +6443,7 @@
   ],
   "clicks": 29,
   "kind": "page",
-  "sec": 12.1,
+  "sec": 12.2,
   "ext_hold": []
  },
  {
@@ -6399,7 +6461,7 @@
   ],
   "clicks": 29,
   "kind": "page",
-  "sec": 15.0,
+  "sec": 12.2,
   "ext_hold": []
  },
  {
@@ -6416,7 +6478,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 12.4,
+  "sec": 12.3,
   "ext_hold": []
  },
  {
@@ -6434,7 +6496,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 12.5,
+  "sec": 12.4,
   "ext_hold": []
  },
  {
@@ -6452,7 +6514,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 12.4,
+  "sec": 12.5,
   "ext_hold": []
  },
  {
@@ -6488,7 +6550,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 12.6,
+  "sec": 12.8,
   "ext_hold": []
  },
  {
@@ -6506,7 +6568,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 12.6,
+  "sec": 12.4,
   "ext_hold": []
  },
  {
@@ -6524,7 +6586,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 15.5,
+  "sec": 12.6,
   "ext_hold": []
  },
  {
@@ -6542,7 +6604,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 15.7,
+  "sec": 12.7,
   "ext_hold": []
  },
  {
@@ -6560,7 +6622,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 15.3,
+  "sec": 12.4,
   "ext_hold": []
  },
  {
@@ -6578,7 +6640,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 12.8,
+  "sec": 12.6,
   "ext_hold": []
  },
  {
@@ -6596,7 +6658,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 15.2,
+  "sec": 12.6,
   "ext_hold": []
  },
  {
@@ -6632,7 +6694,7 @@
   ],
   "clicks": 41,
   "kind": "page",
-  "sec": 13.2,
+  "sec": 13.3,
   "ext_hold": []
  },
  {
@@ -6668,7 +6730,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 16.1,
+  "sec": 13.0,
   "ext_hold": []
  },
  {
@@ -6704,7 +6766,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 13.0,
+  "sec": 12.8,
   "ext_hold": []
  },
  {
@@ -6722,7 +6784,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 15.6,
+  "sec": 12.4,
   "ext_hold": []
  },
  {
@@ -6740,7 +6802,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 12.8,
+  "sec": 12.9,
   "ext_hold": []
  },
  {
@@ -6776,7 +6838,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 15.2,
+  "sec": 12.3,
   "ext_hold": []
  },
  {
@@ -6794,7 +6856,7 @@
   ],
   "clicks": 47,
   "kind": "page",
-  "sec": 17.2,
+  "sec": 14.2,
   "ext_hold": []
  },
  {
@@ -6829,7 +6891,7 @@
   ],
   "clicks": 43,
   "kind": "page",
-  "sec": 16.7,
+  "sec": 13.7,
   "ext_hold": []
  },
  {
@@ -6847,7 +6909,7 @@
   ],
   "clicks": 45,
   "kind": "page",
-  "sec": 16.6,
+  "sec": 13.9,
   "ext_hold": []
  },
  {
@@ -6864,7 +6926,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 12.5,
+  "sec": 12.4,
   "ext_hold": []
  },
  {
@@ -6882,7 +6944,7 @@
   ],
   "clicks": 37,
   "kind": "page",
-  "sec": 12.9,
+  "sec": 12.8,
   "ext_hold": []
  },
  {
@@ -6900,7 +6962,7 @@
   ],
   "clicks": 37,
   "kind": "page",
-  "sec": 13.2,
+  "sec": 13.1,
   "ext_hold": []
  },
  {
@@ -6935,7 +6997,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 12.6,
+  "sec": 12.7,
   "ext_hold": []
  },
  {
@@ -6953,7 +7015,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 12.4,
+  "sec": 12.5,
   "ext_hold": []
  },
  {
@@ -6971,7 +7033,7 @@
   ],
   "clicks": 39,
   "kind": "page",
-  "sec": 16.0,
+  "sec": 13.1,
   "ext_hold": []
  },
  {
@@ -6989,7 +7051,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 15.2,
+  "sec": 12.4,
   "ext_hold": []
  },
  {
@@ -7007,7 +7069,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 15.5,
+  "sec": 12.9,
   "ext_hold": []
  },
  {
@@ -7043,7 +7105,7 @@
   ],
   "clicks": 29,
   "kind": "page",
-  "sec": 15.0,
+  "sec": 12.1,
   "ext_hold": []
  },
  {
@@ -7061,7 +7123,7 @@
   ],
   "clicks": 29,
   "kind": "page",
-  "sec": 12.3,
+  "sec": 12.4,
   "ext_hold": []
  },
  {
@@ -7079,7 +7141,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 12.5,
+  "sec": 12.7,
   "ext_hold": []
  },
  {
@@ -7097,7 +7159,7 @@
   ],
   "clicks": 39,
   "kind": "page",
-  "sec": 13.3,
+  "sec": 13.4,
   "ext_hold": []
  },
  {
@@ -7115,7 +7177,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 15.5,
+  "sec": 12.7,
   "ext_hold": []
  },
  {
@@ -7133,7 +7195,7 @@
   ],
   "clicks": 33,
   "kind": "page",
-  "sec": 12.7,
+  "sec": 12.6,
   "ext_hold": []
  },
  {
@@ -7151,7 +7213,7 @@
   ],
   "clicks": 41,
   "kind": "page",
-  "sec": 13.6,
+  "sec": 13.7,
   "ext_hold": []
  },
  {
@@ -7169,7 +7231,7 @@
   ],
   "clicks": 31,
   "kind": "page",
-  "sec": 15.4,
+  "sec": 12.4,
   "ext_hold": []
  },
  {
@@ -7205,7 +7267,7 @@
   ],
   "clicks": 41,
   "kind": "page",
-  "sec": 13.5,
+  "sec": 13.6,
   "ext_hold": []
  },
  {
@@ -7223,7 +7285,7 @@
   ],
   "clicks": 29,
   "kind": "page",
-  "sec": 12.3,
+  "sec": 12.4,
   "ext_hold": []
  },
  {
@@ -7240,7 +7302,7 @@
   ],
   "clicks": 39,
   "kind": "page",
-  "sec": 16.0,
+  "sec": 13.3,
   "ext_hold": []
  },
  {
@@ -7258,7 +7320,7 @@
   ],
   "clicks": 41,
   "kind": "page",
-  "sec": 13.7,
+  "sec": 13.6,
   "ext_hold": []
  },
  {
@@ -7276,7 +7338,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 15.8,
+  "sec": 12.8,
   "ext_hold": []
  },
  {
@@ -7294,7 +7356,43 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 15.6,
+  "sec": 12.7,
+  "ext_hold": []
+ },
+ {
+  "key": "/blog/posts/year-end-housing-subscription-deduction-guide.html",
+  "fail": [],
+  "errors": [],
+  "dialogs": [],
+  "notes": [],
+  "step": "1280 summary\"Q. 주택청약 소득공제를 받으면 표준세액공제는 못 받나\"",
+  "ext": [
+   "http://t1.kakaocdn.net/kas/static/ba.min.js",
+   "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
+   "https://t1.kakaocdn.net/kas/static/third-party/cookie/ct2.html",
+   "https://www.googletagmanager.com/gtag/js"
+  ],
+  "clicks": 33,
+  "kind": "page",
+  "sec": 12.4,
+  "ext_hold": []
+ },
+ {
+  "key": "/blog/posts/year-end-refund-timing-claim-guide.html",
+  "fail": [],
+  "errors": [],
+  "dialogs": [],
+  "notes": [],
+  "step": "1280 summary\"Q. 정정 후 환급액을 연말정산 계산기로 미리 볼 수 \"",
+  "ext": [
+   "http://t1.kakaocdn.net/kas/static/ba.min.js",
+   "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js",
+   "https://t1.kakaocdn.net/kas/static/third-party/cookie/ct2.html",
+   "https://www.googletagmanager.com/gtag/js"
+  ],
+  "clicks": 33,
+  "kind": "page",
+  "sec": 12.7,
   "ext_hold": []
  },
  {
@@ -7312,7 +7410,7 @@
   ],
   "clicks": 35,
   "kind": "page",
-  "sec": 16.0,
+  "sec": 12.8,
   "ext_hold": []
  },
  {
@@ -7348,7 +7446,7 @@
   ],
   "clicks": 39,
   "kind": "page",
-  "sec": 13.2,
+  "sec": 13.4,
   "ext_hold": []
  },
  {
@@ -7384,7 +7482,7 @@
   ],
   "clicks": 19,
   "kind": "page",
-  "sec": 14.0,
+  "sec": 14.7,
   "ext_hold": []
  },
  {
@@ -7400,7 +7498,7 @@
   ],
   "clicks": 19,
   "kind": "page",
-  "sec": 14.1,
+  "sec": 11.9,
   "ext_hold": []
  },
  {
@@ -7416,7 +7514,7 @@
   ],
   "clicks": 27,
   "kind": "page",
-  "sec": 15.0,
+  "sec": 16.2,
   "ext_hold": []
  },
  {
@@ -7434,7 +7532,7 @@
   ],
   "clicks": 19,
   "kind": "page",
-  "sec": 14.7,
+  "sec": 12.1,
   "ext_hold": []
  },
  {
@@ -7452,7 +7550,7 @@
   ],
   "clicks": 27,
   "kind": "page",
-  "sec": 11.8,
+  "sec": 13.7,
   "ext_hold": []
  },
  {
@@ -7470,7 +7568,7 @@
   ],
   "clicks": 21,
   "kind": "page",
-  "sec": 11.2,
+  "sec": 11.6,
   "ext_hold": []
  },
  {
@@ -7488,7 +7586,7 @@
   ],
   "clicks": 19,
   "kind": "page",
-  "sec": 11.1,
+  "sec": 12.3,
   "ext_hold": []
  },
  {
@@ -7506,7 +7604,7 @@
   ],
   "clicks": 21,
   "kind": "page",
-  "sec": 11.2,
+  "sec": 11.4,
   "ext_hold": []
  },
  {
@@ -7524,7 +7622,7 @@
   ],
   "clicks": 29,
   "kind": "page",
-  "sec": 12.2,
+  "sec": 13.6,
   "ext_hold": []
  },
  {
@@ -7542,7 +7640,7 @@
   ],
   "clicks": 29,
   "kind": "page",
-  "sec": 15.2,
+  "sec": 15.9,
   "ext_hold": []
  },
  {
@@ -7560,7 +7658,7 @@
   ],
   "clicks": 27,
   "kind": "page",
-  "sec": 12.0,
+  "sec": 12.4,
   "ext_hold": []
  },
  {
@@ -7578,7 +7676,7 @@
   ],
   "clicks": 25,
   "kind": "page",
-  "sec": 14.9,
+  "sec": 15.9,
   "ext_hold": []
  },
  {
@@ -7593,7 +7691,7 @@
   ],
   "clicks": 5,
   "kind": "page",
-  "sec": 3.3,
+  "sec": 6.7,
   "ext_hold": []
  },
  {
@@ -7608,7 +7706,7 @@
   ],
   "clicks": 5,
   "kind": "page",
-  "sec": 3.3,
+  "sec": 3.9,
   "ext_hold": []
  },
  {
@@ -7623,7 +7721,7 @@
   ],
   "clicks": 5,
   "kind": "page",
-  "sec": 3.4,
+  "sec": 4.9,
   "ext_hold": []
  },
  {
@@ -7638,7 +7736,7 @@
   ],
   "clicks": 7,
   "kind": "page",
-  "sec": 9.6,
+  "sec": 10.2,
   "ext_hold": []
  },
  {
@@ -7653,7 +7751,7 @@
   ],
   "clicks": 5,
   "kind": "page",
-  "sec": 3.3,
+  "sec": 4.2,
   "ext_hold": []
  }
 ]

@@ -330,3 +330,5 @@
 | 2026-12-22 | 14:46 | verify | DESKTOP-C4EV6UM |
 | 2026-12-22 | 14:54 | jptcalc-naver | DESKTOP-C4EV6UM |
 | 2026-12-22 | 15:43 | keyword | DESKTOP-C4EV6UM |
+| 2026-12-24 | 08:59 | blog | DESKTOP-C4EV6UM |
+| 2026-12-24 | 09:04 | verify | DESKTOP-C4EV6UM |

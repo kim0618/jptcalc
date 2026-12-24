@@ -18,7 +18,7 @@ function countWork(a, b, days, hol) { let w = 0; for (let t = D(a); iso(t) <= b;
 function restDay(days) { if (!days.includes(0)) return 0; for (let i = 6; i >= 1; i--) if (!days.includes(i)) return i; return -1; }
 function paidCount(a, b, days) { const r = restDay(days); let c = 0; for (let t = D(a); iso(t) <= b; t = next(t)) if (days.includes(t.getDay()) || t.getDay() === r || r === -1) c++; return c; }
 function nthWork(a, k, days, hol, incl) { let t = incl ? D(a) : next(D(a)), c = 0; for (; ; t = next(t)) if (days.includes(t.getDay()) && !(hol && HOL[iso(t)])) { c++; if (c === k) return iso(t); } }
-function ws18(b) { const e = next(D(b)); const y = e.getFullYear(), m = e.getMonth() - 18; const t = new Date(y, m, 1); const last = new Date(t.getFullYear(), t.getMonth() + 1, 0).getDate(); return iso(new Date(t.getFullYear(), t.getMonth(), Math.min(e.getDate(), last))); }
+function ws18(b) { const e = next(D(b)); const t = new Date(e.getFullYear(), e.getMonth() - 18, 1); const last = new Date(t.getFullYear(), t.getMonth() + 1, 0).getDate(); return e.getDate() > last ? iso(new Date(t.getFullYear(), t.getMonth() + 1, 1)) : iso(new Date(t.getFullYear(), t.getMonth(), e.getDate())); }
 
 const num = (s) => Number(String(s).replace(/[^0-9]/g, ''));
 const set = async (o) => page.evaluate((o) => {
@@ -44,6 +44,12 @@ r = await set({ a: '2026-01-02', b: '2027-01-01' }); ok(/충족/.test(r.rows['�
 r = await set({ a: '2024-02-29', b: '2025-02-28' }); ok(/충족/.test(r.rows['퇴직금 계속근로 1년']), '윤일 입사 2/28까지 1년(민법 제160조③)', r.rows['퇴직금 계속근로 1년'], '충족');
 r = await set({ a: '2024-02-29', b: '2025-02-27' }); ok(/1일 부족/.test(r.rows['퇴직금 계속근로 1년']), '윤일 입사 2/27은 1일 부족', r.rows['퇴직금 계속근로 1년'], '1일 부족');
 r = await set({ a: '2026-03-02', b: '2026-12-31' }); ok(/2026\.9\.27\(일\)/.test(r.rows['입사 후 180일이 되는 날 (추정)']), '3/2 입사 180일 = 9/27(1주 6일)', r.rows['입사 후 180일이 되는 날 (추정)'], '2026.9.27(일)');
+// 재직기간 경계(민법 제160조③: 해당일이 없으면 그달 말일 만료) - 12/24 재검증 지적
+for (const [a, b, e] of [['2024-02-29', '2025-02-28', '1년'], ['2024-02-29', '2025-02-27', '11개월 30일'], ['2027-01-31', '2027-02-27', '28일'], ['2027-01-31', '2027-02-28', '1개월'], ['2027-03-31', '2027-04-29', '30일'], ['2027-03-31', '2027-04-30', '1개월'], ['2026-01-02', '2027-01-01', '1년']]) {
+  r = await set({ a, b }); ok(r.rows['재직기간'] === e, `재직기간 ${a}~${b}`, r.rows['재직기간'], e);
+}
+r = await set({ a: '2026-03-03', b: '2026-12-31' }); ok(/2026\.9\.28\(월\)/.test(r.rows['입사 후 180일이 되는 날 (추정)']), '3/3 입사 180일 = 9/28', r.rows['입사 후 180일이 되는 날 (추정)'], '2026.9.28(월)');
+r = await set({ a: '2024-01-02', b: '2026-08-30' }); ok(r.rows['기준기간 (이직 전 18개월)'].startsWith('2025.3.1'), '기준기간 월말 경계', r.rows['기준기간 (이직 전 18개월)'], '2025.3.1');
 r = await set({ mode: 'after', a: '2027-02-05', k: 1 }); ok(/2027\.2\.10\(수\)/.test(r.main), '2027.2.5 다음 근무일 = 2/10(설 연휴·대체)', r.main, '2027.2.10(수)');
 r = await set({ mode: 'after', a: '2027-02-05', k: 1, incl: true }); ok(/2027\.2\.5\(금\)/.test(r.main), '시작일 포함 1일째 = 2/5', r.main, '2027.2.5(금)');
 r = await set({ a: '2027-05-01', b: '2027-05-31', hol: false }); ok(num(r.main) === 21, '공휴일 끄면 2027.5 평일 21', r.main, 21);

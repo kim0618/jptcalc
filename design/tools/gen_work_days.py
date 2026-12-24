@@ -12,11 +12,12 @@ SRC_KASA = 'https://www.korea.kr/briefing/pressReleaseView.do?newsId=156768474'
 SRC_RULE = 'https://www.law.go.kr/법령/관공서의공휴일에관한규정'
 SRC_EI = 'https://www.law.go.kr/법령/고용보험법'
 SRC_RP = 'https://www.law.go.kr/법령/근로자퇴직급여보장법'
+SRC_EASY = 'https://www.easylaw.go.kr/CSA/template/hwp/csm/999/3-1-2-3/parsed/content.view.html'
 SRC_MOEL = 'https://www.moel.go.kr/minwon/fastcounsel/fastcounselView.do?inetDcssMngId=202408140928135660102'
 HOL_FROM, HOL_TO = 2023, 2027
 
 # ── 공휴일(일요일과 겹친 날 포함, 대체·임시공휴일 포함). 출처는 data-points §120·§16.2 ──
-# 2023~2025의 5월 1일은 관공서 공휴일이 아니라 「근로자의 날 제정에 관한 법률」의 유급휴일(근로자만), 2026년부터 노동절로 관공서 공휴일.
+# 2023~2025의 5월 1일은 관공서 공휴일이 아니라 옛 「근로자의 날 제정에 관한 법률」(2025.11 「노동절 제정에 관한 법률」로 전부개정)의 유급휴일(근로자만), 2026년부터 노동절로 관공서 공휴일.
 # 제헌절은 2026.5.11부터 다시 공휴일. 임시공휴일: 2023.10.2·2024.10.1·2025.1.27·2025.6.3(제21대 대통령선거) 국무회의 의결.
 HOL = {
  2023: [('01-01', '신정'), ('01-21', '설날 연휴'), ('01-22', '설날'), ('01-23', '설날 연휴'), ('01-24', '대체공휴일(설날)'),
@@ -94,8 +95,8 @@ def reach180(d0):
         if d.weekday() != 5: n += 1
         if n == 180: return d
         d += dt.timedelta(1)
-R180 = reach180(dt.date(2026, 3, 2))   # 2026.3.2(월) 입사 예
-assert R180 == dt.date(2026, 9, 27), R180   # 1주 6일 × 30주: 30번째 주의 일요일(유급 주휴일)이 180일째
+R180 = reach180(dt.date(2026, 3, 3))   # 2026.3.3(화) 입사 예(3.2는 대체공휴일)
+assert R180 == dt.date(2026, 9, 28), R180   # 1주 6일로 쌓아 180일째
 
 def esc(t): return html.escape(t, quote=False)
 def attr(t): return html.escape(t, quote=True)
@@ -120,7 +121,7 @@ FAQ = [
      '그래서 주5일 근무자는 1주에 6일씩 쌓이고, 근무일수보다 많고 달력 일수보다 적게 나옵니다. 정확한 일수는 퇴사 후 회사가 제출하는 이직확인서로 확인합니다.'),
     ('퇴직금 1년은 마지막 근무일 기준인가요?',
      '퇴직금은 계속근로기간 1년 이상(4주 평균 주 15시간 이상)이어야 받습니다(근로자퇴직급여보장법 제4조). 퇴직일은 마지막 근무일의 다음 날로 봅니다. '
-     '2026년 1월 2일에 입사했다면 2027년 1월 1일까지 근무해 퇴직일이 2027년 1월 2일이 되어야 1년을 채웁니다. 2027년 1월 1일처럼 마지막 날이 휴무일이어도 근로관계가 그날까지 이어지면 인정됩니다.'),
+     '2026년 1월 2일에 입사했다면 2027년 1월 1일까지 근로관계가 이어져 퇴직일이 2027년 1월 2일이 되어야 1년을 채웁니다. 2027년 1월 1일처럼 마지막 날이 휴무일이어도 근로관계가 그날까지 이어지면 인정됩니다.'),
     ('공휴일에 쉬지 않는 회사는 어떻게 계산하나요?',
      '상시 5명 이상 사업장은 관공서 공휴일과 대체공휴일이 유급휴일이지만(근로기준법 제55조제2항), 5명 미만 사업장은 의무가 아닙니다. 공휴일에도 일한다면 계산기에서 "공휴일·대체공휴일은 쉼"을 끄면 공휴일을 근무일로 셉니다. 근무 요일도 주6일·주3일 등 실제 요일로 바꿀 수 있습니다.'),
 ]
@@ -167,11 +168,10 @@ PAGE_HEAD = f'''<!DOCTYPE html>
 /* 근무일수 계산기 고유 부품(토큰만 사용, 근로소득세 계산기 et-* 와 같은 모양) */
 .wd-modes {{ display: flex; gap: var(--space-2); }}
 .wd-modes .seg-btn {{ flex: 1 1 0; border: 1px solid var(--line); border-radius: var(--radius-md); min-height: var(--h-seg); }}
-.wd-modes .seg-btn:first-child {{ border-left: 1px solid var(--line); }}
+.wd-modes .seg-btn:first-child, .wd-modes .seg-btn + .seg-btn {{ border-left: 1px solid var(--line); }}
 .wd-modes .seg-btn.active {{ border-color: var(--blue); background: var(--primary-tint); color: var(--text); }}
 .wd-days {{ display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: var(--space-1); }}
-.wd-days .seg-btn {{ border: 1px solid var(--line); border-radius: var(--radius-md); min-height: var(--h-seg); padding: 0; }}
-.wd-days .seg-btn:first-child {{ border-left: 1px solid var(--line); }}
+.wd-days .seg-btn, .wd-days .seg-btn + .seg-btn {{ min-width: 0; border: 1px solid var(--line); border-radius: var(--radius-md); min-height: var(--h-seg); padding: 0; }}
 .wd-days .seg-btn.active {{ border-color: var(--blue); background: var(--primary-tint); color: var(--text); }}
 .wd-chips {{ display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: var(--space-2); }}
 .wd-chip {{ min-height: var(--h-chip); padding: 0 var(--space-3); border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--text); font: inherit; font-size: var(--fs-meta); cursor: pointer; }}
@@ -301,7 +301,7 @@ PAGE_HEAD = f'''<!DOCTYPE html>
       <ul>
         <li><b>달력 일수</b>: 입사일부터 마지막 근무일까지 모든 날. 재직기간(몇 년 몇 개월)과 퇴직금 1년 판정이 이 기준입니다.</li>
         <li><b>근무일수</b>: 근무 요일 가운데 공휴일·대체공휴일을 뺀 날. 영업일, 출근해야 하는 날 수가 이 기준입니다.</li>
-        <li><b>피보험 단위기간</b>: 일한 날에 유급 주휴일·유급 공휴일을 더한 날. 실업급여 180일이 이 기준입니다(고용보험법 제41조).</li>
+        <li><b>피보험 단위기간</b>: 일한 날에 유급 주휴일·유급 공휴일 등 보수를 받은 날을 더한 날. 실업급여 180일이 이 기준입니다(고용보험법 제41조).</li>
       </ul>
 <p>{EX_A.year}년 {kd(EX_A)}부터 {kd(EX_B)}까지 주5일 근무했다면 달력 일수는 {EX_CAL}일, 근무일수는 {EX_WORK}일, 토요일만 뺀 피보험 단위기간 추정은 {paid5(EX_A, EX_B)}일입니다.</p>
 <p>공휴일은 관공서의 공휴일에 관한 규정이 정합니다. 2026년부터 노동절(5월 1일)과 제헌절(7월 17일)이 공휴일이 되었고, 상시 5명 이상 사업장에서는 공휴일과 대체공휴일이 유급휴일입니다(근로기준법 제55조제2항). 2025년까지 5월 1일은 공휴일이 아니라 근로자에게만 주는 유급휴일(근로자의 날)이었지만 근로자는 쉬었으므로 이 계산기는 쉬는 날로 셉니다.</p>
@@ -311,13 +311,13 @@ PAGE_HEAD = f'''<!DOCTYPE html>
 <p class="ds-table-lead">월~금 근무, 공휴일·대체공휴일 쉬는 사업장 기준으로 2027년 근무일은 246일, 2026년은 245일입니다.</p>
 {mtable(M27, 2027)}
 {mtable(M26, 2026)}
-<p>2027년은 공휴일이 토·일요일과 많이 겹쳐 대체공휴일이 7일 생기면서, 노동절·제헌절이 공휴일이 된 2026년보다 근무일이 하루 많습니다. 우주항공청 2027년 월력요항은 주5일제 기관의 2027년 휴일을 119일로 발표했습니다.</p>
+<p>2026년과 2027년은 월~금 평일이 똑같이 261일입니다. 2026년에는 6월 3일 지방선거일이 평일 공휴일로 하루 더 있어 2027년 근무일이 하루 많습니다. 2027년은 공휴일 9일이 토·일요일과 겹치지만 그 가운데 7일은 대체공휴일로 돌아옵니다. 우주항공청 2027년 월력요항은 주5일제 기관의 2027년 휴일을 119일로 발표했습니다.</p>
         </section>
         <section class="ds-section ds-prose" aria-labelledby="{SLUG}-s3">
           <div class="ds-section-head"><h2 id="{SLUG}-s3">2027년 공휴일과 대체공휴일</h2></div>
 <p>2027년 관공서 공휴일은 일요일을 포함해 72일입니다. 설날(2월 7일), 현충일, 광복절, 개천절이 일요일과 겹칩니다. 현충일과 신정은 대체공휴일 대상이 아니어서 6월 6일 현충일은 대체공휴일이 없습니다.</p>
       <ul class="wd-hols">{hol_list(2027)}</ul>
-<p>토요일과 겹치는 공휴일은 설 연휴 첫날(2월 6일), 노동절, 제헌절, 한글날, 기독탄신일 5일이며, 이 가운데 설 연휴를 뺀 4일은 다음 월요일이 대체공휴일입니다. 설날·추석 연휴는 일요일과 겹칠 때만 대체공휴일이 생깁니다(관공서의 공휴일에 관한 규정 제3조).</p>
+<p>토요일과 겹치는 공휴일은 설 연휴 첫날(2월 6일), 노동절, 제헌절, 한글날, 기독탄신일 5일이며, 이 가운데 설 연휴를 뺀 4일은 다음 월요일이 대체공휴일입니다. 설날·추석 연휴는 토요일과 겹쳐도 대체공휴일이 없고, 일요일이나 다른 공휴일과 겹칠 때 생깁니다(관공서의 공휴일에 관한 규정 제3조).</p>
         </section>
         <section class="ds-section ds-prose" aria-labelledby="{SLUG}-s4">
           <div class="ds-section-head"><h2 id="{SLUG}-s4">실업급여 180일은 근무일이 아니라 "보수를 받은 날"로 셉니다</h2></div>
@@ -327,7 +327,7 @@ PAGE_HEAD = f'''<!DOCTYPE html>
         <li>토요일이 무급휴일이어도 출근해 일했다면 근로시간과 관계없이 들어갑니다. 결근으로 월급이 깎였다면 깎인 날은 빠집니다.</li>
         <li>예전에 실업급여를 받았다면 그 수급자격과 관련된 이직일 이전 기간은 다시 셀 수 없습니다(제41조제2항).</li>
       </ul>
-<p>1주에 6일이면 180일은 약 30주입니다. 2026년 3월 2일(월)에 입사한 주5일 근무자는 이 방식으로 {kd(R180)}에 180일이 됩니다. 고용노동부 상담 답변은 주5일 근무자가 "8개월 가량 근무하였을 경우" 180일 이상이 된다고 넉넉하게 안내하고, 소정근로일수와 유급휴일에 따라 달라질 수 있다고 덧붙입니다. 계산기의 180일 추정은 근무 요일이 아닌 날 가운데 일요일(일요일에 일하면 첫 쉬는 요일)을 유급 주휴일로, 나머지 쉬는 요일을 무급으로 본 값입니다. 같은 18개월 안에 다른 회사에서 일한 기간이 있으면 합산할 수 있습니다.</p>
+<p>1주에 6일이면 180일은 약 30주입니다. 2026년 3월 3일(화)에 입사한 주5일 근무자는 이 방식으로 {kd(R180)}에 180일이 됩니다. 고용노동부 상담 답변은 주5일 근무자가 "8개월 가량 근무하였을 경우" 180일 이상이 된다고 안내하면서 소정근로일수와 유급휴일에 따라 달라질 수 있다고 덧붙이지만, 1주 6일로 세면 약 7개월입니다. 계산기의 180일 추정은 근무 요일이 아닌 날 가운데 일요일(일요일에 일하면 쉬는 요일 가운데 하나, 토요일 우선)을 유급 주휴일로, 나머지 쉬는 요일을 무급으로 본 값입니다. 같은 18개월 안에 다른 회사에서 일한 기간이 있으면 합산할 수 있습니다.</p>
         </section>
         <section class="ds-section ds-prose" aria-labelledby="{SLUG}-s5">
           <div class="ds-section-head"><h2 id="{SLUG}-s5">퇴직금 1년은 "마지막 근무일 다음 날"이 기준입니다</h2></div>
@@ -369,6 +369,7 @@ PAGE_HEAD = f'''<!DOCTYPE html>
       {{ name: '고용보험법 제40조·제41조(국가법령정보센터)', url: '{SRC_EI}' }},
       {{ name: '근로자퇴직급여보장법 제4조(국가법령정보센터)', url: '{SRC_RP}' }},
       {{ name: '고용노동부 빠른인터넷상담: 피보험 단위기간', url: '{SRC_MOEL}' }},
+      {{ name: '찾기 쉬운 생활법령: 계속근로기간의 산정(퇴직급여법 질의회시집)', url: '{SRC_EASY}' }},
     ],
     lastReviewed: '{REVIEW}',
   }};
@@ -426,10 +427,12 @@ function wdHolOn(){return document.getElementById('wd-hol').checked}
 function wdIsWork(n){if(!wdDays[wdDow(n)])return false;if(wdHolOn()&&wdHolName(n))return false;return true}
 function wdRest(){if(!wdDays[0])return 0;for(var i=6;i>=1;i--){if(!wdDays[i])return i}return -1}
 function wdPaid(n){var w=wdDow(n),r=wdRest();return !!wdDays[w]||w===r||r===-1}
+/* 기간 끝(다음 날): 해당 월에 같은 날이 없으면 그달 말일에 만료되므로 다음 날은 다음 달 1일(민법 제160조③) */
+function wdAddMx(n,k){var r=wdAddM(n,k);return wdYmd(r)[2]!==wdYmd(n)[2]?r+1:r}
 function wdYmdDiff(a,bExcl){
   var lo=0,hi=(wdYmd(bExcl)[0]-wdYmd(a)[0]+1)*12;
-  while(lo<hi){var mid=Math.ceil((lo+hi)/2);if(wdAddM(a,mid)<=bExcl)lo=mid;else hi=mid-1}
-  var d=bExcl-wdAddM(a,lo);return [Math.floor(lo/12),lo%12,d];
+  while(lo<hi){var mid=Math.ceil((lo+hi)/2);if(wdAddMx(a,mid)<=bExcl)lo=mid;else hi=mid-1}
+  var d=bExcl-wdAddMx(a,lo);return [Math.floor(lo/12),lo%12,d];
 }
 function wdYmdText(v){var s=[];if(v[0])s.push(v[0]+'년');if(v[1])s.push(v[1]+'개월');if(v[2]||!s.length)s.push(v[2]+'일');return s.join(' ')}
 function wdOneYear(a){var y=wdYmd(a),n=wdDn(y[0]+1,y[1],y[2]),b=wdYmd(n);return (b[1]!==y[1])?wdDn(y[0]+1,y[1]+1,1):n}
@@ -493,7 +496,7 @@ function calcRange(a,b,res){
   if(retire>=one)law+=wdRow('퇴직금 계속근로 1년','<span class="wd-ok">충족</span> ('+wdYmdText(ymd)+')');
   else law+=wdRow('퇴직금 계속근로 1년','<span class="wd-no">'+wdN0(one-retire)+'일 부족</span>')+wdRow('1년이 되려면 마지막 근무일',wdK(one-1)+' 이후');
   // 실업급여 피보험 단위기간 추정: 기준기간 = 이직일 전 18개월
-  var ws=Math.max(a,wdAddM(b+1,-18)),paid=0;for(i=ws;i<=b;i++)if(wdPaid(i))paid++;
+  var ws=Math.max(a,wdAddMx(b+1,-18)),paid=0;for(i=ws;i<=b;i++)if(wdPaid(i))paid++;
   var r180=NaN,cnt=0;for(i=a;i<=a+3660;i++){if(wdPaid(i)){cnt++;if(cnt===180){r180=i;break}}}
   law+=wdRow('기준기간 (이직 전 18개월)',wdK(ws)+' ~ '+wdK(b));
   law+=wdRow('피보험 단위기간 추정',wdN0(paid)+'일 '+(paid>=180?'<span class="wd-ok">180일 충족</span>':'<span class="wd-no">'+(180-paid)+'일 부족</span>'));
@@ -585,4 +588,4 @@ open(OUT, 'w', encoding='utf-8').write(PAGE)
 print('작성', OUT, len(PAGE), '자 | 제목', len(TITLE), '설명', len(DESC))
 print('  2027 월별', [r[2] for r in M27], '합', sum(r[2] for r in M27))
 print('  2026 월별', [r[2] for r in M26], '합', sum(r[2] for r in M26))
-print('  예시', EX_A, EX_B, '달력', EX_CAL, '근무', EX_WORK, '피보험 추정', paid5(EX_A, EX_B), '| 2026.3.2 입사 180일', R180)
+print('  예시', EX_A, EX_B, '달력', EX_CAL, '근무', EX_WORK, '피보험 추정', paid5(EX_A, EX_B), '| 2026.3.3 입사 180일', R180)

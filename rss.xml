@@ -5,9 +5,16 @@
     <link>https://www.jptcalc.kr/blog/</link>
     <description>세금, 부동산, 연봉, 금융, 건강, AI 등 실생활에 도움되는 계산 가이드와 정보를 제공합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://www.jptcalc.kr/rss.xml" rel="self" type="application/rss+xml" />
 
+    <item>
+      <title>고교학점제 졸업학점 192학점 총정리 2026 - 이수 기준·미이수·선택과목 출석만으로 이수</title>
+      <link>https://www.jptcalc.kr/blog/posts/high-school-credit-system-guide.html</link>
+      <description>고교학점제 졸업에 필요한 192학점 구성, 출석 2/3·학업성취율 40% 이수 기준, 2026학년도 고1·2 선택과목 완화, 미이수 때 보충지도와 졸업유예까지 계산 예시로 정리했습니다.</description>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
+      <guid>https://www.jptcalc.kr/blog/posts/high-school-credit-system-guide.html</guid>
+    </item>
     <item>
       <title>연말정산 환급금 지급일 2027 - 2월 월급에 안 들어올 때, 공제를 빠뜨렸다면 경정청구 5년</title>
       <link>https://www.jptcalc.kr/blog/posts/year-end-refund-timing-claim-guide.html</link>
