@@ -1,0 +1,73 @@
+{
+ "date": "2026-12-28",
+ "submitted": {
+  "jptcalc": {
+   "site": "https://jptcalc.kr/",
+   "status": 200,
+   "n": 2,
+   "urls": [
+    "https://www.jptcalc.kr/calc/salary/work-days/",
+    "https://www.jptcalc.kr/blog/posts/high-school-credit-system-guide.html"
+   ]
+  },
+  "bumohyetaek": {
+   "site": "https://bumohyetaek.kr/",
+   "status": 200,
+   "n": 23,
+   "urls": [
+    "https://www.bumohyetaek.kr/",
+    "https://www.bumohyetaek.kr/about/",
+    "https://www.bumohyetaek.kr/editorial-policy/",
+    "https://www.bumohyetaek.kr/source-policy/",
+    "https://www.bumohyetaek.kr/update-policy/",
+    "https://www.bumohyetaek.kr/disclaimer/",
+    "https://www.bumohyetaek.kr/contact/",
+    "https://www.bumohyetaek.kr/privacy-policy/",
+    "https://www.bumohyetaek.kr/category/pension-welfare/",
+    "https://www.bumohyetaek.kr/category/health-care/",
+    "https://www.bumohyetaek.kr/category/finance-safety/",
+    "https://www.bumohyetaek.kr/hub/prepare-care/",
+    "https://www.bumohyetaek.kr/hub/retirement-income/",
+    "https://www.bumohyetaek.kr/hub/government-benefits/",
+    "https://www.bumohyetaek.kr/hub/health-checkup/",
+    "https://www.bumohyetaek.kr/hub/financial-safety/",
+    "https://www.bumohyetaek.kr/guide/dementia-early-signs-free-screening-guide/",
+    "https://www.bumohyetaek.kr/guide/dementia-care-center/",
+    "https://www.bumohyetaek.kr/guide/senior-checkup-surgery-guide/",
+    "https://www.bumohyetaek.kr/guide/senior-chronic-disease-guide/",
+    "https://www.bumohyetaek.kr/guide/senior-emergency-health-guide/",
+    "https://www.bumohyetaek.kr/guide/senior-assistive-device/",
+    "https://www.bumohyetaek.kr/guide/retirement-pension-irp/"
+   ]
+  },
+  "formda": {
+   "site": "https://formda.kr/",
+   "status": 200,
+   "n": 9,
+   "urls": [
+    "https://formda.kr/category/business",
+    "https://formda.kr/category/job",
+    "https://formda.kr/category/life",
+    "https://formda.kr/tools/estimate",
+    "https://formda.kr/tools/receipt",
+    "https://formda.kr/tools/career-certificate",
+    "https://formda.kr/tools/written-statement",
+    "https://formda.kr/tools/lease-contract",
+    "https://formda.kr/tools/content-proof"
+   ]
+  },
+  "lovtaro": {
+   "site": "https://lovtaro.kr/",
+   "status": 200,
+   "n": 6,
+   "urls": [
+    "https://lovtaro.kr/dream/",
+    "https://lovtaro.kr/dream/centipede-dream/",
+    "https://lovtaro.kr/dream/deceased-mother-dream/",
+    "https://lovtaro.kr/dream/deceased-father-dream/",
+    "https://lovtaro.kr/dream/deceased-dream/",
+    "https://lovtaro.kr/dream/insect-dream/"
+   ]
+  }
+ }
+}

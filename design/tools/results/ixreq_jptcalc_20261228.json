@@ -1,0 +1,16 @@
+{
+  "asOf": "2026-12-28",
+  "results": [
+    {"url": "https://www.jptcalc.kr/calc/salary/dismissal-notice-pay/", "status": "URL이 Google에 등록되어 있지 않음", "coverage": "발견됨 - 현재 색인이 생성되지 않음", "lastCrawl": "해당사항 없음", "action": "requested", "note": ""},
+    {"url": "https://www.jptcalc.kr/calc/finance/stock-average/", "status": "URL이 Google에 등록되어 있지 않음", "coverage": "발견됨 - 현재 색인이 생성되지 않음", "lastCrawl": "해당사항 없음", "action": "requested", "note": "Referring page detected: https://www.jptcalc.kr/"},
+    {"url": "https://www.jptcalc.kr/calc/health/checkup-result/", "status": "URL이 Google에 등록되어 있지 않음", "coverage": "발견됨 - 현재 색인이 생성되지 않음", "lastCrawl": "해당사항 없음", "action": "requested", "note": ""},
+    {"url": "https://www.jptcalc.kr/calc/baby/total-support/", "status": "URL이 Google에 등록되어 있지 않음", "coverage": "발견됨 - 현재 색인이 생성되지 않음", "lastCrawl": "해당사항 없음", "action": "requested", "note": ""},
+    {"url": "https://www.jptcalc.kr/calc/finance/lotto-tax/", "status": "URL이 Google에 등록되어 있지 않음", "coverage": "발견됨 - 현재 색인이 생성되지 않음", "lastCrawl": "해당사항 없음", "action": "requested", "note": ""},
+    {"url": "https://www.jptcalc.kr/calc/tools/achievement-grade/", "status": "URL이 Google에 등록되어 있지 않음", "coverage": "Google에는 아직 알려지지 않은 URL입니다.", "lastCrawl": "해당사항 없음", "action": "requested", "note": "No referring sitemap or referring page detected"},
+    {"url": "https://www.jptcalc.kr/calc/tools/char-count/", "status": "URL이 Google에 등록되어 있지 않음", "coverage": "발견됨 - 현재 색인이 생성되지 않음", "lastCrawl": "해당사항 없음", "action": "requested", "note": ""},
+    {"url": "https://www.jptcalc.kr/calc/tools/margin/", "status": "URL이 Google에 등록되어 있지 않음", "coverage": "발견됨 - 현재 색인이 생성되지 않음", "lastCrawl": "해당사항 없음", "action": "requested", "note": ""},
+    {"url": "https://www.jptcalc.kr/calc/realestate/exclusive-area/", "status": "URL이 Google에 등록되어 있지 않음", "coverage": "발견됨 - 현재 색인이 생성되지 않음", "lastCrawl": "해당사항 없음", "action": "requested", "note": ""},
+    {"url": "https://www.jptcalc.kr/calc/pet/cat-age/", "status": "URL이 Google에 등록되어 있지 않음", "coverage": "Google에는 아직 알려지지 않은 URL입니다.", "lastCrawl": "해당사항 없음", "action": "requested", "note": "No referring sitemap or referring page detected"}
+  ],
+  "notes": "All 10 URLs were not indexed; indexing was requested for each and the confirmation dialog (색인 생성 요청됨) was seen every time. No quota message appeared. None of the URLs had been crawled yet (last crawl: 해당사항 없음 = N/A). Eight URLs were 'Discovered - currently not indexed' and listed via https://www.jptcalc.kr/sitemap.xml; achievement-grade and cat-age were 'URL is unknown to Google' with no referring sitemap detected. No other settings were changed."
+}
