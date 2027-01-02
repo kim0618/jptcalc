@@ -4,15 +4,15 @@
   // pages 비움 - 관련계산기·블로그는 calc-registry.js fallback이 같은 카테고리에서 자동 생성.
   // 계산기 추가 시 별도 수정 불필요(레지스트리 1줄로 자동 반영).
   const pages={
-    '/calc/tools/char-count/':{key:'char-count',quick:[],related:[],guides:[['/blog/posts/char-count-guide.html','글자수 세기 완벽 가이드 2026 - 공백 포함·제외·byte·원고지 매수 총정리']]},
-    '/calc/tools/neis-byte/':{key:'neis-byte',quick:[],related:[],guides:[['/blog/posts/char-count-guide.html','글자수 세기 완벽 가이드 2026 - 공백 포함·제외·byte·원고지 매수 총정리']]},
+    '/calc/tools/char-count/':{key:'char-count',quick:[],related:[],guides:[['/blog/posts/char-count-guide.html','글자수 세기 완벽 가이드 2027 - 공백 포함·제외·byte·원고지 매수 총정리']]},
+    '/calc/tools/neis-byte/':{key:'neis-byte',quick:[],related:[],guides:[['/blog/posts/char-count-guide.html','글자수 세기 완벽 가이드 2027 - 공백 포함·제외·byte·원고지 매수 총정리']]},
     '/calc/tools/achievement-grade/':{key:'achievement-grade',quick:[],related:[],guides:[['/blog/posts/high-school-credit-system-guide.html','고교학점제 졸업학점 192학점 총정리 2026 - 이수 기준·미이수·선택과목 출석만으로 이수'],['/blog/posts/naesin-achievement-grade-guide.html','성취평가제 A~E 완전정리 2026 - 절대평가인데 석차등급은 왜 낮게 나올까']]},
     '/calc/tools/naesin-grade/':{key:'naesin-grade',quick:[],related:[],guides:[['/blog/posts/naesin-achievement-grade-guide.html','성취평가제 A~E 완전정리 2026 - 절대평가인데 석차등급은 왜 낮게 나올까'],['/blog/posts/naesin-grade-guide.html','내신등급 계산기 보는 법 2026 - 석차백분율·9등급제·5등급제 환산 총정리']]},
-    '/calc/tools/discount/':{key:'discount',quick:[],related:[],guides:[['/blog/posts/bogo-deal-unit-price-guide.html','1+1 2+1 할인율 계산 2026 - 1+1은 50%인데 2+1은 33%뿐인 이유'],['/blog/posts/discount-guide.html','할인율 계산 완벽 가이드 2026 - 할인가·역산·중복할인 실질 할인율 총정리']]},
-    '/calc/tools/gpa/':{key:'gpa',quick:[],related:[],guides:[['/blog/posts/gpa-guide.html','학점 계산기 완벽 가이드 2026 - 4.5·4.3·4.0 평점 계산과 GPA 올리는 법']]},
-    '/calc/tools/ratio/':{key:'ratio',quick:[],related:[],guides:[['/blog/posts/ratio-calculation-guide.html','비율 계산법 2026 - 비율 줄이기·금액 나누기·비례식·화면 비율 총정리']]},
-    '/calc/tools/percent/':{key:'percent',quick:[],related:[],guides:[['/blog/posts/margin-markup-guide.html','마진율 계산법 2026 - 원가에 30% 붙였는데 마진은 23%인 이유'],['/blog/posts/percent-guide.html','퍼센트 계산 완벽 가이드 2026 - 증감률·퍼센트 포인트·할인가 한 번에']]},
-    '/calc/tools/unit-converter/':{key:'unit-converter',quick:[],related:[],guides:[['/blog/posts/delivery-volumetric-weight-guide.html','택배 부피무게 계산법 2026 - 가벼운 상자가 더 비싸지는 이유'],['/blog/posts/data-unit-guide.html','데이터 용량 단위 변환 2026 - MB GB TB, 1TB가 931GB로 보이는 이유'],['/blog/posts/cooking-measurement-guide.html','계량스푼 계량컵 변환법 2026 - 큰술·작은술·1컵을 ml·g로 정확히 바꾸는 법'],['/blog/posts/unit-converter-guide.html','단위변환 계산기 2026 - 평수·인치cm·파운드kg·화씨섭씨 한 번에 변환하는 법']]},
+    '/calc/tools/discount/':{key:'discount',quick:[],related:[],guides:[['/blog/posts/bogo-deal-unit-price-guide.html','1+1 2+1 할인율 계산 2027 - 1+1은 50%인데 2+1은 33%뿐인 이유'],['/blog/posts/discount-guide.html','할인율 계산 완벽 가이드 2027 - 할인가·역산·중복할인 실질 할인율 총정리']]},
+    '/calc/tools/gpa/':{key:'gpa',quick:[],related:[],guides:[['/blog/posts/gpa-guide.html','학점 계산기 완벽 가이드 2027 - 4.5·4.3·4.0 평점 계산과 GPA 올리는 법']]},
+    '/calc/tools/ratio/':{key:'ratio',quick:[],related:[],guides:[['/blog/posts/ratio-calculation-guide.html','비율 계산법 2027 - 비율 줄이기·금액 나누기·비례식·화면 비율 총정리']]},
+    '/calc/tools/percent/':{key:'percent',quick:[],related:[],guides:[['/blog/posts/margin-markup-guide.html','마진율 계산법 2027 - 원가에 30% 붙였는데 마진은 23%인 이유'],['/blog/posts/percent-guide.html','퍼센트 계산 완벽 가이드 2027 - 증감률·퍼센트 포인트·할인가 한 번에']]},
+    '/calc/tools/unit-converter/':{key:'unit-converter',quick:[],related:[],guides:[['/blog/posts/delivery-volumetric-weight-guide.html','택배 부피무게 계산법 2027 - 가벼운 상자가 더 비싸지는 이유'],['/blog/posts/data-unit-guide.html','데이터 용량 단위 변환 2027 - MB GB TB, 1TB가 931GB로 보이는 이유'],['/blog/posts/cooking-measurement-guide.html','계량스푼 계량컵 변환법 2027 - 큰술·작은술·1컵을 ml·g로 정확히 바꾸는 법'],['/blog/posts/unit-converter-guide.html','단위변환 계산기 2027 - 평수·인치cm·파운드kg·화씨섭씨 한 번에 변환하는 법']]},
     '/calc/tools/lunar-calendar/':{key:'lunar-calendar',quick:[],related:[],guides:[['/blog/posts/moving-day-guide.html','이사 손없는날 2026 계산법 - 8월·9월·10월 날짜 총정리'],['/blog/posts/lunar-calendar-guide.html','음력 양력 변환기 완벽 정리 - 생일·제사 날짜, 윤달·간지까지 헷갈리지 않는 법 (2026)']]},
   };
   let cfg=pages[path];

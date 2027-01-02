@@ -37,7 +37,7 @@ DESC.update({'realestate/registry': '인지세·등기수수료·근저당 세�
 DESC.update({
     'salary/take-home-pay': '4대보험·세금 뗀 월 실수령액', 'salary/bonus-pay': '성과급·상여금 세후 금액', 'salary/ordinary-wage': '통상시급과 수당 단가',
     'salary/premium-pay': '연장·야간·휴일 근로수당', 'salary/weekly-holiday-pay': '시급·근무시간별 주휴수당',
-    'tax/withholding': '3.3% 떼고 실제 입금액', 'tax/freelancer-income': '세금·보험료 뺀 월 순수입', 'tax/income-tax': '5월 신고 예상 세액·환급',
+    'tax/withholding': '2.2%·3.3% 떼고 실제 입금액', 'tax/freelancer-income': '세금·보험료 뺀 월 순수입', 'tax/income-tax': '5월 신고 예상 세액·환급',
     'tax/vat': '일반·간이과세자 부가세', 'tax/regional-health-insurance': '소득·재산 기준 월 보험료', 'tax/yellow-umbrella': '소득공제 한도와 절세액',
     'salary/severance': '평균임금 기준 퇴직금', 'salary/unemployment': '하루 지급액과 받는 기간', 'salary/annual-leave-pay': '미사용 연차 보상액',
     'salary/average-wage': '직전 3개월로 1일 평균임금', 'salary/dismissal-notice-pay': '예고 없는 해고 시 30일분',
@@ -83,9 +83,12 @@ TOP7 = re.findall(r'href="\./calc/([a-z-]+)/([a-z0-9-]+)/"[^>]*class="popular-it
 if len(TOP7) != 7:
     seg = ORIG[ORIG.index('TOP 7'):]; TOP7 = [(h.split('/')[2], h.split('/')[3], tx(n)) for h, n in re.findall(r'href="\.(/calc/[a-z-]+/[a-z0-9-]+/)".*?class="popular-name">(.*?)</div>', seg, re.S)[:7]]
 assert len(TOP7) == 7, TOP7
+# 2027-01-01 인적용역 원천징수율 2.2% 인하: 원본(a74cc04) 이름을 현행 이름으로
+TOP7 = [(c, k, '2.2%·3.3% 원천징수 계산기' if (c, k) == ('tax', 'withholding') else n) for c, k, n in TOP7]
+RENAME = lambda h: h.replace('3.3% 원천징수', '2.2%·3.3% 원천징수')
 RECO = re.findall(r'<a href="\./calc/([a-z-]+)/([a-z0-9-]+)/" class="recommend-link">.*?class="recommend-text">(.*?)<br><span[^>]*>(.*?)</span>', ORIG, re.S)
 ABOUT = re.search(r'<div class="about-card">\s*<h2>(.*?)</h2>(.*?)</div>', ORIG, re.S)
-about_ps = re.sub(r'\s*\n\s*', ' ', ABOUT.group(2)).strip()
+about_ps = RENAME(re.sub(r'\s*\n\s*', ' ', ABOUT.group(2)).strip())
 HERO_SUB = tx(re.search(r'class="hero-sub">(.*?)</p>', ORIG, re.S).group(1).replace('<br />', ' ').replace('<br>', ' '))
 HERO_BADGE = re.sub(r'^\W+', '', tx(re.search(r'class="hero-badge">(.*?)</div>', ORIG, re.S).group(1)))
 

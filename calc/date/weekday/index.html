@@ -31,7 +31,7 @@
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-BRSX3F10MZ');</script>
 <link rel="stylesheet" href="/assets/vendor/pretendard/1.3.9/pretendard.css?v=60669db8" />
   <link rel="stylesheet" href="/assets/ds/tokens.css?v=7f9e4444" />
-  <link rel="stylesheet" href="/assets/ds/base.css?v=610dc3ba" />
+  <link rel="stylesheet" href="/assets/ds/base.css?v=a11c9b6b" />
   <link rel="stylesheet" href="/assets/vendor/flatpickr/4.6.13/flatpickr.min.css?v=1b34a425" />
   <style>
     /* 페이지 고유 스타일(공통 부품 재정의는 base.css가 맡아 뺐다) */
@@ -233,7 +233,7 @@
     </div>
     <h2 class="sibling-title">관련 가이드</h2>
     <div class="sibling-list sibling-guides">
-      <a href="/blog/posts/annual-leave-guide.html" class="sibling-link sibling-guide"><img src="/assets/img/blog-thumb/annual-leave-guide-1x1.webp" alt="" width="240" height="240" loading="lazy" decoding="async"><span>연차 발생기준 2026 - 1년 미만 월 1일, 1년 15일, 최대 25일</span></a>
+      <a href="/blog/posts/annual-leave-guide.html" class="sibling-link sibling-guide"><img src="/assets/img/blog-thumb/annual-leave-guide-1x1.webp" alt="" width="240" height="240" loading="lazy" decoding="async"><span>연차 발생기준 2027 - 1년 미만 월 1일, 1년 15일, 최대 25일</span></a>
       <a href="/blog/posts/suneung-dday-guide.html" class="sibling-link sibling-guide"><img src="/assets/img/blog-thumb/suneung-dday-guide-1x1.webp" alt="" width="240" height="240" loading="lazy" decoding="async"><span>수능 D-day 계산법 2026 - 11월 19일 수능부터 정시 등록 마감 D+91까지 날짜 전체 정리</span></a>
       <a href="/blog/posts/weekday-calculator-guide.html" class="sibling-link sibling-guide"><img src="/assets/img/blog-thumb/weekday-calculator-guide-1x1.webp" alt="" width="240" height="240" loading="lazy" decoding="async"><span>특정 날짜의 요일 계산법 - 과거·미래 날짜 요일 바로 확인하기</span></a>
     </div>
@@ -308,8 +308,8 @@ function calcWeekday(){
 <script>document.querySelectorAll('input[type=date]').forEach(function(el){flatpickr(el,{locale:'ko',dateFormat:'Y-m-d',altInput:true,altFormat:'Y.m.d',onReady:function(d,s,fp){if(fp.altInput){fp.altInput.setAttribute('inputmode','decimal');fp.altInput.placeholder='예) 2024.03.15'}},parseDate:function(s){var m=String(s).match(/(\d{4})\D+(\d{1,2})\D+(\d{1,2})/);return m?new Date(+m[1],m[2]-1,+m[3]):undefined},disableMobile:true,monthSelectorType:'dropdown',allowInput:true})});</script>
 <script src="/assets/calc-validate.js?v=80f1784e"></script>
 <script src="/assets/calc-result-tools.js?v=25a4281d"></script>
-<script src="/assets/calc-registry.js?v=4408b053"></script>
-<script src="/assets/ds/site-shell.js?v=3a4fe348"></script>
+<script src="/assets/calc-registry.js?v=d3794d70"></script>
+<script src="/assets/ds/site-shell.js?v=e43d6223"></script>
 <script>
 window.ARTICLE_INFO_CONFIG = {
   author: '제이퍼 계산기 편집팀',

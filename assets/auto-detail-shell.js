@@ -6,37 +6,37 @@
       key:'auto-loan',
       quick:['자동차 할부는 원리금균등 방식이라 매월 같은 금액(원금+이자)을 납부합니다.','선수금(계약금)을 늘리면 대출 원금이 줄어 총 이자가 감소합니다.','할부 금리는 신용도·차종·할부사에 따라 달라지므로 견적서의 실제 금리를 입력하세요.','잔존가치(유예금)를 설정하는 유예할부는 월 납입액이 낮지만 만기에 목돈이 필요합니다.'],
       related:[['/calc/auto/auto-tax/','자동차세','🚙'],['/calc/finance/loan-repayment/','대출 상환','🏠'],['/calc/realestate/dsr/','대출한도 (DSR)','🔢']],
-      guides:[['/blog/posts/car-rental-vs-installment-guide.html','장기렌트 vs 할부 총비용 비교 2026 - 5년 보유하면 월 얼마부터 렌트가 이득일까'],['/blog/posts/auto-loan-guide.html','자동차 할부 계산법 2026 - 월 납입금·총 이자 공식과 선수금·유예할부 비교']]
+      guides:[['/blog/posts/car-rental-vs-installment-guide.html','장기렌트 vs 할부 총비용 비교 2026 - 5년 보유하면 월 얼마부터 렌트가 이득일까'],['/blog/posts/auto-loan-guide.html','자동차 할부 계산법 2027 - 월 납입금·총 이자 공식과 선수금·유예할부 비교']]
     },
     '/calc/auto/auto-tax/': {
       key:'auto-tax',
       quick:['비영업용 승용차 자동차세 = 배기량(cc) × cc당 세액(80/140/200원) + 지방교육세 30%입니다.','차령 3년차부터 매년 5%씩, 12년차 이상 최대 50%까지 본세가 경감됩니다.','1월에 연납하면 2026년 기준 약 4.58% 할인되고, 3·6·9월로 갈수록 줄어듭니다.','전기·수소차는 정액(비영업 연 10만원)이며 차령 경감이 없습니다.'],
       related:[['/calc/auto/acquisition-tax/','자동차 취득세','📄'],['/calc/auto/auto-loan/','자동차 할부','💳'],['/calc/tax/four-insurance/','4대보험료','🏢']],
-      guides:[['/blog/posts/disabled-car-tax-guide.html','장애인 자동차 취득세·자동차세 감면 2026 - 보훈보상대상자는 50%만 경감됩니다'],['/blog/posts/car-scrap-guide.html','자동차 폐차 절차·비용·세금 환급 2026 - 말소등록 1개월 안 하면 과태료입니다'],['/blog/posts/car-inspection-guide.html','자동차 정기검사 비용·주기·과태료 총정리 2026 - 신차 최초검사, 4년 아니라 5년입니다'],['/blog/posts/car-tax-guide.html','자동차세 계산기 2026 - 배기량·차령 감면·연납 할인 한눈에 정리']]
+      guides:[['/blog/posts/disabled-car-tax-guide.html','장애인 자동차 취득세·자동차세 감면 2026 - 보훈보상대상자는 50%만 경감됩니다'],['/blog/posts/car-scrap-guide.html','자동차 폐차 절차·비용·세금 환급 2026 - 말소등록 1개월 안 하면 과태료입니다'],['/blog/posts/car-inspection-guide.html','자동차 정기검사 비용·주기·과태료 총정리 2026 - 신차 최초검사, 4년 아니라 5년입니다'],['/blog/posts/car-tax-guide.html','자동차세 계산기 2027 - 배기량·차령 감면·연납 할인 한눈에 정리']]
     },
     '/calc/auto/acquisition-tax/': {
       key:'acquisition-tax',
-      quick:['비영업용 승용차 취득세 = 과세표준(부가세 뺀 공급가액) × 7%입니다.','과세표준 = 공장도가격 + 개별소비세 + 교육세 = 차량가격 ÷ 1.1입니다.','개별소비세는 2026년 7월 1일 출고분부터 정상세율 5%(6월까지 3.5%)입니다.','경차는 취득세 75만원 한도 면제, 전기·수소차는 140만원 한도 면제(~2026.12.31)입니다.'],
+      quick:['비영업용 승용차 취득세 = 과세표준(부가세 뺀 공급가액) × 7%입니다.','과세표준 = 공장도가격 + 개별소비세 + 교육세 = 차량가격 ÷ 1.1입니다.','개별소비세는 2026년 7월 1일 출고분부터 정상세율 5%(6월까지 3.5%)입니다.','경차는 취득세 75만원 한도 면제, 전기차는 90만원(2027년), 수소차는 140만원(~2027.12.31) 한도 면제입니다.'],
       related:[['/calc/auto/auto-tax/','자동차세','🚙'],['/calc/auto/auto-loan/','자동차 할부','💳'],['/calc/realestate/acquisition/','부동산 취득세','📄']],
-      guides:[['/blog/posts/disabled-car-tax-guide.html','장애인 자동차 취득세·자동차세 감면 2026 - 보훈보상대상자는 50%만 경감됩니다'],['/blog/posts/car-acquisition-tax-guide.html','자동차 취득세 계산 2026 - 7% 세율·개별소비세 5%·경차 면제·전기차 감면 총정리']]
+      guides:[['/blog/posts/disabled-car-tax-guide.html','장애인 자동차 취득세·자동차세 감면 2026 - 보훈보상대상자는 50%만 경감됩니다'],['/blog/posts/car-acquisition-tax-guide.html','자동차 취득세 계산 2027 - 7% 세율·개별소비세 5%·경차 면제·전기차 감면 총정리']]
     },
     '/calc/auto/ev-charging/': {
       key:'ev-charging',
       quick:['충전비 = 충전 전력량(kWh) × 충전 단가(원/kWh)입니다.','충전 전력량 = 배터리 용량 × (목표% − 현재%) ÷ 100입니다.','2026년 공공 완속 295.0원/kWh, 초급속 393.1원/kWh(2026.8.1 개편)입니다.','100km 주행 시 전기차(완속)는 약 5,900원으로 휘발유차(약 16,750원)보다 저렴합니다.'],
       related:[['/calc/auto/auto-tax/','자동차세','🚙'],['/calc/auto/auto-loan/','자동차 할부','💳'],['/calc/auto/acquisition-tax/','자동차 취득세','📄']],
-      guides:[['/blog/posts/ev-charging-guide.html','전기차 충전비 계산법 2026 - 완속·급속 요금 차이와 휘발유차 유류비 비교']]
+      guides:[['/blog/posts/ev-charging-guide.html','전기차 충전비 계산법 2027 - 완속·급속 요금 차이와 휘발유차 유류비 비교']]
     },
     '/calc/auto/used-car-tax/': {
       key:'used-car-tax',
       quick:['중고차 취득세 = 과세표준 × 세율(승용 7%·경차 4%)입니다.','과세표준 = 실거래가와 시가표준액 중 큰 금액입니다.','시가표준액 = 기준가격 × 경과연수별 잔가율(3년 0.518·10년 0.157)입니다.','취득세 7%/4%에는 지방교육세가 통합돼 별도 가산하지 않습니다.'],
       related:[['/calc/auto/acquisition-tax/','자동차 취득세','📄'],['/calc/auto/auto-tax/','자동차세','🚙'],['/calc/auto/auto-loan/','자동차 할부','💳']],
-      guides:[['/blog/posts/car-ownership-transfer-guide.html','자동차 명의이전 방법 2026 - 이전등록 기한 15일, 넘기면 과태료 아니라 범칙금입니다'],['/blog/posts/car-depreciation-guide.html','자동차 감가상각 계산법 2026 - 잔가율표로 보는 연식별 시세, 몇 년 타고 팔아야 유리할까'],['/blog/posts/car-acquisition-tax-guide.html','자동차 취득세 계산 2026 - 7% 세율·개별소비세 5%·경차 면제·전기차 감면 총정리']]
+      guides:[['/blog/posts/car-ownership-transfer-guide.html','자동차 명의이전 방법 2026 - 이전등록 기한 15일, 넘기면 과태료 아니라 범칙금입니다'],['/blog/posts/car-depreciation-guide.html','자동차 감가상각 계산법 2027 - 잔가율표로 보는 연식별 시세, 몇 년 타고 팔아야 유리할까'],['/blog/posts/car-acquisition-tax-guide.html','자동차 취득세 계산 2027 - 7% 세율·개별소비세 5%·경차 면제·전기차 감면 총정리']]
     },
     '/calc/auto/fuel-cost/': {
       key:'fuel-cost',
       quick:['유류비 = 필요 연료량 × 유가, 필요 연료량 = 주행 거리 ÷ 연비입니다.','100km를 연비 12km/L·휘발유 2,010원으로 주행하면 약 16,750원(1km당 약 168원)입니다.','실제 연비는 공인 연비보다 10~20% 낮을 수 있어 계기판 평균 연비 입력을 권장합니다.','유가는 매주 변동하니 오피넷(opinet.co.kr)에서 실제 단가를 확인하세요.'],
       related:[['/calc/auto/ev-charging/','전기차 충전비','🔌'],['/calc/auto/auto-tax/','자동차세','🚙'],['/calc/auto/auto-loan/','자동차 할부','💳']],
-      guides:[['/blog/posts/car-maintenance-cost-guide.html','자동차 유지비 계산법 2026 - 세금·보험료·유류비·감가상각 3년 총정리'],['/blog/posts/fuel-cost-guide.html','유류비 계산법 2026 - 연비·유종별 기름값 한눈에 비교']]
+      guides:[['/blog/posts/car-maintenance-cost-guide.html','자동차 유지비 계산법 2027 - 세금·보험료·유류비·감가상각 3년 총정리'],['/blog/posts/fuel-cost-guide.html','유류비 계산법 2027 - 연비·유종별 기름값 한눈에 비교']]
     },
     '/calc/auto/ev-subsidy/': {
       key:'ev-subsidy',

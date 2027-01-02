@@ -48,7 +48,7 @@
       key:'stock-average',
       quick:['새 평단가는 (기존수량×기존평단+추가수량×추가단가)÷총수량으로 계산합니다.','목표 평단가까지 필요한 수량은 추가 매수 단가가 목표 평단보다 낮아야만 역산됩니다.','물타기로 평단가가 낮아져도 보유 수량이 늘어난 만큼 추가 하락 시 손실 절대금액은 커질 수 있습니다.','2026년부터 증권거래세가 코스피·코스닥 모두 매도금액의 0.20%로 조정돼 실제 손익분기가는 평단가보다 소폭 높습니다.'],
       related:[['/calc/finance/investment/','투자 수익률','📉'],['/calc/finance/compound/','복리 계산','📊'],['/calc/finance/deposit/','예금 이자','💰']],
-      guides:[['/blog/posts/stock-average-price-guide.html','주식 평단가 계산법 2026 - 물타기 후 새 평단·목표 평단 역산까지']]
+      guides:[['/blog/posts/stock-average-price-guide.html','주식 평단가 계산법 2027 - 물타기 후 새 평단·목표 평단 역산까지']]
     }
   };
   let cfg=pages[path];

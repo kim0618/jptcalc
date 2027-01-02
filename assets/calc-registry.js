@@ -116,7 +116,7 @@ window.CALC_REGISTRY = {
       {
         "slug": "withholding",
         "icon": "💲",
-        "name": "3.3% 원천징수"
+        "name": "2.2%·3.3% 원천징수"
       },
       {
         "slug": "income-tax",

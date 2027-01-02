@@ -17,19 +17,19 @@
       key:'ovulation',
       quick:['배란일은 다음 생리 예정일에서 14일을 뺀 날로 추정합니다(황체기 14일 고정).','가임기는 배란 예상일 5일 전부터 배란 다음날까지 7일간입니다.','생리주기가 28일이면 생리 시작 후 약 14일째가 배란일입니다.','주기가 불규칙하면 배란일 오차가 커지므로 배란테스트기·기초체온과 함께 확인하세요.'],
       related:[['/calc/baby/due-date/','출산예정일·임신주수','🤰'],['/calc/baby/baby-months/','아기 개월수','👶'],['/calc/date/date-add/','날짜 더하기/빼기','➕']],
-      guides:[['/blog/posts/ovulation-guide.html','배란일 계산법 2026 - 가임기·임신 확률 높은 날 정확히 찾는 법']]
+      guides:[['/blog/posts/ovulation-guide.html','배란일 계산법 2027 - 가임기·임신 확률 높은 날 정확히 찾는 법']]
     },
     '/calc/baby/due-date/': {
       key:'due-date',
       quick:['출산예정일은 네겔레 법칙으로 마지막 생리 시작일 + 280일(40주)로 구합니다.','간편식은 마지막 생리 월 −3, 일 +7, 연 +1로 거의 같은 날짜가 나옵니다.','생리주기가 28일이 아니면 (주기−28)일만큼 예정일을 보정합니다.','임신 주수는 마지막 생리일을 0주로 세므로 실제 태아 나이보다 약 2주 많습니다.'],
       related:[['/calc/baby/ovulation/','배란일·가임기','🥚'],['/calc/baby/baby-months/','아기 개월수','👶'],['/calc/date/dday/','D-day','📆']],
-      guides:[['/blog/posts/due-date-guide.html','출산예정일 계산법 2026 - 네겔레 법칙·임신 주수·삼분기 완전정리']]
+      guides:[['/blog/posts/due-date-guide.html','출산예정일 계산법 2027 - 네겔레 법칙·임신 주수·삼분기 완전정리']]
     },
     '/calc/baby/baby-months/': {
       key:'baby-months',
       quick:['아기 개월수는 출생일로부터 지난 만 개월 수로 셉니다(출생일=만 0개월 0일).','만 17개월은 만 1세 5개월과 같습니다.','국가 영유아 건강검진은 14~35일, 4·9·18·30·42·54·66개월에 받습니다.','미숙아는 예정일 기준 교정연령을 별도로 사용하기도 합니다.'],
       related:[['/calc/baby/due-date/','출산예정일·임신주수','🤰'],['/calc/baby/ovulation/','배란일·가임기','🥚'],['/calc/date/age/','만 나이','🎂']],
-      guides:[['/blog/posts/baby-months-guide.html','아기 개월수 계산법 2026 - 만 월령부터 영유아 검진 8차 시기까지 완전정리']]
+      guides:[['/blog/posts/baby-months-guide.html','아기 개월수 계산법 2027 - 만 월령부터 영유아 검진 8차 시기까지 완전정리']]
     },
     '/calc/baby/parental-benefit/': {
       key:'parental-benefit',
@@ -39,9 +39,9 @@
     },
     '/calc/baby/child-allowance/': {
       key:'child-allowance',
-      quick:['2026년 아동수당은 만 9세 미만으로 확대되어 월 10만원을 지급합니다.','소득·재산과 무관하게 출생부터 약 108개월간 총 1,080만원을 받습니다.','부모급여·가정양육수당과 중복 지급됩니다.','비수도권·인구감소지역은 추가 지원이 있을 수 있습니다.'],
+      quick:['2027년 아동수당은 만 10세 미만으로 확대되어 월 10만원을 지급합니다.','소득·재산과 무관하게 2017년 이후 출생아는 만 13세가 되기 전달까지 받습니다(156개월 기준 총 1,560만원).','부모급여·가정양육수당과 중복 지급됩니다.','비수도권·인구감소지역은 추가 지원이 있을 수 있습니다.'],
       related:[['/calc/baby/parental-benefit/','부모급여','🍼'],['/calc/baby/home-care-allowance/','가정양육수당','🏠'],['/calc/baby/first-meeting/','첫만남이용권','🎁']],
-      guides:[['/blog/posts/child-allowance-guide.html','아동수당 2026 완전정리 - 만 9세 미만 확대, 지역별 최대 13만원까지']]
+      guides:[['/blog/posts/child-allowance-guide.html','아동수당 2027 완전정리 - 만 10세 미만 확대, 지역별 최대 13만원까지']]
     },
     '/calc/baby/first-meeting/': {
       key:'first-meeting',
@@ -57,15 +57,15 @@
     },
     '/calc/baby/total-support/': {
       key:'total-support',
-      quick:['첫만남이용권+부모급여+아동수당+가정양육수당을 합산합니다.','첫째 가정양육 시 출생~취학 전 약 3,700만원, 둘째 이상 약 3,800만원입니다.','어린이집 이용 시 가정양육수당이 보육료로 전환되어 현금 합계가 달라집니다.','지자체 출산장려금은 별도이며 포함되지 않습니다.'],
+      quick:['첫만남이용권+부모급여+아동수당+가정양육수당을 합산합니다.','첫째 가정양육 시 약 4,180만원, 둘째 이상 약 4,280만원입니다(아동수당 만 13세 전까지).','어린이집 이용 시 가정양육수당이 보육료로 전환되어 현금 합계가 달라집니다.','지자체 출산장려금은 별도이며 포함되지 않습니다.'],
       related:[['/calc/baby/parental-benefit/','부모급여','🍼'],['/calc/baby/child-allowance/','아동수당','👛'],['/calc/baby/home-care-allowance/','가정양육수당','🏠']],
-      guides:[['/blog/posts/pregnancy-medical-voucher-guide.html','임신·출산 진료비 지원 2026 - 국민행복카드 100만원, 쌍둥이 200만원·세쌍둥이는 추가 신청'],['/blog/posts/birth-registration-guide.html','출생신고 방법 2026 - 기한 1개월 계산법, 온라인 신고, 과태료보다 무서운 손해'],['/blog/posts/postpartum-care-center-cost-guide.html','산후조리원 비용 2026 - 서울 특실 810만원, 지원금으로 얼마나 메울까'],['/blog/posts/childbirth-support-guide.html','출산 지원금 총정리 2026 - 첫만남이용권·부모급여·아동수당·양육수당 합치면 얼마']]
+      guides:[['/blog/posts/pregnancy-medical-voucher-guide.html','임신·출산 진료비 지원 2026 - 국민행복카드 100만원, 쌍둥이 200만원·세쌍둥이는 추가 신청'],['/blog/posts/birth-registration-guide.html','출생신고 방법 2027 - 기한 1개월 계산법, 온라인 신고, 과태료보다 무서운 손해'],['/blog/posts/postpartum-care-center-cost-guide.html','산후조리원 비용 2026 - 서울 특실 810만원, 지원금으로 얼마나 메울까'],['/blog/posts/childbirth-support-guide.html','출산 지원금 총정리 2027 - 첫만남이용권·부모급여·아동수당·양육수당 합치면 얼마']]
     },
     '/calc/baby/parental-leave-pay/': {
       key:'parental-leave-pay',
       quick:['2026년 일반 육아휴직급여: 1~3개월 100%(상한 250만)·4~6개월 100%(상한 200만)·7개월~ 80%(상한 160만).','월 하한액은 70만원, 통상임금이 상한보다 높으면 상한까지만 지급됩니다.','6+6 특례: 부모 함께 사용 시 첫 6개월 각 100%, 상한 250·250·300·350·400·450만원.','2025년부터 사후지급금(25%)이 폐지되어 휴직 중 전액 매달 지급됩니다.'],
       related:[['/calc/salary/ordinary-wage/','통상임금','🧮'],['/calc/baby/parental-benefit/','부모급여','🍼'],['/calc/baby/total-support/','출산 지원금 통합','💰']],
-      guides:[['/blog/posts/paternity-leave-guide.html','배우자 출산휴가 급여 계산법 2026 - 20일로 확대, 대기업은 왜 정부 지원이 없을까'],['/blog/posts/parental-work-reduction-pay-guide.html','육아기 근로시간 단축급여 계산법 2026 - 상한액 250만원 인상, 육아휴직급여와 다른 점'],['/blog/posts/maternity-leave-pay-guide.html','출산전후휴가급여 계산법 2026 - 육아휴직급여와 다른 점, 상한액 220만원 완전정리'],['/blog/posts/parental-leave-pay.html','육아휴직급여 계산법 2026 - 통상임금 100%·6+6 최대 4,000만원, 매월 실수령액은 얼마일까']]
+      guides:[['/blog/posts/paternity-leave-guide.html','배우자 출산휴가 급여 계산법 2027 - 20일로 확대, 대기업은 왜 정부 지원이 없을까'],['/blog/posts/parental-work-reduction-pay-guide.html','육아기 근로시간 단축급여 계산법 2026 - 상한액 250만원 인상, 육아휴직급여와 다른 점'],['/blog/posts/maternity-leave-pay-guide.html','출산전후휴가급여 계산법 2027 - 육아휴직급여와 다른 점, 상한액 225만원 완전정리'],['/blog/posts/parental-leave-pay.html','육아휴직급여 계산법 2027 - 통상임금 100%·6+6 최대 4,000만원, 매월 실수령액은 얼마일까']]
     }
   };
   let cfg=pages[path];

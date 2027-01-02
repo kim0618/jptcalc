@@ -778,6 +778,8 @@ html body #jpt-cookie-bar[style*="display: none"], html body #jpt-cookie-bar[sty
 .result-card:has(.result-highlight) .result-row.result-total-row { order: 0; flex-direction: row; align-items: baseline; justify-content: space-between; margin: 0; padding: var(--space-3) 0 !important; border-radius: 0; border-bottom: 1px solid var(--line) !important; background: none; }
 .result-card:has(.result-highlight) .result-total-label { font-size: var(--fs-label); font-weight: var(--fw-label); color: var(--text); }
 .result-card:has(.result-highlight) .result-total-value { font-size: var(--fs-body); font-weight: var(--fw-title); color: var(--navy) !important; }
+/* 결과 카드 안 소제목(가산수당·통상임금·성과급·본인부담상한 등) */
+.ds-calc-result .result-section-title { margin: var(--space-4) 0 var(--space-2); font-size: var(--fs-meta); font-weight: var(--fw-label); color: var(--text); }
 /* 입력 카드 안 원본 격자(연봉 비교 등): 칸이 입력칸 최소 너비 때문에 넘치지 않게 */
 .ds-input-card [class*="grid"] > *, .ds-input-card [class$="-row"] > *, .ds-input-card input, :is(.ds-input-card, .ds-calc-result .card) select { min-width: 0; }
 /* 원본 안내 상자(.info-box): 입력 카드 아래 한 묶음 안내 */

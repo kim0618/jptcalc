@@ -4,45 +4,45 @@
   const pages={
     '/calc/tax/withholding/': {
       key:'withholding',
-      quick:['3.3%는 소득세 3%와 지방소득세 0.3%의 합계입니다.','원천징수된 금액은 다음 해 5월 종합소득세 신고 시 기납부세액으로 공제됩니다.','건별·월별·연간 기준을 바꿔 보면 연간 세금 부담을 가늠할 수 있습니다.','부가세를 별도로 받는 구조라면 세금계산서 기준 금액을 따로 확인하세요.'],
+      quick:['2027년 지급분부터 2.2%(소득세 2% + 지방소득세 0.2%)를 뗍니다. 보험설계사·방문판매원 등은 3.3% 그대로입니다.','원천징수된 금액은 다음 해 5월 종합소득세 신고 시 기납부세액으로 공제됩니다.','건별·월별·연간 기준을 바꿔 보면 연간 세금 부담을 가늠할 수 있습니다.','부가세를 별도로 받는 구조라면 세금계산서 기준 금액을 따로 확인하세요.'],
       related:[['/calc/tax/income-tax/','종합소득세 계산기','📈'],['/calc/tax/freelancer-income/','월 순수입 계산기','💰'],['/calc/tax/vat/','부가가치세 계산기','📄']],
-      guides:[['/blog/posts/withholding-tax-guide.html','3.3% 원천징수 - 실수령액과 환급 완전 정리'],['/blog/posts/freelancer-tax-refund.html','프리랜서 3.3%, 5월에 환급받는 방법']]
+      guides:[['/blog/posts/withholding-tax-guide.html','프리랜서 원천징수 2.2% - 실수령액과 환급 완전 정리'],['/blog/posts/freelancer-tax-refund.html','프리랜서 3.3%, 5월에 환급받는 방법']]
     },
     '/calc/tax/income-tax/': {
       key:'income-tax',
-      quick:['프리랜서 소득은 사업소득으로 분류되어 종합소득세 신고 대상입니다.','경비율(단순·기준)에 따라 과세표준이 크게 달라질 수 있습니다.','기납부한 3.3% 원천징수 세액은 종합소득세에서 공제됩니다.','소득공제·세액공제 항목을 빠짐없이 반영하면 절세 효과를 높일 수 있습니다.'],
-      related:[['/calc/tax/yellow-umbrella/','노란우산공제 계산기','🪙'],['/calc/tax/withholding/','3.3% 원천징수 계산기','💲'],['/calc/tax/freelancer-income/','월 순수입 계산기','💰']],
+      quick:['프리랜서 소득은 사업소득으로 분류되어 종합소득세 신고 대상입니다.','경비율(단순·기준)에 따라 과세표준이 크게 달라질 수 있습니다.','기납부한 원천징수 세액(2026년 소득은 3.3%)은 종합소득세에서 공제됩니다.','소득공제·세액공제 항목을 빠짐없이 반영하면 절세 효과를 높일 수 있습니다.'],
+      related:[['/calc/tax/yellow-umbrella/','노란우산공제 계산기','🪙'],['/calc/tax/withholding/','2.2%·3.3% 원천징수 계산기','💲'],['/calc/tax/freelancer-income/','월 순수입 계산기','💰']],
       guides:[['/blog/posts/income-tax-interim-prepayment-guide.html','소득세 중간예납 - 11월 30일까지, 고지서 기준과 추계신고'],['/blog/posts/comprehensive-income-tax.html','종합소득세 신고 완벽 가이드 2026'],['/blog/posts/income-tax-deduction.html','종합소득세 공제 항목 총정리 - 놓치면 손해']]
     },
     '/calc/tax/vat/': {
       key:'vat',
       quick:['일반과세자는 매출세액에서 매입세액을 차감한 금액을 납부합니다.','간이과세자는 업종별 부가가치율을 적용하여 세액을 계산합니다.','연 공급대가 4,800만원 미만 간이과세자는 납부의무가 면제됩니다.','세금계산서 발행 여부와 과세 유형을 미리 확인하세요.'],
-      related:[['/calc/tax/withholding/','3.3% 원천징수 계산기','💲'],['/calc/tax/income-tax/','종합소득세 계산기','📈'],['/calc/tax/freelancer-income/','월 순수입 계산기','💰']],
+      related:[['/calc/tax/withholding/','2.2%·3.3% 원천징수 계산기','💲'],['/calc/tax/income-tax/','종합소득세 계산기','📈'],['/calc/tax/freelancer-income/','월 순수입 계산기','💰']],
       guides:[['/blog/posts/vat-filing-period-guide.html','부가세 신고기간 2026·2027 - 일반·간이과세자 기한 달력, 놓치면 가산세 얼마'],['/blog/posts/vat-guide.html','부가가치세 신고 완벽 가이드 - 일반·간이과세자 차이'],['/blog/posts/comprehensive-income-tax.html','종합소득세 신고 완벽 가이드 2026']]
     },
     '/calc/tax/insurance-comparison/': {
       key:'insurance-comparison',
-      quick:['4대보험 직장인은 국민연금·건강보험·고용보험·산재보험이 적용됩니다.','3.3% 프리랜서는 국민연금·건강보험을 지역가입자로 별도 납부합니다.','소득 수준과 경비율에 따라 유불리가 달라지므로 비교 후 판단하세요.','4대보험 가입 시 퇴직금·실업급여 등 추가 혜택도 고려하세요.'],
-      related:[['/calc/tax/four-insurance/','4대보험료 계산기','🏢'],['/calc/tax/withholding/','3.3% 원천징수 계산기','💲'],['/calc/tax/income-tax/','종합소득세 계산기','📈']],
+      quick:['4대보험 직장인은 국민연금·건강보험·고용보험·산재보험이 적용됩니다.','프리랜서(원천징수 2.2%)는 국민연금·건강보험을 지역가입자로 별도 납부합니다.','소득 수준과 경비율에 따라 유불리가 달라지므로 비교 후 판단하세요.','4대보험 가입 시 퇴직금·실업급여 등 추가 혜택도 고려하세요.'],
+      related:[['/calc/tax/four-insurance/','4대보험료 계산기','🏢'],['/calc/tax/withholding/','2.2%·3.3% 원천징수 계산기','💲'],['/calc/tax/income-tax/','종합소득세 계산기','📈']],
       guides:[['/blog/posts/four-insurance-vs-33-comparison.html','4대보험 vs 3.3%, 어떤 계약이 유리할까'],['/blog/posts/freelancer-insurance-guide.html','프리랜서 4대보험, 지역가입자 보험료 계산법']]
     },
     '/calc/tax/freelancer-income/': {
       key:'freelancer-income',
-      quick:['3.3% 원천징수, 종합소득세, 국민연금, 건강보험을 모두 반영합니다.','경비율에 따라 실제 순수입이 크게 달라질 수 있습니다.','월 순수입은 세금·보험료를 모두 차감한 실제 가처분 소득입니다.','소득 변동이 클 때는 연 단위로도 함께 확인하면 도움이 됩니다.'],
-      related:[['/calc/tax/yellow-umbrella/','노란우산공제 계산기','🪙'],['/calc/tax/income-tax/','종합소득세 계산기','📈'],['/calc/tax/withholding/','3.3% 원천징수 계산기','💲']],
-      guides:[['/blog/posts/freelancer-tax-refund.html','프리랜서 3.3%, 5월에 환급받는 방법'],['/blog/posts/withholding-tax-guide.html','3.3% 원천징수 - 실수령액과 환급 완전 정리']]
+      quick:['2.2% 원천징수, 종합소득세, 국민연금, 건강보험을 모두 반영합니다.','경비율에 따라 실제 순수입이 크게 달라질 수 있습니다.','월 순수입은 세금·보험료를 모두 차감한 실제 가처분 소득입니다.','소득 변동이 클 때는 연 단위로도 함께 확인하면 도움이 됩니다.'],
+      related:[['/calc/tax/yellow-umbrella/','노란우산공제 계산기','🪙'],['/calc/tax/income-tax/','종합소득세 계산기','📈'],['/calc/tax/withholding/','2.2%·3.3% 원천징수 계산기','💲']],
+      guides:[['/blog/posts/freelancer-tax-refund.html','프리랜서 3.3%, 5월에 환급받는 방법'],['/blog/posts/withholding-tax-guide.html','프리랜서 원천징수 2.2% - 실수령액과 환급 완전 정리']]
     },
     '/calc/tax/medical-expense/': {
       key:'medical-expense',
       quick:['총급여의 3%를 초과한 의료비만 세액공제 대상이 됩니다.','난임시술비는 30%, 미숙아·선천성이상아는 20%, 그 외는 15% 공제율이 적용됩니다.','기타 부양가족 의료비는 700만원 한도 내에서만 공제됩니다.','본인·6세 이하·65세 이상·장애인·중증질환자 의료비는 한도 없이 전액 공제 대상입니다.'],
-      related:[['/calc/tax/income-tax/','종합소득세 계산기','📈'],['/calc/tax/withholding/','3.3% 원천징수 계산기','💲'],['/calc/tax/freelancer-income/','월 순수입 계산기','💰']],
+      related:[['/calc/tax/income-tax/','종합소득세 계산기','📈'],['/calc/tax/withholding/','2.2%·3.3% 원천징수 계산기','💲'],['/calc/tax/freelancer-income/','월 순수입 계산기','💰']],
       guides:[['/blog/posts/medical-expense-deduction-guide.html','의료비 세액공제 - 본인·부모·자녀 지출로 얼마나 돌려받나 2026']]
     },
     '/calc/tax/regional-health-insurance/': {
       key:'regional-health-insurance',
       quick:['지역가입자 보험료 = 소득보험료(연소득×7.19%÷12) + 재산보험료(점수×211.5원)입니다.','재산은 재산세 과세표준에서 1억원을 공제한 금액에만 부과점수가 매겨집니다.','자동차는 2024년 2월부터 부과 대상에서 완전히 제외되었습니다.','소득이 없어도 소득보험료 하한액(월 20,160원)과 장기요양보험료는 부담합니다.'],
-      related:[['/calc/tax/insurance-comparison/','4대보험 vs 3.3% 비교','👥'],['/calc/tax/freelancer-income/','월 순수입 계산기','💰'],['/calc/tax/income-tax/','종합소득세 계산기','📈']],
-      guides:[['/blog/posts/regional-health-insurance-guide.html','지역가입자 건강보험료 2026 - 프리랜서·자영업자·은퇴자 월 보험료 계산법'],['/blog/posts/freelancer-insurance-guide.html','프리랜서 4대보험, 직장인이랑 뭐가 다를까? 지역가입자 보험료 계산법'],['/blog/posts/health-insurance-dependent-guide.html','건강보험 피부양자 탈락 기준 2026 - 소득·재산 기준과 탈락 후 보험료 계산'],['/blog/posts/social-insurance-guide.html','4대보험료 2026 - 월급 300만원이면 매달 28만원 빠진다']]
+      related:[['/calc/tax/insurance-comparison/','4대보험 vs 프리랜서 비교','👥'],['/calc/tax/freelancer-income/','월 순수입 계산기','💰'],['/calc/tax/income-tax/','종합소득세 계산기','📈']],
+      guides:[['/blog/posts/regional-health-insurance-guide.html','지역가입자 건강보험료 2027 - 프리랜서·자영업자·은퇴자 월 보험료 계산법'],['/blog/posts/freelancer-insurance-guide.html','프리랜서 4대보험, 직장인이랑 뭐가 다를까? 지역가입자 보험료 계산법'],['/blog/posts/health-insurance-dependent-guide.html','건강보험 피부양자 탈락 기준 2026 - 소득·재산 기준과 탈락 후 보험료 계산'],['/blog/posts/social-insurance-guide.html','4대보험료 2027 - 월급 300만원이면 매달 30만원 빠진다']]
     },
     '/calc/tax/copay-ceiling/': {
       key:'copay-ceiling',
@@ -52,14 +52,14 @@
     },
     '/calc/tax/four-insurance/': {
       key:'four-insurance',
-      quick:['2026년 근로자 4대보험 요율: 국민연금 4.75% / 건강보험 3.595% / 장기요양 건강보험료의 13.14% / 고용보험 0.9%.','국민연금에는 상한(659만원)·하한(41만원)이 있어 고소득자도 최대 313,025원만 공제됩니다.','식대 등 비과세 수당은 4대보험 산정 기준에서 제외되어 과세 기준급여를 낮춥니다.','사용자(회사)도 근로자와 동일한 비율로 추가 부담해 총 인건비는 명목 급여보다 약 15~20% 높습니다.'],
-      related:[['/calc/salary/take-home-pay/','연봉 실수령액 계산기','💵'],['/calc/tax/insurance-comparison/','4대보험 vs 3.3% 비교','👥'],['/calc/tax/regional-health-insurance/','지역가입자 건강보험료','🏥']],
-      guides:[['/blog/posts/social-insurance-guide.html','4대보험료 2026 - 월급 300만원이면 매달 28만원 빠진다'],['/blog/posts/four-insurance-vs-33-comparison.html','4대보험 vs 3.3%, 어떤 계약이 유리할까']]
+      quick:['2027년 근로자 4대보험 요율: 국민연금 5% / 건강보험 3.595% / 장기요양 건강보험료의 13.90% / 고용보험 1.0%.','국민연금에는 상한(659만원)·하한(41만원)이 있어 고소득자도 최대 329,500원만 공제됩니다.','식대 등 비과세 수당은 4대보험 산정 기준에서 제외되어 과세 기준급여를 낮춥니다.','사용자(회사)도 근로자와 동일한 비율로 추가 부담해 총 인건비는 명목 급여보다 약 15~20% 높습니다.'],
+      related:[['/calc/salary/take-home-pay/','연봉 실수령액 계산기','💵'],['/calc/tax/insurance-comparison/','4대보험 vs 프리랜서 비교','👥'],['/calc/tax/regional-health-insurance/','지역가입자 건강보험료','🏥']],
+      guides:[['/blog/posts/social-insurance-guide.html','4대보험료 2027 - 월급 300만원이면 매달 30만원 빠진다'],['/blog/posts/four-insurance-vs-33-comparison.html','4대보험 vs 3.3%, 어떤 계약이 유리할까']]
     },
     '/calc/tax/yellow-umbrella/': {
       key:'yellow-umbrella',
       quick:['소득 4천만원 이하 프리랜서는 연 최대 500만원까지 소득공제를 받을 수 있습니다.','소득 4천만원 초과~1억원 이하는 300만원, 1억원 초과는 200만원이 한도입니다.','납입금에 복리 이자가 붙고 이자소득세도 비과세되어 세금 혜택과 저축 효과를 동시에 누릴 수 있습니다.','10년 미만 임의해지 시 기타소득 과세가 발생하므로 장기 유지가 유리합니다.'],
-      related:[['/calc/tax/income-tax/','종합소득세 계산기','📈'],['/calc/tax/withholding/','3.3% 원천징수 계산기','💲'],['/calc/tax/insurance-comparison/','4대보험 비교 계산기','👥']],
+      related:[['/calc/tax/income-tax/','종합소득세 계산기','📈'],['/calc/tax/withholding/','2.2%·3.3% 원천징수 계산기','💲'],['/calc/tax/insurance-comparison/','4대보험 비교 계산기','👥']],
       guides:[['/blog/posts/income-tax-deduction.html','종합소득세 공제 항목 총정리 - 놓치면 손해'],['/blog/posts/comprehensive-income-tax.html','종합소득세 신고 완벽 가이드 2026']]
     }
   };

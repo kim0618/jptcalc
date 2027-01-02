@@ -21,7 +21,7 @@
   <link rel="stylesheet" href="/assets/vendor/pretendard/1.3.9/pretendard.css?v=60669db8" />
   <link rel="stylesheet" href="/assets/vendor/flatpickr/4.6.13/flatpickr.min.css?v=1b34a425" />
   <link rel="stylesheet" href="/assets/ds/tokens.css?v=7f9e4444" />
-  <link rel="stylesheet" href="/assets/ds/base.css?v=610dc3ba" />
+  <link rel="stylesheet" href="/assets/ds/base.css?v=a11c9b6b" />
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "근무일수 계산기", "url": "https://www.jptcalc.kr/calc/salary/work-days/", "description": "입사일·마지막 근무일로 근무일수(주말·공휴일 제외), 재직기간, 실업급여 피보험 단위기간 180일 추정, 퇴직금 1년 여부를 계산합니다. 2023~2027년 공휴일 반영.", "applicationCategory": "BusinessApplication", "operatingSystem": "All", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://www.jptcalc.kr/"}, {"@type": "ListItem", "position": 2, "name": "이직/연봉 계산기", "item": "https://www.jptcalc.kr/calc/salary/"}, {"@type": "ListItem", "position": 3, "name": "근무일수 계산기", "item": "https://www.jptcalc.kr/calc/salary/work-days/"}]}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "근무일수는 어떻게 계산하나요?", "acceptedAnswer": {"@type": "Answer", "text": "입사일(또는 첫 근무일)부터 마지막 근무일까지 날짜를 하루씩 세면서, 근무하지 않는 요일(주5일이면 토·일요일)과 공휴일·대체공휴일을 뺍니다. 시작일과 마지막 날을 모두 포함해 셉니다. 예를 들어 2026년 1월 2일부터 12월 31일까지 주5일 근무했다면 달력으로는 364일이고, 근무일은 245일입니다."}}, {"@type": "Question", "name": "2027년 근무일수는 며칠인가요?", "acceptedAnswer": {"@type": "Answer", "text": "월~금 주5일 근무, 공휴일 쉬는 사업장 기준으로 2027년 근무일은 246일입니다. 우주항공청 2027년 월력요항에 따르면 대체공휴일 7일을 포함해 주5일제 휴일이 119일이고, 365일에서 119일을 빼면 246일입니다. 2026년은 245일입니다."}}, {"@type": "Question", "name": "실업급여 180일은 근무일수로 세나요?", "acceptedAnswer": {"@type": "Answer", "text": "아닙니다. 실업급여의 180일은 피보험 단위기간으로, 이직 전 18개월 동안 \"보수 지급의 기초가 된 날\"을 더합니다(고용보험법 제40조·제41조). 일한 날뿐 아니라 유급 주휴일·유급 공휴일도 들어가고, 무급 토요일은 빠집니다. 그래서 주5일 근무자는 1주에 6일씩 쌓이고, 근무일수보다 많고 달력 일수보다 적게 나옵니다. 정확한 일수는 퇴사 후 회사가 제출하는 이직확인서로 확인합니다."}}, {"@type": "Question", "name": "퇴직금 1년은 마지막 근무일 기준인가요?", "acceptedAnswer": {"@type": "Answer", "text": "퇴직금은 계속근로기간 1년 이상(4주 평균 주 15시간 이상)이어야 받습니다(근로자퇴직급여보장법 제4조). 퇴직일은 마지막 근무일의 다음 날로 봅니다. 2026년 1월 2일에 입사했다면 2027년 1월 1일까지 근로관계가 이어져 퇴직일이 2027년 1월 2일이 되어야 1년을 채웁니다. 2027년 1월 1일처럼 마지막 날이 휴무일이어도 근로관계가 그날까지 이어지면 인정됩니다."}}, {"@type": "Question", "name": "공휴일에 쉬지 않는 회사는 어떻게 계산하나요?", "acceptedAnswer": {"@type": "Answer", "text": "상시 5명 이상 사업장은 관공서 공휴일과 대체공휴일이 유급휴일이지만(근로기준법 제55조제2항), 5명 미만 사업장은 의무가 아닙니다. 공휴일에도 일한다면 계산기에서 \"공휴일·대체공휴일은 쉼\"을 끄면 공휴일을 근무일로 셉니다. 근무 요일도 주6일·주3일 등 실제 요일로 바꿀 수 있습니다."}}]}</script>
@@ -440,8 +440,8 @@ calcWd();
 </script>
 <script src="/assets/calc-validate.js?v=80f1784e"></script>
 <script src="/assets/calc-result-tools.js?v=25a4281d"></script>
-<script src="/assets/calc-registry.js?v=4408b053"></script>
-<script src="/assets/ds/site-shell.js?v=3a4fe348"></script>
+<script src="/assets/calc-registry.js?v=d3794d70"></script>
+<script src="/assets/ds/site-shell.js?v=e43d6223"></script>
 <script>
 window.ARTICLE_INFO_CONFIG = {
   author: '제이퍼 계산기 편집팀',

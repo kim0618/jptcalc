@@ -288,10 +288,10 @@
     </div>
     <div class="sibling-title">관련 가이드</div>
     <div class="sibling-list">
-      <a href="/blog/posts/average-wage-guide.html" class="sibling-link">📖 평균임금 계산법 2026 - 산재 휴업급여 얼마 받는지 계산하기</a>
+      <a href="/blog/posts/average-wage-guide.html" class="sibling-link">📖 평균임금 계산법 2027 - 산재 휴업급여 얼마 받는지 계산하기</a>
       <a href="/blog/posts/bonus-tax-guide.html" class="sibling-link">📖 보너스·성과급 세금 계산법 - 성과급 실수령액과 상여 원천징수 방식 (20…</a>
-      <a href="/blog/posts/parental-leave-pay.html" class="sibling-link">📖 육아휴직급여 계산법 2026 - 통상임금 100%·6+6 최대 4,000만…</a>
-      <a href="/blog/posts/salary-5000-takehome.html" class="sibling-link">📖 연봉 5,000만원 실수령액 - 월 352만원 맞나요? 2026년 기준</a>
+      <a href="/blog/posts/parental-leave-pay.html" class="sibling-link">📖 육아휴직급여 계산법 2027 - 통상임금 100%·6+6 최대 4,000만…</a>
+      <a href="/blog/posts/salary-5000-takehome.html" class="sibling-link">📖 연봉 5,000만원 실수령액 - 월 351만원 맞나요? 2027년 기준</a>
       <a href="/blog/posts/severance-pay-guide.html" class="sibling-link">📖 퇴직금 계산 공식 2026 - 평균임금·IRP 이전·퇴직소득세 실제 예시</a>
       <a href="/blog/posts/unemployment-benefit-guide.html" class="sibling-link">📖 실업급여 계산법 2026 - 수급 자격과 1일 최대 68,100원</a>
     </div>
@@ -308,8 +308,6 @@
 function fmtW(won){won=Math.round(won);if(isNaN(won)||won===0)return'-';if(Math.abs(won)>=100000000){const uk=Math.floor(Math.abs(won)/100000000)*Math.sign(won);const rem=Math.round((Math.abs(won)%100000000)/10000);return rem>0?uk.toLocaleString()+'억 '+rem.toLocaleString()+'만원':uk.toLocaleString()+'억원';}if(Math.abs(won)>=10000){const man=Math.floor(Math.abs(won)/10000)*Math.sign(won);const rem=Math.round(Math.abs(won)%10000);return rem>=1000?man.toLocaleString()+'만 '+rem.toLocaleString()+'원':man.toLocaleString()+'만원';}return won.toLocaleString()+'원';}
 function fmtM(man){return fmtW(man*10000);}
 function comma(n){return Math.round(n).toLocaleString()+'원';}
-function calcAnnualTax(annual_man,dep_count){const annual=annual_man*10000;let wdc=0;if(annual<=5000000)wdc=annual*0.7;else if(annual<=15000000)wdc=3500000+(annual-5000000)*0.4;else if(annual<=45000000)wdc=7500000+(annual-15000000)*0.15;else if(annual<=100000000)wdc=12000000+(annual-45000000)*0.05;else wdc=14750000+(annual-100000000)*0.02;wdc=Math.min(wdc,20000000);const grossIncome=annual-wdc;const personalDed=1500000*Math.max(dep_count,1);const taxBase=Math.max(grossIncome-personalDed,0);let tax=0;if(taxBase<=14000000)tax=taxBase*0.06;else if(taxBase<=50000000)tax=840000+(taxBase-14000000)*0.15;else if(taxBase<=88000000)tax=6240000+(taxBase-50000000)*0.24;else if(taxBase<=150000000)tax=15360000+(taxBase-88000000)*0.35;else if(taxBase<=300000000)tax=37060000+(taxBase-150000000)*0.38;else if(taxBase<=500000000)tax=94060000+(taxBase-300000000)*0.40;else if(taxBase<=1000000000)tax=174060000+(taxBase-500000000)*0.42;else tax=384060000+(taxBase-1000000000)*0.45;let taxCredit=0;if(tax<=1300000)taxCredit=tax*0.55;else taxCredit=715000+(tax-1300000)*0.30;if(annual<=33000000)taxCredit=Math.min(taxCredit,740000);else if(annual<=70000000)taxCredit=Math.min(taxCredit,681000);else taxCredit=Math.min(taxCredit,500000);tax=Math.max(tax-taxCredit-70000,0);return tax;}
-function calcMonthly(annual_man,dep_count){const monthly=annual_man*10000/12;const pension=Math.min(monthly,6590000)*0.0475;const health=monthly*0.03595;const ltc=health*0.1314;const emp=monthly*0.009;const annualTax=calcAnnualTax(annual_man,dep_count);const monthlyTax=Math.max(Math.round(annualTax/12/10)*10,0);const localTax=Math.round(monthlyTax*0.1/10)*10;const totalDedu=pension+health+ltc+emp+monthlyTax+localTax;const net=monthly-totalDedu;return{monthly,pension,health,ltc,emp,monthlyTax,localTax,totalDedu,net};}
 
 function sameDayAfter(y,m,d,n){const b=new Date(y,m-1+n,1);const dim=new Date(b.getFullYear(),b.getMonth()+1,0).getDate();return d<=dim?new Date(b.getFullYear(),b.getMonth(),d):new Date(b.getFullYear(),b.getMonth()+1,1);}
 function fullMonths(sy,sm,sd,endDate){let mm=(endDate.getFullYear()-sy)*12+(endDate.getMonth()+1-sm)+1;while(mm>0&&sameDayAfter(sy,sm,sd,mm)>endDate)mm--;return{mm,rest:Math.round((endDate-sameDayAfter(sy,sm,sd,mm))/(1000*60*60*24))};}
